@@ -2,6 +2,23 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-11-28 — Contenido nuevo: boost de /preguntas/que-hace-un-fonoaudiologo-infantil
+
+Hoy no se crea página nueva: la única oportunidad detectada (TEL vs TDL) ya está cubierta por la comparación TEL vs retraso reforzada el 26/11.
+
+### `/preguntas/que-hace-un-fonoaudiologo-infantil`
+
+GSC 28 d: 200 impresiones, 0 clics, posición 13,5 (crece x6,9 vs ritmo previo). No se tocaron TITLE, DESCRIPTION, answer, queEs ni keywords (rutina CTR).
+
+- **Nueva sección "Áreas que trabaja una fonoaudióloga infantil"** (tras "¿Qué es una fonoaudióloga infantil?"): lenguaje (retraso del lenguaje, TEL, estimulación temprana), habla y pronunciación (dislalia, trastorno fonológico, apraxia del habla, terapia del habla), conciencia fonológica, lectoescritura, comunicación en TEA y tartamudez, cada una enlazada a su página existente. Apunta a "fonoaudiólogo infantil" (31 impr, pos 11,9), "fonoaudióloga infantil" (4, pos 7,8), "que es una fonoaudióloga infantil" (5, pos 6,2), "que es un fonoaudiólogo infantil" (3, pos 8,0) y "fonoaudiología infantil que es" (2, pos 10,0).
+- **Nueva sección "¿Qué hace un fonoaudiólogo en general?"**: descripción general y prudente de la profesión (lenguaje, habla, voz, fluidez; audición y praxias orofaciales según área) y aclaración de que en el sitio los adultos se atienden en terapia de voz online, con enlace a /voz-online/fonoaudiologa-de-voz-online. Apunta a "que hace un fonoaudiologo" (6 impr, pos 23,5) y "fonoaudióloga" (6, pos 13,0).
+- **Nueva sección "Cuándo consultar con una fonoaudióloga infantil"**: lista de 5 señales generales sin edades exactas, con enlaces a páginas de síntomas/situaciones existentes, a /preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo, /recursos/senales-de-alerta-del-lenguaje-y-habla y /recursos/hitos-del-lenguaje-por-edad. Refuerza la intención principal "que hace un fonoaudiólogo infantil" (49 impr, pos 6,9) y "que hace una fonoaudióloga infantil" (17, pos 6,5).
+- **3 FAQs nuevas**: «¿Qué hace un fonoaudiólogo?», «¿Fonoaudiólogo infantil y logopeda son lo mismo?» (coherente con /glosario/logopeda) y «¿Necesito orden médica para ir a la fonoaudióloga infantil?» (respuesta prudente que remite a la pregunta dedicada, sin normas de isapres/Fonasa).
+- **related**: + /preguntas/necesito-orden-medica-para-fonoaudiologo y + /voz-online/fonoaudiologa-de-voz-online.
+- **tambien**: + /preguntas/necesito-orden-medica-para-fonoaudiologo.
+
+Medir: 2026-12-12 (14 d) y 2026-12-26 (28 d)
+
 ## 2026-11-27 — Lote 40: retry CTR de voz después de un resfrío (medición 14 d del 13/11)
 
 Search Console (último día 2026-11-26). 90d: 170 clics / 21.561 impr / CTR 0.79 % / pos 8.4. 7d (2026-11-20..2026-11-26): 27 clics / 4.818 impr / CTR 0.56 % / pos 8.4 vs prev7 (2026-11-13..2026-11-19): 26 clics / 3.418 impr / CTR 0.76 % / pos 8.9. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. Páginas cambiadas en los últimos 7 días (11-21, 11-23, 11-25, contenido 11-26) no se tocaron. Medir 2026-12-11 (14 d). Test Opus 11-08: 14 d medido el 2026-11-23; re-medición 28 d desde 2026-12-06.
