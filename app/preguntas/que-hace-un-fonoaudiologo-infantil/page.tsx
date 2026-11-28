@@ -55,11 +55,20 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
           href: "/glosario/logopeda",
           label: "¿Logopeda y fonoaudiólogo son lo mismo?",
         },
+        {
+          href: "/preguntas/necesito-orden-medica-para-fonoaudiologo",
+          label: "¿Necesito orden médica?",
+        },
+        {
+          href: "/voz-online/fonoaudiologa-de-voz-online",
+          label: "Fonoaudióloga de voz online (adultos)",
+        },
       ]}
       tambien={[
         "/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo",
         "/preguntas/puedo-pedir-solo-una-evaluacion",
         "/preguntas/que-preguntar-en-la-primera-visita",
+        "/preguntas/necesito-orden-medica-para-fonoaudiologo",
       ]}
       faqs={[
         {
@@ -81,10 +90,162 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
           answer:
             "La fonoaudiología infantil de Katia Domínguez es presencial en Chillán, de lunes a viernes, de 10:00 a 18:00. La hora se coordina por WhatsApp.",
         },
+        {
+          question: "¿Qué hace un fonoaudiólogo?",
+          answer:
+            "La fonoaudiología trabaja la comunicación humana en niños y adultos: lenguaje, habla, voz y fluidez, entre otras áreas. Un fonoaudiólogo infantil se enfoca en niños. En este sitio, la atención infantil es presencial en Chillán y la terapia de voz para adultos es online.",
+        },
+        {
+          question: "¿Fonoaudiólogo infantil y logopeda son lo mismo?",
+          answer:
+            "Se refieren a la misma área profesional. En Chile se dice fonoaudiólogo o fonoaudióloga; en España se usa logopeda. Si buscas logopeda infantil en Chillán, lo que corresponde es una fonoaudióloga infantil.",
+        },
+        {
+          question: "¿Necesito orden médica para ir a la fonoaudióloga infantil?",
+          answer:
+            "Depende de tu caso y de cómo vayas a costear la atención. Para coordinar una hora puedes escribir por WhatsApp y contar el motivo. Las situaciones en que se pide una orden se explican en la pregunta «¿Necesito orden médica para ir al fonoaudiólogo?» de esta misma sección.",
+        },
       ]}
     >
       <h2>¿Qué es una fonoaudióloga infantil?</h2>
       <p>{queEs}</p>
+      <h2>Áreas que trabaja una fonoaudióloga infantil</h2>
+      <p>
+        El trabajo se ordena por áreas, aunque en un mismo niño pueden
+        mezclarse. La primera es el lenguaje: comprender lo que le dicen,
+        sumar vocabulario y armar frases cada vez más completas. Ahí entran
+        el{" "}
+        <Link href="/tratamientos/retraso-del-lenguaje-chillan">
+          retraso del lenguaje
+        </Link>
+        , el{" "}
+        <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
+          TEL
+        </Link>{" "}
+        y, en niños más pequeños, la{" "}
+        <Link href="/servicios/estimulacion-temprana-del-lenguaje-chillan">
+          estimulación temprana del lenguaje
+        </Link>
+        .
+      </p>
+      <p>
+        Otra área es el habla y la pronunciación: que los sonidos salgan
+        claros y que otras personas puedan entenderlo. Según lo que se
+        observe, puede tratarse de una{" "}
+        <Link href="/tratamientos/dislalia-infantil-chillan">dislalia</Link>,
+        un{" "}
+        <Link href="/tratamientos/trastorno-fonologico-chillan">
+          trastorno fonológico
+        </Link>{" "}
+        o una{" "}
+        <Link href="/tratamientos/apraxia-del-habla-infantil-chillan">
+          apraxia del habla
+        </Link>
+        . El conjunto se explica en{" "}
+        <Link href="/servicios/terapia-del-habla-infantil-chillan">
+          terapia del habla infantil
+        </Link>
+        .
+      </p>
+      <p>
+        También se trabaja la{" "}
+        <Link href="/servicios/conciencia-fonologica-chillan">
+          conciencia fonológica
+        </Link>
+        , es decir, reconocer y jugar con los sonidos de las palabras, algo
+        que acompaña el aprendizaje de la lectura. Cuando tu hijo ya está en
+        el colegio y le cuesta leer o escribir, el foco pasa a la{" "}
+        <Link href="/servicios/dificultades-lectoescritura">
+          lectoescritura
+        </Link>
+        .
+      </p>
+      <p>
+        Además se apoya la{" "}
+        <Link href="/servicios/tea-trastorno-espectro-autista">
+          comunicación en niños con TEA
+        </Link>{" "}
+        y la fluidez del habla cuando aparece{" "}
+        <Link href="/tartamudez">tartamudez</Link>.
+      </p>
+      <h2>¿Qué hace un fonoaudiólogo en general?</h2>
+      <p>
+        La fonoaudiología trabaja la comunicación humana en niños y adultos.
+        En términos generales, un fonoaudiólogo evalúa y trata el lenguaje,
+        el habla, la voz y la fluidez, y según su área de trabajo también
+        puede abordar aspectos relacionados con la audición o con los
+        movimientos de la boca y la cara (
+        <Link href="/glosario/praxias-orofaciales">praxias orofaciales</Link>
+        ). Cada profesional suele dedicarse a algunas de estas áreas y a un
+        grupo de edad.
+      </p>
+      <p>
+        En este sitio hay dos líneas: la fonoaudiología infantil, presencial
+        en Chillán, y la terapia de voz para adultos, que es online. Si la
+        consulta es por tu propia voz, revisa la página de{" "}
+        <Link href="/voz-online/fonoaudiologa-de-voz-online">
+          fonoaudióloga de voz online
+        </Link>
+        .
+      </p>
+      <h2>Cuándo consultar con una fonoaudióloga infantil</h2>
+      <p>
+        Algunas señales generales que suelen llevar a pedir una evaluación:
+      </p>
+      <ul>
+        <li>
+          En la casa se le entiende, pero fuera de ella cuesta seguirlo
+          cuando habla (
+          <Link href="/dislalia/lo-entienden-en-casa-no-afuera">
+            lo entienden en casa y no afuera
+          </Link>
+          ).
+        </li>
+        <li>
+          Parece comprender poco lo que le dicen o le cuesta seguir
+          instrucciones (
+          <Link href="/sintomas/mi-hijo-no-comprende-chillan">
+            mi hijo no comprende
+          </Link>
+          ).
+        </li>
+        <li>
+          No arma frases como otros niños de su edad (
+          <Link href="/sintomas/hijo-no-arma-frases-chillan">
+            no arma frases
+          </Link>
+          ).
+        </li>
+        <li>
+          El jardín o el colegio sugirió una evaluación (
+          <Link href="/preguntas/el-jardin-me-derivo-a-fonoaudiologia">
+            el jardín me derivó a fonoaudiología
+          </Link>
+          ).
+        </li>
+        <li>
+          Ya está en el colegio y le cuesta leer o escribir (
+          <Link href="/lectoescritura/le-cuesta-leer-en-primero">
+            le cuesta leer en primero
+          </Link>
+          ).
+        </li>
+      </ul>
+      <p>
+        Para revisar tu caso con más calma, lee{" "}
+        <Link href="/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo">
+          cuándo llevar a mi hijo al fonoaudiólogo
+        </Link>{" "}
+        y la guía de{" "}
+        <Link href="/recursos/senales-de-alerta-del-lenguaje-y-habla">
+          señales de alerta del lenguaje y el habla
+        </Link>
+        . Los{" "}
+        <Link href="/recursos/hitos-del-lenguaje-por-edad">
+          hitos del lenguaje por edad
+        </Link>{" "}
+        sirven como orientación general, no como diagnóstico.
+      </p>
       <h2>Qué se mira en la evaluación</h2>
       <p>
         La consulta parte por lo que tú ves en la casa y por lo que comenta el
