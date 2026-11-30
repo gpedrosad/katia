@@ -24,6 +24,21 @@ const faqs = [
       "La referencia publicada es de 1 o 2 palabras con significado, como «mamá», «papá» o «agua». También responde al nombre, comprende «no» y usa gestos para pedir o saludar. No hace falta una lista larga.",
   },
   {
+    question: "¿A qué edad hablan los bebés?",
+    answer:
+      "Las primeras palabras con significado suelen aparecer entre los 11 y los 14 meses. Algunos bebés dicen la primera a los 10 meses y otros a los 15. A los 18 meses la referencia es de 10 a 20 palabras o más, y hacia los 2 años, frases de dos palabras.",
+  },
+  {
+    question: "¿A los cuántos meses dicen «papá»?",
+    answer:
+      "En la misma ventana que las demás primeras palabras: entre los 11 y los 14 meses. Antes puede repetir sílabas que suenan parecido, pero todavía no es una palabra con significado. Cuenta como palabra cuando la usa para nombrar o llamar a papá.",
+  },
+  {
+    question: "¿Es normal que a los 12 meses solo balbucee?",
+    answer:
+      "Puede estar dentro de la ventana, que va de los 11 a los 14 meses. Mira si responde a su nombre, si entiende «no» o «adiós» y si usa gestos para pedir o saludar. Si a los 15–18 meses no hay palabras con significado, conviene consultar.",
+  },
+  {
     question: "¿Cuándo conviene consultar?",
     answer:
       "Si a los 18 meses no dice ninguna palabra con significado, conviene consultar. También si no responde al nombre de forma consistente o no muestra intención de comunicarse: gestos, balbuceo o contacto visual. No esperes a los 3 años para recién mirarlo.",
@@ -55,7 +70,7 @@ const articleJsonLd = {
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-25",
-  dateModified: "2026-10-25",
+  dateModified: "2026-11-30",
   author: {
     "@type": "Person",
     name: "Katia Domínguez",
@@ -94,6 +109,7 @@ export default function AQueEdadEmpiezaAHablarUnBebePage() {
           href: "/lenguaje-infantil/nino-de-18-meses-no-habla",
           label: "18 meses y todavía no habla",
         },
+        { href: "/lenguaje-infantil/habla-como-bebe", label: "Mi hijo habla como bebé" },
         {
           href: "/agendar-hora-fonoaudiologo-infantil-chillan",
           label: "Agendar la evaluación",
@@ -139,6 +155,54 @@ export default function AQueEdadEmpiezaAHablarUnBebePage() {
         «no» o «adiós» y señalar lo que quiere. Si solo balbucea y aún no dice
         ninguna, todavía estás dentro de esa ventana. Anota un ejemplo real de
         la semana, no un «no habla nada» general.
+      </p>
+
+      <h2>¿A los cuántos meses dice «papá» o «mamá»?</h2>
+      <p>
+        «Mamá», «papá» o «agua» son primeras palabras con significado y
+        aparecen en la misma ventana que las demás: entre los 11 y los 14
+        meses. No hay un mes distinto para «papá». Algunos bebés dicen la
+        primera a los 10 meses y otros a los 15.
+      </p>
+      <p>
+        Antes de eso puede repetir sílabas que suenan parecido, sin que todavía
+        sea una palabra con significado. Cuenta como palabra cuando la usa para
+        nombrar o pedir algo: dice «papá» cuando lo busca o lo ve llegar, o
+        «agua» cuando quiere tomar. La tabla completa por edades está en{" "}
+        <Link href="/recursos/hitos-del-lenguaje-por-edad">
+          hitos del lenguaje por edad
+        </Link>
+        .
+      </p>
+
+      <h2>Qué hace antes de hablar: balbuceo, «agu» y gestos</h2>
+      <p>
+        Antes de las primeras palabras aparecen los sonidos, como el «agu», y
+        el balbuceo. No hace falta fijar un mes para el «agu»: los sonidos y el
+        balbuceo vienen antes de las palabras, y el control de niño sano con el
+        pediatra los va revisando. Cerca de los 12 meses, la referencia
+        publicada es que balbucee con entonación e imite sonidos.
+      </p>
+      <p>
+        También se comunica sin palabras: señala lo que quiere, responde
+        cuando lo llaman por su nombre y usa gestos para pedir o saludar. Cerca
+        de los 12 meses, esos gestos ya pueden ir acompañados de 1 o 2 palabras
+        con significado. Si entiende lo que le dices pero no dice palabras, la
+        guía es{" "}
+        <Link href="/lenguaje-infantil/entiende-pero-no-habla">
+          entiende pero no habla
+        </Link>
+        .
+      </p>
+      <p>
+        En casa no necesitas material especial. Háblale mientras hacen cosas
+        juntos, como bañarlo, vestirlo o comer; nombra lo que está mirando; y,
+        después de decirle algo, espera un momento para que responda a su
+        manera, con un sonido, un gesto o una mirada. Más ideas en{" "}
+        <Link href="/recursos/estimular-lenguaje-en-casa">
+          estimular el lenguaje en casa
+        </Link>
+        .
       </p>
 
       <h2>Cuándo consultar</h2>
