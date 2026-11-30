@@ -2,6 +2,26 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-11-30 — Contenido nuevo: sin página nueva (skip) + boost de primeras palabras del bebé
+
+### Página nueva: skip
+- No se creó página. No hay demanda con impresiones sin URL que la justifique.
+- «consulta de logopedia online» (17–25 impr, pos 63–73) ya la cubre `/voz-online/logopedia-online-adultos` (creada el 26/11, todavía en ventana de medición).
+- El cluster «conciencia fonológica» (46 impr, pos 45) ya tiene `/glosario/conciencia-fonologica`: corresponde a boost, no a página nueva.
+- GSC no muestra demanda de mercados internacionales nuevos para `/voz-online` que justifique otra página.
+
+### `/lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe`
+- GSC 28 d (al 28/11): 141 impr, 0 clics, pos 10,4 (x14 vs ritmo previo). Está al borde de la página 1.
+- Queries 90 d atacadas: «a que edad hablan los bebes» (17 impr, p8,6), «a que edad los bebes hablan» (3, p9,3), «a q edad hablan los bebes» (2, p8,0), «a que edad habla un bebe» (2, p8,5), «a que meses hablan los bebes» (2, p10,5), «un bebe a que edad habla» (2, p9,5), «a los cuantos meses habla un bb» (1, p10), «a los cuantos meses dicen agu los bebes» (1, p7), «a los cuantos meses balbucea un bebe» (1, p39), «a los cuantos meses los bebes dicen papa» (1, p59), «a los cuantos meses los niños hablan» (1, p61), «a los cuantos años habla un bebe» (1, p62).
+- Nueva sección h2 «¿A los cuántos meses dice «papá» o «mamá»?»: la misma ventana de 11–14 meses (10 y 15 como extremos ya publicados), la diferencia entre repetir sílabas y decir una palabra con significado, y qué cuenta como palabra. Enlaza a hitos del lenguaje por edad.
+- Nueva sección h2 «Qué hace antes de hablar: balbuceo, «agu» y gestos»: sonidos y balbuceo sin fijar un mes nuevo (los revisa el control de niño sano), y la referencia de los 12 meses: balbuceo con entonación, imitar sonidos, señalar, responder al nombre y gestos con 1–2 palabras. Suma 3 ideas para casa. Enlaza a `/lenguaje-infantil/entiende-pero-no-habla` y `/recursos/estimular-lenguaje-en-casa`.
+- 3 FAQs nuevas (también en el FAQPage JSON-LD): «¿A qué edad hablan los bebés?», «¿A los cuántos meses dicen «papá»?» y «¿Es normal que a los 12 meses solo balbucee?». Solo usan las referencias publicadas: 11–14 meses, 18 meses con 10–20 palabras, 2 años con frases de dos palabras y consultar a los 15–18 meses.
+- Related: se agregó «Mi hijo habla como bebé» (`/lenguaje-infantil/habla-como-bebe`).
+- Article JSON-LD: dateModified 2026-11-30.
+- Sin cambios en TITLE, DESCRIPTION, lead ni keywords (quedan para la rutina CTR).
+
+Medir: 2026-12-14 (14 d) y 2026-12-28 (28 d)
+
 ## 2026-11-28 — Contenido nuevo: boost de /preguntas/que-hace-un-fonoaudiologo-infantil
 
 Hoy no se crea página nueva: la única oportunidad detectada (TEL vs TDL) ya está cubierta por la comparación TEL vs retraso reforzada el 26/11.
