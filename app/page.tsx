@@ -37,7 +37,7 @@ const WHATSAPP_LINK =
 const PAGE_PATH = "/";
 const HOME_TITLE = "Fonoaudióloga en Chillán | Fonoaudiología infantil";
 const HOME_DESCRIPTION =
-  "Fonoaudióloga y fonoaudiólogo en Chillán: fonoaudiología infantil, evaluación y terapia para niños. Voz online para adultos en todo Chile. Más de 20 años.";
+  "Katia Domínguez, fonoaudióloga en Chillán. Más de 20 años. Fonoaudiología infantil: evaluación y terapia para niños. Voz online para adultos en todo Chile.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,

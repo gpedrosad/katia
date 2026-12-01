@@ -770,9 +770,9 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     shortDescription:
       "Ejercicios de los músculos de la boca, lengua y cara.",
     category: "Intervención",
-    metaTitle: "Praxias orofaciales: qué son y para qué sirven",
+    metaTitle: "¿Qué son las praxias orofaciales y para qué sirven?",
     metaDescription:
-      "Qué son las praxias orofaciales (bucofaciales u orales): ejercicios de labios, lengua y mandíbula. Para qué sirven en dislalia y apraxia.",
+      "Las praxias orofaciales o bucofaciales son ejercicios de labios, lengua y mandíbula. Para qué sirven en terapia del habla, dislalia y apraxia.",
     keywords: [
       "qué son praxias orofaciales",
       "praxias orofaciales definición",
