@@ -2,6 +2,36 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-01 — Lote 41: retry CTR de praxias orofaciales (medición 14 d del 17/11) y meta del home
+
+Search Console (último día completo 2026-11-30). 90d: 177 clics / 23.986 impr / CTR 0.74 % / pos 8.5. 7d (2026-11-24..2026-11-30): 21 clics / 4.987 impr / CTR 0.42 % / pos 8.3 vs prev7 (2026-11-17..2026-11-23): 29 clics / 4.578 impr / CTR 0.63 % / pos 8.3. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-15 (14 d).
+
+### `/glosario/praxias-orofaciales`
+
+Antes: 28d (2026-11-03..2026-11-30): 2 clics / 370 impr / CTR 0.54 % / pos 7.9; 7d 0/104 vs prev7 0/90. Consultas: «praxias orofaciales» 1 clics/178 impr, pos 7.4; «para que sirven los ejercicios orofaciales» 0 clics/8 impr, pos 10.4; «orofaciales» 0 clics/7 impr, pos 15.6; «praxia que es» 0 clics/3 impr, pos 44.3.
+Consulta objetivo: «praxias orofaciales / que son las praxias orofaciales / para que sirven los ejercicios orofaciales». Title `Praxias orofaciales: qué son y para qué sirven` → `¿Qué son las praxias orofaciales y para qué sirven?`. Meta → «Las praxias orofaciales o bucofaciales son ejercicios de labios, lengua y mandíbula. Para qué sirven en terapia del habla, dislalia y apraxia.». H1: igual. Motivo: La caída 2/176 → 0/178 es poco significativa, por lo que no conviene volver sin más al title anterior. Se recupera el formato pregunta, que coincidía con el H1 y con «que son las praxias orofaciales» (pos 3,7), y se mantiene «para qué sirven» por «para que sirven los ejercicios orofaciales». La meta abre con la definición e incluye «bucofaciales» y «ejercicios».
+Modelo: claude-opus-5-5. Aplicado 2026-12-01. Medir 2026-12-15 (14 d).
+
+### `/`
+
+Antes: 28d (2026-11-03..2026-11-30): 7 clics / 730 impr / CTR 0.96 % / pos 5.4; 7d 0/168 vs prev7 0/243. Consultas: «fonoaudiologa» 0 clics/134 impr, pos 3.9; «fonoaudiologia» 0 clics/70 impr, pos 4.3; «fonoaudiólogo» 0 clics/63 impr, pos 4.4; «logopedia» 0 clics/18 impr, pos 7.2.
+Consulta objetivo: «fonoaudiologa / katia». Title `Fonoaudióloga en Chillán | Fonoaudiología infantil` → `Fonoaudióloga en Chillán | Fonoaudiología infantil`. Meta → «Katia Domínguez, fonoaudióloga en Chillán. Más de 20 años. Fonoaudiología infantil: evaluación y terapia para niños. Voz online para adultos en todo Chile.». H1: igual. Motivo: El title se mantiene porque se editó hace poco y aún no hay medición suficiente. Solo se corrige la meta: se quita el forzado «fonoaudióloga y fonoaudiólogo», se abre con el nombre (consulta «katia») y se conservan «Chillán» y «Más de 20 años».
+Modelo: claude-opus-5-5. Aplicado 2026-12-01. Medir 2026-12-15 (14 d).
+
+Nota de revisión (Grok Bot): Opus propuso abrir la meta con «Katia Lafono»; se corrigió a «Katia Domínguez», que es el nombre que usa el sitio.
+
+No aplicado: `/dislalia/no-pronuncia-la-s`: La única consulta visible («que quiere decir s», 1 impr.) no tiene relación con el tema. El title, el H1 y la meta actuales ya usan la formulación natural «Mi hijo no pronuncia la S» con respuesta directa y Chillán. Sin consultas reales que indiquen otra intención, cualquier cambio sería especulativo; conviene esperar más datos o revisar las consultas anonimizadas.
+
+### Mediciones (sin control, no causal)
+
+- L17 (11-17) `/glosario/praxias-orofaciales`: 2026-11-03..2026-11-16 2/176 (CTR 1.14 %, pos 8.4) → 2026-11-18..2026-11-30 0/178 (CTR 0.0 %, pos 7.6)
+- L17 (11-17) `/lectoescritura/confunde-letras-al-leer`: 2026-11-03..2026-11-16 0/73 (CTR 0.0 %, pos 7.3) → 2026-11-18..2026-11-30 0/57 (CTR 0.0 %, pos 6.6)
+- L21 (11-21, parcial 10d) `/comparaciones/dislexia-vs-dislalia`: 2026-11-11..2026-11-20 1/921 (CTR 0.11 %, pos 7.2) → 2026-11-21..2026-11-30 3/1760 (CTR 0.17 %, pos 7.4)
+- L21 (11-21, parcial 10d) `/comparaciones/dislalia-vs-disartria`: 2026-11-11..2026-11-20 2/551 (CTR 0.36 %, pos 6.9) → 2026-11-21..2026-11-30 0/867 (CTR 0.0 %, pos 7.0)
+
+Lectura: L17 se cierra (muestras chicas; solo praxias orofaciales empeoró de forma visible y se reintenta hoy). L21 es parcial (10 d) y se mide completo el 2026-12-05.
+
+
 ## 2026-11-30 — Contenido nuevo: sin página nueva (skip) + boost de primeras palabras del bebé
 
 ### Página nueva: skip
