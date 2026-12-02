@@ -2,6 +2,23 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-02 — Contenido nuevo: boost de pólipos en las cuerdas vocales (sin página nueva)
+
+### Nueva página: SKIP
+No se creó ninguna URL. Los huecos con demanda ya tienen página: conciencia fonológica (≈150 impr, pos 45) → `/glosario/conciencia-fonologica` y `/servicios/conciencia-fonologica-chillan`; cuerdas vocales/parálisis → `/voz-online/paralisis-cordal-rehabilitacion-online`. Una tercera URL canibalizaría. No hay demanda de un mercado internacional sin URL.
+
+### `/voz-online/polipos-en-las-cuerdas-vocales`
+Única página de voz adulta en crecimiento (x6,8; 52 impr en 28 d; pos media 18,4). Sin cambios en title, description, h1 ni respuesta rápida.
+- Nueva sección **«Síntomas de un pólipo en la cuerda vocal»** (después de «Para quién es»): señales generales como orientación, sin diagnosticar; aclara que otras lesiones dan señales parecidas y que solo el otorrino las distingue. Enlace a `/voz-online/voz-ronca-causas-tratamiento`. Queries: «polipo cuerdas vocales sintomas» (1 impr, p8), «polipos cuerdas vocales» (10 impr, p37,1), «pólipos en cuerdas vocales» (1 impr, p6).
+- Nueva sección **«Pólipos laríngeos y pólipos vocales: ¿es lo mismo?»**. Queries: «polipos laringeos» (3 impr, p29,3), «polipo vocal» (4 impr, p22,5).
+- Nueva sección **«¿Y en niños?»**: aclara que la terapia online es para adultos y que la voz del niño se evalúa en la consulta infantil presencial en Chillán (sin enlace: `/lenguaje-infantil` no figura en el contexto). Query: «tratamiento de pólipos vocales infantiles» (3 impr, p7,7).
+- 3 FAQs nuevas (síntomas; ¿se curan solos? → lo decide el otorrino; laríngeos vs. cuerdas vocales).
+- Keywords: + «síntomas de pólipos en las cuerdas vocales», «pólipos laríngeos», «pólipo vocal». Variantes con/sin tilde ya cubiertas: «polipo cuerda vocal» (2, p36), «pólipo cuerda vocal» (2, p43), «pólipo cuerdas vocales» (2, p45).
+
+Enlazado: ya está en `VOZ_ONLINE_SLUGS` (`lib/seo-routes.ts`), en la página de nódulos y en el hub; no se editaron otros archivos.
+
+Medir: 2026-12-16 (14 d) y 2026-12-30 (28 d)
+
 ## 2026-12-01 — Lote 41: retry CTR de praxias orofaciales (medición 14 d del 17/11) y meta del home
 
 Search Console (último día completo 2026-11-30). 90d: 177 clics / 23.986 impr / CTR 0.74 % / pos 8.5. 7d (2026-11-24..2026-11-30): 21 clics / 4.987 impr / CTR 0.42 % / pos 8.3 vs prev7 (2026-11-17..2026-11-23): 29 clics / 4.578 impr / CTR 0.63 % / pos 8.3. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-15 (14 d).

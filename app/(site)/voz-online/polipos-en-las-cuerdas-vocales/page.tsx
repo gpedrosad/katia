@@ -20,6 +20,9 @@ export const metadata = buildPageMetadata({
     "polipo cuerda vocal",
     "terapia de voz online",
     "fonoaudióloga voz online",
+    "síntomas de pólipos en las cuerdas vocales",
+    "pólipos laríngeos",
+    "pólipo vocal",
   ],
 });
 
@@ -43,6 +46,21 @@ const faqItems = [
     question: "¿La terapia del pólipo es online y en español?",
     answer:
       "Sí, si eres adulto. Es por videollamada, en español, y la hora se coordina por WhatsApp según tu zona horaria. La fonoaudiología infantil de esta consulta sigue siendo presencial en Chillán.",
+  },
+  {
+    question: "¿Cuáles son los síntomas de un pólipo en las cuerdas vocales?",
+    answer:
+      "En general se mencionan una voz ronca o áspera que dura, una voz que se quiebra o cambia de tono, cansancio al hablar y la sensación de tener algo en la garganta. Son señales de orientación, no un diagnóstico: otras lesiones dan señales parecidas y solo el otorrino las distingue mirando las cuerdas.",
+  },
+  {
+    question: "¿Los pólipos vocales se curan solos?",
+    answer:
+      "Eso lo decide el otorrino según tu caso, después de mirar las cuerdas y hacer los controles que él indique. La terapia de voz online acompaña ese plan con higiene vocal y técnica, por videollamada, en español, para adultos.",
+  },
+  {
+    question: "¿Los pólipos laríngeos son lo mismo que los pólipos en las cuerdas vocales?",
+    answer:
+      "Son formas de nombrar la misma zona: las cuerdas vocales están en la laringe. El informe del otorrino usa el término que corresponda en tu caso. Si en el informe aparece otra palabra, se la muestras a la fonoaudióloga en la sesión.",
   },
 ];
 
@@ -129,6 +147,58 @@ export default function PoliposCuerdasVocalesPage() {
                 terapia de voz online
               </Link>
               .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-fuchsia-950">
+              Síntomas de un pólipo en la cuerda vocal
+            </h2>
+            <p>
+              Estas son señales que se mencionan en general cuando se habla de
+              un pólipo en la cuerda vocal. Sirven como orientación para
+              decidir el paso siguiente, no para diagnosticarte:
+            </p>
+            <ul>
+              <li>Voz ronca o áspera que dura y no se va.</li>
+              <li>Voz que se quiebra o cambia de tono sin que lo busques.</li>
+              <li>Cansancio al hablar, sobre todo al final del día.</li>
+              <li>Sensación de tener algo en la garganta.</li>
+            </ul>
+            <p>
+              Señales parecidas aparecen también con nódulos y con otras
+              lesiones de las cuerdas. Solo el otorrino las distingue, porque
+              mira las cuerdas directamente. Si tu caso es una voz ronca que no
+              cede, revisa también{" "}
+              <Link href="/voz-online/voz-ronca-causas-tratamiento">
+                ronquera persistente
+              </Link>
+              .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-fuchsia-950">
+              Pólipos laríngeos y pólipos vocales: ¿es lo mismo?
+            </h2>
+            <p>
+              Son formas de nombrar la misma zona: las cuerdas vocales están en
+              la laringe, por eso vas a leer «pólipo laríngeo», «pólipo vocal»
+              o «pólipo en la cuerda vocal». El informe del otorrino usa el
+              término que corresponda en tu caso. Si en el informe aparece otra
+              palabra, se la muestras a la fonoaudióloga en la sesión y la
+              revisan juntas.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-fuchsia-950">¿Y en niños?</h2>
+            <p>
+              La terapia de voz online de esta página es para adultos. Si un
+              niño tiene la voz ronca o te hablaron de un pólipo vocal
+              infantil, el primer paso es el otorrino, y la voz del niño se
+              evalúa en la consulta infantil presencial en Chillán. La hora se
+              coordina por WhatsApp.
             </p>
           </section>
 
