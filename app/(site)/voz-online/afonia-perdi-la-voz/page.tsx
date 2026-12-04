@@ -21,6 +21,9 @@ export const metadata = buildPageMetadata({
     "perdí la voz",
     "terapia de voz online",
     "afonía tratamiento",
+    "no tengo voz",
+    "qué hacer si me quedé sin voz",
+    "afonía o disfonía",
   ],
 });
 
@@ -44,6 +47,21 @@ const faqItems = [
     question: "¿Atienden esta afonía en todo Chile?",
     answer:
       "Sí, si eres adulto. La hora se coordina por WhatsApp. La fonoaudiología infantil sigue siendo presencial en Chillán.",
+  },
+  {
+    question: "¿Qué hago si me quedé sin voz de repente?",
+    answer:
+      "Cuida la voz mientras consultas: haz períodos de silencio vocal durante el día, habla lo menos posible y sin forzar, no carraspees y no grites. Si la voz se apagó de golpe, te duele hablar o te falta el aire, consulta al otorrino. Él mira las cuerdas, y la videollamada no reemplaza ese examen.",
+  },
+  {
+    question: "¿Puedo hablar en susurros si estoy afónica?",
+    answer:
+      "Conviene preguntarlo en la evaluación, porque depende de cómo lo hagas. La indicación general de la higiene vocal es descansar la voz: silencio vocal durante el día, no carraspear y no gritar.",
+  },
+  {
+    question: "¿Puedo hacer terapia de voz online si vivo fuera de Chile?",
+    answer:
+      "Sí, si eres adulto. Las sesiones son en español, por videollamada desde Chile. La hora se coordina por WhatsApp según tu zona horaria.",
   },
 ];
 
@@ -73,7 +91,7 @@ export default function AfoniaPerdiLaVozPage() {
     url: `${SITE_URL}${PATH}`,
     inLanguage: "es-CL",
     datePublished: "2026-10-21",
-    dateModified: "2026-10-30",
+    dateModified: "2026-12-04",
   };
 
   return (
@@ -132,6 +150,34 @@ export default function AfoniaPerdiLaVozPage() {
 
           <section>
             <h2 className="text-2xl font-bold text-rose-950">
+              No tengo voz: qué hacer hoy
+            </h2>
+            <p>
+              Si hoy no te sale la voz, o te sale muy poca, lo general es darle
+              descanso mientras consultas. Si estás afónica o afónico y no
+              puedes hablar, la{" "}
+              <Link href="/voz-online/higiene-vocal-cuidado-voz">
+                higiene vocal
+              </Link>{" "}
+              de esta consulta parte por lo básico:
+            </p>
+            <ul>
+              <li>Haz períodos de silencio vocal durante el día.</li>
+              <li>Habla lo menos posible y sin forzar.</li>
+              <li>No carraspees.</li>
+              <li>No grites.</li>
+            </ul>
+            <p>
+              Son cuidados generales. No reemplazan la evaluación ni el examen
+              del otorrino. Si la voz se apagó de golpe, te duele hablar o te
+              falta el aire, revisa la lista de cuándo ver al otorrino primero
+              y la pregunta «¿Me quedé sin voz: tengo que ver al otorrino?» en
+              las preguntas frecuentes, más abajo.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
               Qué es la afonía y cuándo ayuda la terapia
             </h2>
             <p>
@@ -168,6 +214,72 @@ export default function AfoniaPerdiLaVozPage() {
                 terapia vocal para docentes
               </Link>
               .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
+              Afonía o disfonía: quedarte sin voz o tener la voz ronca
+            </h2>
+            <p>
+              Se confunden seguido. La afonía es cuando no sale voz. La
+              disfonía es cuando la voz sale, pero ronca, débil o te cuesta
+              sacarla. Si lo tuyo es ronquera que no se va, mira{" "}
+              <Link href="/voz-online/voz-ronca-causas-tratamiento">
+                voz ronca: causas y tratamiento
+              </Link>
+              . El trabajo por videollamada está en{" "}
+              <Link href="/voz-online/tratamiento-disfonia-online">
+                tratamiento de disfonía online
+              </Link>
+              . En los dos casos, el otorrino es quien mira las cuerdas.
+            </p>
+            <h3 className="text-xl font-semibold text-rose-950">
+              Cuando se te va la voz seguido
+            </h3>
+            <p>
+              Si la voz se te apaga una y otra vez, conviene revisar en qué
+              momentos pasa. Estos temas ya están tratados en el sitio:
+            </p>
+            <ul>
+              <li>
+                Si se te va después de enfermarte, conviene revisar cómo la
+                usas mientras te recuperas:{" "}
+                <Link href="/voz-online/voz-despues-de-un-resfrio">
+                  voz después de un resfrío
+                </Link>
+                .
+              </li>
+              <li>
+                La tensión puede relacionarse con una voz que se cierra o se
+                apaga:{" "}
+                <Link href="/voz-online/disfonia-por-estres">
+                  disfonía por estrés
+                </Link>
+                .
+              </li>
+              <li>
+                Si te dijeron que el ácido podría influir, conviene revisarlo
+                con tu médico:{" "}
+                <Link href="/voz-online/reflujo-y-voz">reflujo y voz</Link>.
+              </li>
+              <li>
+                Si la voz se agota al final de un día de hablar mucho, puede
+                relacionarse con{" "}
+                <Link href="/voz-online/fatiga-vocal-tratamiento-online">
+                  fatiga vocal
+                </Link>
+                .
+              </li>
+            </ul>
+            <p>
+              La terapia de voz online es para adultos, en español y por
+              videollamada, con la hora coordinada por WhatsApp. Si vives fuera
+              de Chile, mira{" "}
+              <Link href="/voz-online/terapia-de-voz-desde-otro-pais">
+                terapia de voz desde otro país
+              </Link>
+              : la hora se ajusta a tu zona horaria.
             </p>
           </section>
 

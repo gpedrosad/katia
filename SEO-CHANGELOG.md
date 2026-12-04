@@ -2,6 +2,33 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-04 — Contenido nuevo: sin página nueva (skip TEL vs TDL) + boost de afonía
+
+### Nueva página: SKIP
+- No se crea ninguna URL. La única demanda sin URL propia es TEL vs TDL (90 d): «diferencia entre tel y tdl» 31 impr, pos 22,6; «tel o tdl» 26 impr, pos 7,5; «tdl y tel es lo mismo» 21 impr, pos 10,8; «tel y tdl es lo mismo» 15 impr, pos 9,1.
+- Esas queries ya rankean en `/comparaciones/tel-vs-retraso-del-lenguaje`. El 26/11 se le agregó la sección TEL vs TDL y está en medición (14 d el 10/12). Una URL nueva la canibalizaría antes de medir. Se reevalúa después del 24/12.
+- En voz online no aparecen nuevos mercados con demanda en GSC.
+
+### `/voz-online/afonia-perdi-la-voz`
+- Contexto GSC 28 d: 76 impr, 1 clic, pos 7,6 (x5,6 vs el ritmo previo).
+- Queries 90 d: «no tengo voz» 2 impr, pos 11; «que hacer si se me fue la voz» 1, pos 11; «quede sin voz» 1, pos 7; «perdí la voz» 1, pos 1; «que hacer si no tengo voz» 1, pos 1; «que hacer si estoy afonica y no puedo hablar» 1, pos 1; «ausencia de voz» 1, pos 34; «afonia total» 1, pos 62.
+- Nueva sección H2 «No tengo voz: qué hacer hoy», después de «Para quién es»:
+  - Usa solo los cuidados de higiene vocal que ya estaban en la página: silencio vocal durante el día, no carraspear, no gritar. Se suma la formulación general «habla lo menos posible y sin forzar».
+  - Remite a la lista y a la FAQ existentes sobre cuándo ir al otorrino, sin plazos nuevos.
+  - Enlaza a higiene vocal.
+- Nueva sección H2 «Afonía o disfonía: quedarte sin voz o tener la voz ronca»:
+  - Define afonía y disfonía, con enlaces a voz ronca y a tratamiento de disfonía online.
+  - Bloque H3 «Cuando se te va la voz seguido», con lenguaje no causal. Enlaza a voz después de un resfrío, disfonía por estrés, reflujo y voz y fatiga vocal.
+  - Cierra con un enlace a terapia de voz desde otro país.
+- 3 FAQs nuevas (strings planos, sin enlaces; no consta que GeoFAQ acepte markdown):
+  - «¿Qué hago si me quedé sin voz de repente?»
+  - «¿Puedo hablar en susurros si estoy afónica?» (sin afirmar daño: se deriva a la evaluación)
+  - «¿Puedo hacer terapia de voz online si vivo fuera de Chile?»
+- keywords: + «no tengo voz», «qué hacer si me quedé sin voz», «afonía o disfonía».
+- `dateModified` en WebPage JSON-LD: 2026-10-30 → 2026-12-04. Sin cambios en TITLE, DESCRIPTION, PATH, H1 ni Service JSON-LD.
+
+Medir: 2026-12-18 (14 d) y 2027-01-01 (28 d)
+
 ## 2026-12-02 — Contenido nuevo: boost de pólipos en las cuerdas vocales (sin página nueva)
 
 ### Nueva página: SKIP
