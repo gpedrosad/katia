@@ -20,7 +20,7 @@ export function Header() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
+          <Link href="/" prefetch={false} className="flex items-center gap-2">
             <span className="text-xl font-bold text-gray-900">
               Katia Domínguez
             </span>
@@ -41,7 +41,7 @@ export function Header() {
               href="https://wa.me/56995497838?text=Hola%2C%20quiero%20agendar%20una%20hora"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-green-500 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-600"
+              className="rounded-full bg-green-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-800"
             >
               Agendar hora
             </a>
@@ -83,7 +83,7 @@ export function Header() {
                 href="https://wa.me/56995497838?text=Hola%2C%20quiero%20agendar%20una%20hora"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 rounded-full bg-green-500 px-4 py-3 text-center font-semibold text-white transition-colors hover:bg-green-600"
+                className="mt-2 rounded-full bg-green-700 px-4 py-3 text-center font-semibold text-white transition-colors hover:bg-green-800"
               >
                 Agendar hora por WhatsApp
               </a>

@@ -312,7 +312,7 @@ export default function FonoaudiologaNinosChillanPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
 
-      <div className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
+      <main className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
         {/* Hero Section */}
         <section className="relative overflow-hidden px-4 pb-16 pt-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-6xl">
@@ -490,13 +490,13 @@ export default function FonoaudiologaNinosChillanPage() {
                 </p>
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li>
-                    → <Link href="/tratamientos/retraso-del-lenguaje-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Tratamiento del retraso del lenguaje en Chillán</Link>
+                    → <Link href="/tratamientos/retraso-del-lenguaje-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Tratamiento del retraso del lenguaje en Chillán</Link>
                   </li>
                   <li>
-                    → <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">TEL / TDL (Trastorno Específico del Lenguaje)</Link>
+                    → <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">TEL / TDL (Trastorno Específico del Lenguaje)</Link>
                   </li>
                   <li>
-                    → <Link href="/servicios/terapia-lenguaje-infantil" className="font-medium text-rose-600 underline hover:text-rose-700">Terapia de lenguaje infantil</Link>
+                    → <Link href="/servicios/terapia-lenguaje-infantil" className="font-medium text-rose-700 underline hover:text-rose-800">Terapia de lenguaje infantil</Link>
                   </li>
                 </ul>
               </div>
@@ -509,16 +509,16 @@ export default function FonoaudiologaNinosChillanPage() {
                 </p>
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li>
-                    → <Link href="/tratamientos/dislalia-infantil-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Dislalia (errores de pronunciación)</Link>
+                    → <Link href="/tratamientos/dislalia-infantil-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Dislalia (errores de pronunciación)</Link>
                   </li>
                   <li>
-                    → <Link href="/tratamientos/trastorno-fonologico-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Tratamiento del trastorno fonológico en Chillán</Link>
+                    → <Link href="/tratamientos/trastorno-fonologico-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Tratamiento del trastorno fonológico en Chillán</Link>
                   </li>
                   <li>
-                    → <Link href="/tratamientos/retraso-del-habla-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Retraso del habla</Link>
+                    → <Link href="/tratamientos/retraso-del-habla-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Retraso del habla</Link>
                   </li>
                   <li>
-                    → <Link href="/tratamientos/apraxia-del-habla-infantil-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Apraxia del habla infantil</Link>
+                    → <Link href="/tratamientos/apraxia-del-habla-infantil-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Apraxia del habla infantil</Link>
                   </li>
                 </ul>
               </div>
@@ -531,13 +531,13 @@ export default function FonoaudiologaNinosChillanPage() {
                 </p>
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li>
-                    → <Link href="/servicios/dificultades-lectoescritura" className="font-medium text-rose-600 underline hover:text-rose-700">Dificultades de lectoescritura</Link>
+                    → <Link href="/servicios/dificultades-lectoescritura" className="font-medium text-rose-700 underline hover:text-rose-800">Dificultades de lectoescritura</Link>
                   </li>
                   <li>
-                    → <Link href="/servicios/conciencia-fonologica-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Conciencia fonológica</Link>
+                    → <Link href="/servicios/conciencia-fonologica-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Conciencia fonológica</Link>
                   </li>
                   <li>
-                    → <Link href="/chillan/dislexia" className="font-medium text-rose-600 underline hover:text-rose-700">Dislexia y fonoaudiología</Link>
+                    → <Link href="/chillan/dislexia" className="font-medium text-rose-700 underline hover:text-rose-800">Dislexia y fonoaudiología</Link>
                   </li>
                 </ul>
               </div>
@@ -550,13 +550,13 @@ export default function FonoaudiologaNinosChillanPage() {
                 </p>
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li>
-                    → <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">TEL / TDL en Chillán</Link>
+                    → <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">TEL / TDL en Chillán</Link>
                   </li>
                   <li>
-                    → <Link href="/servicios/tea-trastorno-espectro-autista" className="font-medium text-rose-600 underline hover:text-rose-700">Apoyo en TEA (comunicación)</Link>
+                    → <Link href="/servicios/tea-trastorno-espectro-autista" className="font-medium text-rose-700 underline hover:text-rose-800">Apoyo en TEA (comunicación)</Link>
                   </li>
                   <li>
-                    → <Link href="/servicios/informe-fonoaudiologico-pie-chillan" className="font-medium text-rose-600 underline hover:text-rose-700">Informe fonoaudiológico PIE</Link>
+                    → <Link href="/servicios/informe-fonoaudiologico-pie-chillan" className="font-medium text-rose-700 underline hover:text-rose-800">Informe fonoaudiológico PIE</Link>
                   </li>
                 </ul>
               </div>
@@ -744,21 +744,21 @@ export default function FonoaudiologaNinosChillanPage() {
             <p className="mt-6 text-center text-sm text-gray-600">
               <Link
                 href="/recursos"
-                className="font-medium text-rose-600 underline hover:text-rose-700"
+                className="font-medium text-rose-700 underline hover:text-rose-800"
               >
                 Guías para padres
               </Link>
               {" · "}
               <Link
                 href="/sintomas"
-                className="font-medium text-rose-600 underline hover:text-rose-700"
+                className="font-medium text-rose-700 underline hover:text-rose-800"
               >
                 Ver índice de síntomas
               </Link>
               {" · "}
               <Link
                 href="/chillan"
-                className="font-medium text-rose-600 underline hover:text-rose-700"
+                className="font-medium text-rose-700 underline hover:text-rose-800"
               >
                 Todas las patologías en Chillán
               </Link>
@@ -823,20 +823,18 @@ export default function FonoaudiologaNinosChillanPage() {
             </p>
           </div>
         </section>
+      </main>
 
-        {/* Footer */}
-        <footer className="bg-gray-950 px-4 py-8 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl text-center text-sm text-gray-400">
-            <p>© {new Date().getFullYear()} Katia Domínguez - Fonoaudióloga</p>
-            <p className="mt-2">
-              Fonoaudióloga en Chillán • Terapia de lenguaje para niños
-            </p>
-          </div>
-        </footer>
+      <footer className="bg-gray-950 px-4 py-8 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl text-center text-sm text-gray-400">
+          <p>© {new Date().getFullYear()} Katia Domínguez - Fonoaudióloga</p>
+          <p className="mt-2">
+            Fonoaudióloga en Chillán • Terapia de lenguaje para niños
+          </p>
+        </div>
+      </footer>
 
-        {/* Sticky WhatsApp Button */}
-        <StickyWhatsApp href={WHATSAPP_HREF} />
-      </div>
+      <StickyWhatsApp href={WHATSAPP_HREF} />
     </>
   );
 }

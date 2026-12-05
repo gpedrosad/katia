@@ -32,7 +32,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
       />
       <nav
         aria-label="Breadcrumb"
-        className="mb-6 text-sm text-gray-500"
+        className="mb-6 text-sm text-gray-600"
       >
         <ol className="flex flex-wrap items-center gap-2">
           {items.map((item, index) => (
@@ -45,7 +45,8 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
               {item.href && index < items.length - 1 ? (
                 <Link
                   href={item.href}
-                  className="hover:text-rose-600 hover:underline"
+                  prefetch={false}
+                  className="hover:text-rose-700 hover:underline"
                 >
                   {item.label}
                 </Link>

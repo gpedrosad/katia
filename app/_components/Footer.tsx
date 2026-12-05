@@ -193,10 +193,10 @@ export function Footer() {
               Fonoaudióloga en Chillán con más de 20 años de experiencia en
               evaluación y tratamiento de trastornos del lenguaje y comunicación.
             </p>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-gray-400">
               📍 {SERVICE_AREA_CITY}, {SERVICE_AREA_REGION}, Chile
             </p>
-            <p className="mt-2 text-sm text-gray-500">
+            <p className="mt-2 text-sm text-gray-400">
               📞 {BUSINESS_PHONE_DISPLAY}
             </p>
             <p className="mt-3">
@@ -362,11 +362,11 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-gray-800 pt-8 text-center">
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-400">
             © {new Date().getFullYear()} Katia Domínguez - Fonoaudióloga en
             Chillán
           </p>
-          <p className="mt-2 text-xs text-gray-600">
+          <p className="mt-2 text-xs text-gray-400">
             Especialista en terapia de lenguaje infantil, trastornos del habla y
             comunicación
           </p>

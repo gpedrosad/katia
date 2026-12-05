@@ -1,5 +1,3 @@
-"use client";
-
 interface ConcernCardProps {
   emoji: string;
   title: string;

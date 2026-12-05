@@ -56,12 +56,11 @@ export function AdsGoogleBadge({ className = "" }: { className?: string }) {
       href={GOOGLE_PROFILE_HREF}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Google, ${GOOGLE_REVIEWS_AGGREGATE.ratingValue} de 5, ${GOOGLE_REVIEWS_AGGREGATE.reviewCount} reseñas`}
       className={`inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-sm shadow-sm ring-1 ring-stone-200/80 transition-colors hover:bg-stone-50 ${className}`}
     >
       <GoogleMark className="h-4 w-4 shrink-0" />
-      <span className="font-semibold text-amber-600" aria-hidden>
-        ★ {GOOGLE_REVIEWS_AGGREGATE.ratingValue}
+      <span className="font-semibold text-amber-700">
+        <span aria-hidden>★</span> {GOOGLE_REVIEWS_AGGREGATE.ratingValue}
       </span>
       <span className="text-stone-600">
         Google · {GOOGLE_REVIEWS_AGGREGATE.reviewCount} reseñas
@@ -108,8 +107,9 @@ export function AdsGoogleReviews({
               }`}
             >
               <div className="flex items-center justify-between gap-2">
-                <p className="text-amber-500 text-sm" aria-label="5 de 5">
-                  ★★★★★
+                <p className="text-sm text-amber-700">
+                  <span aria-hidden>★★★★★</span>
+                  <span className="sr-only">5 de 5</span>
                 </p>
                 <GoogleMark className="h-4 w-4 opacity-90" />
               </div>

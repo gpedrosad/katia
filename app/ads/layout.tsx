@@ -9,6 +9,7 @@ export default function AdsLayout({ children }: { children: React.ReactNode }) {
         <div className="mx-auto flex max-w-3xl items-center justify-between px-4 py-3 sm:px-6">
           <Link
             href="/"
+            prefetch={false}
             className="text-sm font-semibold tracking-tight text-rose-900"
           >
             {BUSINESS_NAME}

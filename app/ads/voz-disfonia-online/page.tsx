@@ -1,4 +1,3 @@
-import Image from "next/image";
 import dynamic from "next/dynamic";
 import {
   CalendarClock,
@@ -13,6 +12,9 @@ import {
 import { AdsStickyCta } from "@/app/ads/_components/AdsStickyCta";
 import { buildNoIndexMetadata } from "@/lib/seo";
 import { BUSINESS_NAME } from "@/lib/site";
+import portrait240 from "./_assets/retrato-240.webp";
+import portrait480 from "./_assets/retrato-480.webp";
+import portrait640 from "./_assets/retrato-640.webp";
 
 /** FAQ con JS solo cuando hace falta (acordeón). */
 const AdsFaq = dynamic(
@@ -32,8 +34,9 @@ export const metadata = buildNoIndexMetadata(
 const WA_MSG =
   "Hola, llegué por Google. Quiero terapia de voz / tratamiento de disfonía online.";
 
-/** Foto Ads optimizada (~79 KB). No usar el PNG 6 MB del sitio. */
-const HERO_IMAGE = "/katia-ads-hero.jpg";
+const HERO_SRC_SET = `${portrait240.src} 240w, ${portrait480.src} 480w, ${portrait640.src} 640w`;
+const HERO_SIZES =
+  "(min-width: 1024px) 422px, (min-width: 768px) calc((100vw - 96px) / 2.2), 240px";
 
 /** Adulto/voz primero; resto para llenar grilla desktop (6 = 2×3). */
 const REVIEW_INDEXES = [5, 4, 0, 1, 2, 3] as const;
@@ -120,7 +123,7 @@ export default function AdsVozDisfoniaPage() {
                 <WhatsAppCTA message={WA_MSG} className={CTA_CLASS}>
                   Quiero ayuda con mi voz
                 </WhatsAppCTA>
-                <p className="text-xs text-stone-500">
+                <p className="text-xs text-stone-600">
                   Te respondemos hoy · sin compromiso
                 </p>
               </div>
@@ -128,17 +131,20 @@ export default function AdsVozDisfoniaPage() {
 
             <div className="mx-auto w-full max-w-[240px] md:max-w-none">
               <div className="ads-photo-settle relative aspect-[4/5] overflow-hidden rounded-3xl bg-rose-100 shadow-xl ring-1 ring-rose-200/60">
-                <Image
-                  src={HERO_IMAGE}
+                {/* Las variantes WebP se sirven desde el build, sin pasar por el optimizador de imágenes. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={portrait480.src}
+                  srcSet={HERO_SRC_SET}
+                  sizes={HERO_SIZES}
                   alt={`${BUSINESS_NAME}, fonoaudióloga — terapia de voz online`}
-                  fill
-                  className="object-cover object-top"
-                  priority
+                  width={480}
+                  height={600}
+                  className="absolute inset-0 h-full w-full object-cover object-top"
                   fetchPriority="high"
-                  quality={75}
-                  sizes="(max-width: 768px) 240px, 320px"
+                  decoding="async"
                 />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-rose-950/85 to-transparent p-4 pt-10">
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-rose-950/85 via-rose-950/75 via-[calc(100%-2.5rem)] to-transparent p-4 pt-10">
                   <p className="text-sm font-semibold text-white">
                     {BUSINESS_NAME}
                   </p>
@@ -232,7 +238,7 @@ export default function AdsVozDisfoniaPage() {
               Empezar por WhatsApp
             </WhatsAppCTA>
           </div>
-          <p className="mx-auto mt-8 max-w-xs text-[11px] leading-relaxed text-stone-400">
+          <p className="mx-auto mt-8 max-w-xs text-[11px] leading-relaxed text-stone-600">
             Orientación clínica · no reemplaza urgencia ni evaluación ORL si
             corresponde
           </p>

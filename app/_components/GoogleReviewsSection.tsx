@@ -62,7 +62,7 @@ export function GoogleReviewsSection({
         ))}
       </div>
 
-      <p className="mt-8 text-center text-sm text-gray-500">
+      <p className="mt-8 text-center text-sm text-gray-600">
         Reseñas verificadas en Google Business Profile.
       </p>
       <p className="mt-4 flex flex-col items-center gap-2 text-center sm:flex-row sm:justify-center sm:gap-6">
@@ -70,7 +70,7 @@ export function GoogleReviewsSection({
           href={GOOGLE_REVIEWS_LIST_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-lg font-medium text-rose-600 hover:underline"
+          className="text-lg font-medium text-rose-700 hover:underline"
         >
           Ver todas las reseñas en Google →
         </a>
@@ -78,7 +78,7 @@ export function GoogleReviewsSection({
           href={GOOGLE_BUSINESS_PROFILE_LIST_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-base font-medium text-gray-700 hover:text-rose-600 hover:underline"
+          className="text-base font-medium text-gray-700 hover:text-rose-700 hover:underline"
         >
           Ver ficha en Google Maps →
         </a>
