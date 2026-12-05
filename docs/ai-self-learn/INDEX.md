@@ -1,6 +1,6 @@
 # INDEX — hechos densos (leer primero)
 
-Actualizado: **2026-11-10**
+Actualizado: **2026-12-05**
 
 ## Identidad / NAP
 
@@ -9,7 +9,7 @@ Actualizado: **2026-11-10**
 - Tel: `+56995497838` / display `9 9549 7838` (Ads/GBP/WhatsApp = mismo número)
 - Área: Chillán, Región de Ñuble, CL — **sin calle pública** (se da por WhatsApp)
 - Horario atención: lun–vie **10:00–18:00** (alineado GBP; antes schema 09:00)
-- Web canónica: `https://www.katialafono.cl` (apex → www 308)
+- Web canónica: `https://www.katialafono.cl` · **verificado 2026-12-04**: HTTPS con www y rutas sin slash final → 200 directo; apex → www en un 308. Para Lighthouse usar la canónica. Ver [medición](../../REPORTE-PERF-A11Y.md).
 
 ## Google Business Profile
 
