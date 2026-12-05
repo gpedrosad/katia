@@ -6,9 +6,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
 
 const PAGE_PATH = "/comparaciones/dislalia-vs-disartria";
-const TITLE = "Dislalia y disartria: cuál es la diferencia";
+const TITLE = "Dislalia y disartria en niños: cómo suena cada una";
 const DESCRIPTION =
-  "Diferencia: la dislalia cambia sonidos sueltos; la disartria altera el habla por una base neuromuscular. Evaluación en Chillán.";
+  "¿Habla arrastrada o solo cambia un sonido? La dislalia afecta sonidos sueltos; la disartria, la calidad global del habla. Evaluación en Chillán.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
@@ -60,7 +60,7 @@ const articleJsonLd = {
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-24",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-05",
   author: {
     "@type": "Person",
     name: "Katia Domínguez",

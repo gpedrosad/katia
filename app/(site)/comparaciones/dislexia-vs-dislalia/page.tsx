@@ -5,9 +5,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
 
 const PAGE_PATH = "/comparaciones/dislexia-vs-dislalia";
-const TITLE = "Dislexia y dislalia: diferencia entre leer y pronunciar";
+const TITLE = "Dislexia y dislalia en niños: cómo distinguirlas";
 const DESCRIPTION =
-  "Diferencia: la dislalia dificulta pronunciar sonidos al hablar; la dislexia, leer y escribir. Pueden coincidir. Evaluación en Chillán.";
+  "¿Tu hijo cambia sonidos al hablar o le cuesta leer? La dislalia se escucha al hablar; la dislexia se nota al leer y escribir. Evaluación en Chillán.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
@@ -78,7 +78,7 @@ const articleJsonLd = {
     "@id": `${SITE_URL}${PAGE_PATH}`,
   },
   datePublished: "2026-10-23",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-05",
 };
 
 const faqJsonLd = {

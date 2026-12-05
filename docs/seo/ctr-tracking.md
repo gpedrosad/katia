@@ -1,5 +1,29 @@
 # CTR tracking — Katia (katialafono.cl)
 
+## 2026-12-05 — Lote CTR 2026-12-05: reintento de dislexia vs dislalia y dislalia vs disartria (medición 14 d del 21/11)
+
+Search Console (último día completo 2026-12-04). 90d: 188 clics / 27.056 impr / CTR 0.69 % / pos 8.6. 7d (2026-11-28..2026-12-04): 23 clics / 5.185 impr / CTR 0.44 % / pos 9.4 vs prev7 (2026-11-21..2026-11-27): 29 clics / 4.938 impr / CTR 0.59 % / pos 8.4. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-19 (14 d).
+
+### `/comparaciones/dislexia-vs-dislalia`
+
+Antes: 28d (2026-11-07..2026-12-04): 4 clics / 3985 impr / CTR 0.10 % / pos 7.1; 7d 1/1210 vs prev7 2/1255. Consultas: «dislexia y dislalia» 1 clics/1483 impr, pos 8.2; «dislalia y dislexia» 1 clics/741 impr, pos 8.0; «diferencia entre dislexia y dislalia» 0 clics/264 impr, pos 4.8; «dislexia o dislalia» 0 clics/135 impr, pos 6.5.
+Consulta objetivo: «dislexia y dislalia». Title `Dislexia y dislalia: diferencia entre leer y pronunciar` → `Dislexia y dislalia en niños: cómo distinguirlas`. Meta → «¿Tu hijo cambia sonidos al hablar o le cuesta leer? La dislalia se escucha al hablar; la dislexia se nota al leer y escribir. Evaluación en Chillán.». H1: Dislexia y dislalia en niños: cómo distinguirlas. Motivo: Cambio de enfoque: la meta abre con una pregunta sobre lo que la familia observa en su hijo y el title promete cómo distinguirlas en niños. Mantiene la consulta principal exacta al inicio. dateModified no aparece en el fragmento y se dejó sin cambiar.
+Modelo: claude-opus-5-5. Aplicado 2026-12-05. Medir 2026-12-19 (14 d).
+
+### `/comparaciones/dislalia-vs-disartria`
+
+Antes: 28d (2026-11-07..2026-12-04): 2 clics / 2015 impr / CTR 0.10 % / pos 7.0; 7d 0/502 vs prev7 0/626. Consultas: «dislalia y disartria» 1 clics/920 impr, pos 7.0; «disartria y dislalia» 0 clics/468 impr, pos 7.2; «dislalia o disartria» 0 clics/117 impr, pos 7.6; «diferencia entre dislalia y disartria» 0 clics/39 impr, pos 5.3.
+Consulta objetivo: «dislalia y disartria». Title `Dislalia y disartria: cuál es la diferencia` → `Dislalia y disartria en niños: cómo suena cada una`. Meta → «¿Habla arrastrada o solo cambia un sonido? La dislalia afecta sonidos sueltos; la disartria, la calidad global del habla. Evaluación en Chillán.». H1: Dislalia y disartria en niños: cómo suena cada una. Motivo: Nuevo ángulo con «cómo suena» y «en niños», usando la descripción auditiva que ya está en las FAQ (habla arrastrada frente a un sonido suelto), en lugar de la palabra «diferencia» ya probada.
+Modelo: claude-opus-5-5. Aplicado 2026-12-05. Medir 2026-12-19 (14 d).
+
+### Mediciones (sin control, no causal)
+
+- L21 (11-21, completa 14d) `/comparaciones/dislexia-vs-dislalia`: 2026-11-07..2026-11-20 1/1520 (CTR 0.07 %, pos 6.9) → 2026-11-21..2026-12-04 3/2465 (CTR 0.12 %, pos 7.2)
+- L21 (11-21, completa 14d) `/comparaciones/dislalia-vs-disartria`: 2026-11-07..2026-11-20 2/887 (CTR 0.23 %, pos 7.2) → 2026-11-21..2026-12-04 0/1128 (CTR 0.0 %, pos 6.9)
+
+Lectura: L21 cerrada (14 d completos). Mejoró o se mantiene: kit-pergola, elegir-sillas, cada-cuanto-ir-al-psicologo (se dejan). Sin mejora o peor: dislexia-vs-dislalia (0,07 → 0,12 %, sigue muy bajo), dislalia-vs-disartria (0,23 → 0 %) y cuanto-cobra-un-psicologo (0,42 → 0,18 %): reintento hoy con Opus 5.5. agendapp-vs-agendapro 0 → 0 con caída de posición (7,9 → 11,4): problema de posición, no se reintenta snippet.
+
+
 ## 2026-12-01 — Lote 41: retry CTR de praxias orofaciales (medición 14 d del 17/11) y meta del home
 
 Search Console (último día completo 2026-11-30). 90d: 177 clics / 23.986 impr / CTR 0.74 % / pos 8.5. 7d (2026-11-24..2026-11-30): 21 clics / 4.987 impr / CTR 0.42 % / pos 8.3 vs prev7 (2026-11-17..2026-11-23): 29 clics / 4.578 impr / CTR 0.63 % / pos 8.3. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-15 (14 d).
