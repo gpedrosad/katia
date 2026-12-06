@@ -23,4 +23,10 @@ export const LECTOESCRITURA_ARTICULOS = [
     summary:
       "La palabra de la profesora no cierra el nombre. Qué mira la evaluación.",
   },
+  {
+    href: "/lectoescritura/habilidades-de-conciencia-fonologica",
+    title: "Habilidades de conciencia fonológica",
+    summary:
+      "Palabra, sílaba, rima y fonema: qué mira cada una y cómo jugarla en casa.",
+  },
 ] as const;

@@ -46,6 +46,16 @@ const faqItems = [
     answer:
       "Sí, si eres adulta. La hora se coordina por WhatsApp. La fonoaudiología infantil sigue siendo presencial en Chillán.",
   },
+  {
+    question: "¿Hasta qué edad te puede cambiar la voz?",
+    answer:
+      "No hay una edad fija. La voz no queda igual para siempre y puede cambiar en distintas etapas de la vida adulta, incluida la menopausia y los años que siguen. Un cambio no es un problema por sí solo. Si dura o te molesta, conviene consultar; si es una ronquera que se queda, primero el otorrino.",
+  },
+  {
+    question: "¿Se puede trabajar la voz con ejercicios en esta etapa?",
+    answer:
+      "Sí, se puede trabajar cómo usas la voz: la respiración al hablar, la tensión del cuello, el carraspeo y la higiene vocal. Los ejercicios se eligen después de escucharte en la evaluación vocal online. No prometen devolver la voz de antes y el avance depende de cada persona.",
+  },
 ];
 
 export default function VozYMenopausiaPage() {
@@ -115,6 +125,81 @@ export default function VozYMenopausiaPage() {
           cuerdas. En la{" "}
           <Link href="/voz-online/evaluacion-vocal-online">evaluación vocal online</Link> se
           escucha cómo hablas. Esa hora no reemplaza la nasofibrolaringoscopía.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">¿Hasta qué edad puede cambiar la voz?</h2>
+        <p>
+          La voz no queda fija en un momento de la vida. Además de los cambios de la infancia y la
+          adolescencia, en la adultez puede seguir moviéndose: con etapas hormonales como la
+          menopausia, con el uso que le das, con el cansancio o con los años. No hay una edad en la
+          que se «cierre».
+        </p>
+        <p>
+          Notar la voz distinta no significa, por sí solo, que algo ande mal. A veces es parte de la
+          etapa y se puede convivir con ese cambio. Si dura, te molesta o te limita para trabajar o
+          conversar, vale la pena consultar. Los cambios que se asocian a la edad tienen su propia
+          página:{" "}
+          <Link href="/voz-online/presbifonia">cambios de la voz con la edad (presbifonía)</Link>.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">
+          Qué puedes trabajar en terapia de voz online
+        </h2>
+        <p>El trabajo parte de lo que se escucha en tu forma de hablar y se ajusta a tu día:</p>
+        <ul>
+          <li>
+            <strong>Higiene vocal:</strong> revisar hábitos concretos, como hablar mucho rato
+            seguido, subir la voz sobre el ruido o no hacer pausas. Más detalle en{" "}
+            <Link href="/voz-online/higiene-vocal-cuidado-voz">cuidado de la voz</Link>.
+          </li>
+          <li>
+            <strong>Respiración al hablar:</strong> coordinar el aire con las frases para no
+            terminarlas forzando la voz.
+          </li>
+          <li>
+            <strong>Tensión del cuello:</strong> notar cuándo aprietas el cuello o la mandíbula al
+            hablar y practicar formas de hablar con menos esfuerzo.
+          </li>
+          <li>
+            <strong>Carraspeo:</strong> darte cuenta de cuándo aparece y practicar alternativas
+            para no convertirlo en costumbre.
+          </li>
+        </ul>
+        <p>
+          El punto de partida es la{" "}
+          <Link href="/voz-online/evaluacion-vocal-online">evaluación vocal online</Link>. A partir
+          de ahí se arma un plan de práctica; no hay un resultado garantizado y cada persona avanza
+          a su ritmo.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">Si usas la voz en tu trabajo</h2>
+        <p>
+          Si eres docente o pasas muchas horas hablando —en sala de clases, atención de público,
+          reuniones o teléfono—, un cambio de la voz se nota más porque casi no tiene descanso. En
+          terapia se mira tu jornada real: cuándo puedes hacer pausas, cómo te haces escuchar sin
+          apretar y qué hábitos de{" "}
+          <Link href="/voz-online/higiene-vocal-cuidado-voz">higiene vocal</Link> caben en tu
+          rutina. El panorama completo del servicio está en{" "}
+          <Link href="/voz-online/fonoaudiologa-de-voz-online">
+            fonoaudióloga de voz online
+          </Link>
+          .
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">Cómo es la atención</h2>
+        <p>
+          La terapia de voz es en español y por videollamada, con atención desde Chile para adultas
+          en todo el país. Si vives fuera de Chile y prefieres trabajar tu voz en español, también
+          puedes consultar: el horario se coordina por WhatsApp considerando tu zona horaria, y las
+          sesiones se hacen desde tu casa o tu lugar de trabajo.
         </p>
       </section>
     </VoiceClusterPage>
