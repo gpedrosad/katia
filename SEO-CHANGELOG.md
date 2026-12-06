@@ -2,6 +2,25 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-06 — Contenido nuevo: habilidades de conciencia fonológica + boost voz y menopausia
+
+### `/lectoescritura/habilidades-de-conciencia-fonologica` (nueva)
+- Página nueva con el patrón de `escribe-letras-al-reves` (GuiaPage, articleJsonLd, faqJsonLd, CTA WhatsApp).
+- Objetivo: separar la intención «habilidades/actividades» de la intención «definición», que ya cubre `/glosario/conciencia-fonologica` (p9–10 en consultas de definición). La nueva página resume la definición en dos líneas y enlaza al glosario.
+- Contenido: habilidades por nivel (palabra, sílaba, rima/intrasilábica, fonema) con un ejemplo cotidiano en español de cada una; diferencia conciencia fonológica vs fonémica (fonema ≠ letra); juegos en casa (palmas por sílabas, rimas, veo veo con sonidos, lectura compartida); relación con lectoescritura; aclaración frente a dislexia/dislalia; cuándo consultar (solo señales del glosario, sin edades ni cifras); evaluación presencial en Chillán.
+- Enlaces internos: glosario, `/lectoescritura/le-cuesta-leer-en-primero`, `/lectoescritura/confunde-letras-al-leer`, `/comparaciones/dislexia-vs-dislalia`, `/servicios/conciencia-fonologica-chillan`, `/servicios/dificultades-lectoescritura`.
+- Title: «Habilidades de conciencia fonológica y fonémica» (47 car.). Description: 139 car. 4 FAQ.
+- Cableado: agregada al final de `LECTOESCRITURA_ARTICULOS` en `app/lectoescritura/articulos.ts`. Enlace desde `/glosario/conciencia-fonologica` (seeAlso) agregado a mano.
+- Queries reales (GSC 90 d, al 2026-12-04, hoy solo rankea el glosario): «habilidades de conciencia fonologica» 11 impr p35,5; «habilidades conciencia fonologica» 8 impr p56,1; «conciencia fonémica» 3 impr p28,3; «conciencia fonologica importancia» 2 impr p35,5; cabeza «conciencia fonologica» 60 impr p47,8 y «conciencia fonológica» 15 impr p51,9.
+
+### `/voz-online/voz-y-menopausia` (boost)
+- Sin cambios en TITLE, DESCRIPTION, quickAnswer ni secciones existentes.
+- Nuevas secciones: «¿Hasta qué edad puede cambiar la voz?» (cualitativa, sin edades ni cifras, enlace a `/voz-online/presbifonia`); «Qué puedes trabajar en terapia de voz online» (higiene vocal, respiración al hablar, tensión del cuello, carraspeo; enlaces a `/voz-online/higiene-vocal-cuidado-voz` y `/voz-online/evaluacion-vocal-online`; sin promesas de resultado); «Si usas la voz en tu trabajo» (docentes y quienes hablan muchas horas; enlace a `/voz-online/fonoaudiologa-de-voz-online`; ); «Cómo es la atención» (español, videollamada desde Chile, coordinación por WhatsApp para quienes viven fuera de Chile).
+- 2 FAQ nuevas: «¿Hasta qué edad te puede cambiar la voz?» y «¿Se puede trabajar la voz con ejercicios en esta etapa?».
+- Datos: 54 impr en 28 d, pos 8,8, en alza; query real «hasta que edad te puede cambiar la voz» 2 impr p9,5.
+
+Medir: 2026-12-20 (14 d) y 2027-01-03 (28 d)
+
 ## 2026-12-05 — Lote CTR 2026-12-05: reintento de dislexia vs dislalia y dislalia vs disartria (medición 14 d del 21/11)
 
 Search Console (último día completo 2026-12-04). 90d: 188 clics / 27.056 impr / CTR 0.69 % / pos 8.6. 7d (2026-11-28..2026-12-04): 23 clics / 5.185 impr / CTR 0.44 % / pos 9.4 vs prev7 (2026-11-21..2026-11-27): 29 clics / 4.938 impr / CTR 0.59 % / pos 8.4. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-19 (14 d).

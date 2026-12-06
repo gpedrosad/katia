@@ -413,6 +413,10 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     relatedSlugs: ["dislexia", "trastorno-fonologico"],
     seeAlso: [
       {
+        href: "/lectoescritura/habilidades-de-conciencia-fonologica",
+        label: "las habilidades de conciencia fonológica y cómo jugarlas en casa",
+      },
+      {
         href: "/servicios/conciencia-fonologica-chillan",
         label: "la conciencia fonológica en la consulta",
       },
