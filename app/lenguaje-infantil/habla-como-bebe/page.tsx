@@ -23,6 +23,21 @@ const faqs = [
     answer:
       "Eso ya es un dato de claridad, no solo de «tono de bebé». Si personas que no viven con él no lo siguen, conviene evaluar aunque en casa la conversación funcione.",
   },
+  {
+    question: "¿Hablarle como bebé a mi hijo atrasa su lenguaje?",
+    answer:
+      "Hablarle con frases cortas, una entonación marcada y repitiendo palabras es una forma cálida de acompañarlo. Lo que conviene evitar es copiar sus errores o festejarlos, porque así escucha el mismo modelo que ya tiene. Devuélvele la palabra bien dicha dentro de la conversación.",
+  },
+  {
+    question: "¿Por qué mi hijo de 7 años habla como bebé?",
+    answer:
+      "Puede haber sonidos que aún no logra, patrones de simplificación, hábitos como el chupete o la mamadera, o un momento emocional como la llegada de un hermano. Desde la casa es difícil saber cuál pesa más. Si se mantiene, a esa edad conviene una evaluación del habla.",
+  },
+  {
+    question: "¿Debo corregirlo cada vez que habla aniñado?",
+    answer:
+      "No hace falta. Si es un sonido que no logra, marcárselo a cada rato no le enseña a decirlo y puede tensarlo; si es una voz aniñada que aparece solo en ciertos momentos, respóndele con tu voz habitual y la palabra bien dicha. Anotar cuándo aparece te sirve más que corregirlo cada vez.",
+  },
 ];
 
 export const metadata = guiaMetadata({
@@ -124,6 +139,96 @@ export default function HablaComoBebePage() {
         con{" "}
         <Link href="/fonoaudiologa-ninos-chillan">Katia Domínguez</Link>.
       </p>
+      <section>
+        <h2>¿Está mal hablarle como bebé a tu hijo?</h2>
+        <p>
+          Depende de qué entiendas por «hablarle como bebé». Con un niño
+          pequeño, muchas familias hablan de forma natural con frases cortas,
+          una entonación más marcada y repitiendo las mismas palabras en la
+          rutina. Esa forma cálida le ayuda a seguir la conversación y no es el
+          problema.
+        </p>
+        <p>
+          Otra cosa es copiar sus errores: decirle «ete» porque él lo dice así,
+          o celebrar la palabra mal dicha como la gracia de la casa. Ahí el
+          modelo que escucha es el mismo que ya tiene. Lo que sí ayuda es
+          devolverle la palabra bien dicha dentro de la frase («sí, quieres
+          leche»), sin pedirle que la repita ni marcarle el error. Cómo hacerlo
+          sin presión está en{" "}
+          <Link href="/preguntas/conviene-corregir-cuando-habla-mal">
+            ¿conviene corregir cuando habla mal?
+          </Link>
+        </p>
+      </section>
+      <section>
+        <h2>¿Por qué un niño de 7 años habla como bebé?</h2>
+        <p>
+          Cuando un niño ya en edad escolar sigue sonando aniñado, no hay una
+          sola explicación. Estas son algunas causas posibles, y ninguna se
+          confirma o se descarta solo mirando desde la casa:
+        </p>
+        <ul>
+          <li>
+            <strong>Sonidos que aún no logra.</strong> Uno o varios sonidos que
+            cambia u omite, como en las palabras recortadas de más arriba. Es
+            el terreno de la <Link href="/dislalia">dislalia</Link>.
+          </li>
+          <li>
+            <strong>Patrones de simplificación.</strong> No es un sonido
+            suelto: acorta palabras o reemplaza grupos de sonidos de forma
+            parecida en muchas palabras. Eso se mira como{" "}
+            <Link href="/tratamientos/trastorno-fonologico-chillan">
+              trastorno fonológico
+            </Link>
+            .
+          </li>
+          <li>
+            <strong>Hábitos como chupete o mamadera.</strong> Si estuvieron
+            presentes por más tiempo, vale la pena contarlo en la evaluación.
+            Lo revisamos en{" "}
+            <Link href="/guias-padres/chupete-mamadera-y-habla">
+              chupete, mamadera y habla
+            </Link>
+            .
+          </li>
+          <li>
+            <strong>Un momento emocional.</strong> Un cambio en la familia,
+            como la llegada de un hermano, a veces coincide con un habla más
+            chica. Si además otro hermano contesta por él, mira{" "}
+            <Link href="/guias-padres/cuando-el-hermano-habla-por-el">
+              cuando el hermano habla por él
+            </Link>
+            .
+          </li>
+        </ul>
+        <p>
+          A esta edad, si el habla aniñada se mantiene en el tiempo y no es
+          algo de un momento puntual, conviene una{" "}
+          <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
+            evaluación del habla
+          </Link>{" "}
+          en vez de seguir esperando. Lleva las notas de la semana que
+          describimos arriba.
+        </p>
+      </section>
+      <section>
+        <h2>¿Es pronunciación o es una forma de pedir atención?</h2>
+        <p>
+          Una pista práctica es mirar dónde aparece. Si el mismo sonido le
+          cuesta en todo contexto (jugando, contando algo, tranquilo o
+          apurado), se parece más a pronunciación. Si habla claro la mayor
+          parte del día y cambia a una voz aniñada solo en ciertos momentos,
+          por ejemplo al pedir algo o cuando está cansado, puede tener más que
+          ver con cómo busca cercanía.
+        </p>
+        <p>
+          Esto orienta, no diagnostica: las dos cosas pueden mezclarse. Si no
+          sabes a quién consultar primero, revisa{" "}
+          <Link href="/preguntas/fonoaudiologo-o-psicologo">
+            ¿fonoaudiólogo o psicólogo?
+          </Link>
+        </p>
+      </section>
     </GuiaPage>
   );
 }

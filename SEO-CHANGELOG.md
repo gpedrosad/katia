@@ -2,6 +2,19 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-08 — Contenido nuevo: boost de «habla como bebé»
+
+### `/lenguaje-infantil/habla-como-bebe`
+- Contexto GSC: 311 impresiones en 28 días, posición media 7,9, ritmo x3,5 respecto al período previo, 0 clics.
+- Queries reales atacadas: «como hablar como bebe» (10 impr / pos 7,8 en 28 d; 17 impr / pos 7,8 en 90 d), «porque un niño de 7 años habla como bebé» (4 impr / pos 10,5 en 90 d), «hablar como bebe» (2 impr / pos 11 en 90 d).
+- Nueva sección «¿Está mal hablarle como bebé a tu hijo?»: diferencia entre la forma cálida de hablarle a un niño pequeño y copiar o festejar sus errores; modelar la palabra bien dicha sin presión. Enlace a `/preguntas/conviene-corregir-cuando-habla-mal`.
+- Nueva sección «¿Por qué un niño de 7 años habla como bebé?»: causas posibles en lenguaje simple (sonidos que aún no logra, patrones de simplificación, chupete/mamadera, momento emocional o llegada de un hermano) y recomendación de evaluar si se mantiene. Enlaces a `/dislalia`, `/tratamientos/trastorno-fonologico-chillan`, `/guias-padres/chupete-mamadera-y-habla`, `/guias-padres/cuando-el-hermano-habla-por-el`, `/servicios/evaluacion-del-habla-infantil-chillan`.
+- Nueva sección «¿Es pronunciación o es una forma de pedir atención?»: pista práctica (todo contexto vs. solo ciertos momentos), sin diagnosticar. Enlace a `/preguntas/fonoaudiologo-o-psicologo`.
+- 3 FAQ nuevas en el array `faqs` (se reflejan también en el FAQPage vía `faqJsonLd(faqs)`).
+- Sin cambios en title, description, metadata ni h1. La página no tiene campo dateModified/updated, así que no se modificó.
+
+Medir: 2026-12-22 (14 d) y 2027-01-05 (28 d)
+
 ## 2026-12-06 — Contenido nuevo: habilidades de conciencia fonológica + boost voz y menopausia
 
 ### `/lectoescritura/habilidades-de-conciencia-fonologica` (nueva)
