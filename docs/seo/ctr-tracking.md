@@ -1,5 +1,24 @@
 # CTR tracking — Katia (katialafono.cl)
 
+## 2026-12-09 — Lote CTR 2026-12-09: tercer intento de hitos del lenguaje por edad + JSON-LD alineado
+
+Search Console (último día completo 2026-12-08). 90d: 191 clics / 29.159 impr / CTR 0.66 % / pos 8.8. 7d (2026-12-02..2026-12-08): 15 clics / 4.671 impr / CTR 0.32 % / pos 10.5 vs prev7 (2026-11-25..2026-12-01): 22 clics / 5.096 impr / CTR 0.43 % / pos 8.3. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días (02–08/12). Hoy se midió a 14 d el lote del 25/11 (antes 11–24/11 vs después 25/11–08/12). Medir 2026-12-23 (14 d).
+
+### `/recursos/hitos-del-lenguaje-por-edad`
+
+Antes: 28d (2026-11-11..2026-12-08): 3 clics / 1318 impr / CTR 0.23 % / pos 8.0; 7d 0/605 vs prev7 1/356. Consultas: «a que edad hablan los niños» 0 clics/208 impr, pos 8.8; «a que edad empiezan a hablar los bebés» 0 clics/33 impr, pos 9.9; «a qué edad hablan los bebés» 0 clics/29 impr, pos 10.2; «a que edad hablan los bebes» 0 clics/23 impr, pos 7.0.
+Consulta objetivo: «a que edad hablan los niños». Title `¿A qué edad hablan los niños? Hitos del lenguaje por edad` → `¿A qué edad hablan los niños? Hitos de 11 meses a 5 años`. Meta → «Los niños empiezan a hablar entre los 11 y 14 meses. A los 2 años dicen unas 50 palabras. Revisa los hitos hasta los 5 años y cuándo consultar.». H1: igual. Motivo: El title (56 caracteres) recupera el dato concreto que tuvo mejor CTR (0,29 %) y lo amplía al rango hasta los 5 años para posicionar la página como guía de hitos por edad, no solo de bebés. La meta (143 caracteres) da la respuesta directa con datos del texto y suma «cuándo consultar» como motivo de clic. Además, se alinea webPageJsonLd.name con el title final.
+Modelo: claude-opus-5-5. Aplicado 2026-12-09. Medir 2026-12-23 (14 d).
+
+Nota de revisión (Grok Bot): la meta vieja estaba repetida 3 veces (metadata, Article y WebPage JSON-LD) y Article.headline también tenía el title del 04/11; se alinearon los tres con el title y la meta nuevos. dateModified sin tocar.
+
+### Mediciones (sin control, no causal)
+
+- L25 (11-25, 14d) `/recursos/primera-evaluacion-fonoaudiologica-infantil`: 2026-11-11..2026-11-24 2/156 (CTR 1.28 %, pos 6.8) → 2026-11-25..2026-12-08 1/158 (CTR 0.63 %, pos 8.4)
+
+Lectura: L25 cerrada (14 d). medidas-y-madera-puertas empeoró (0,48 → 0,28 %, posición estable 4,8 → 4,5): hoy se revierte al snippet del 08/11 (el mejor medido, 0,61 %). puertas-de-madera-con-vidrio 1,37 → 0,15 % (ya revertida el 07/12; se mide el 21/12). primera-evaluacion-fonoaudiologica-infantil 2/156 → 1/158 con caída de posición 6,8 → 8,4 (muestra chica; se deja). agenda-para-psicologos 1/98 → 4/98 (1,02 → 4,08 %) aunque la posición bajó 6,6 → 10,4: se deja.
+
+
 ## 2026-12-05 — Lote CTR 2026-12-05: reintento de dislexia vs dislalia y dislalia vs disartria (medición 14 d del 21/11)
 
 Search Console (último día completo 2026-12-04). 90d: 188 clics / 27.056 impr / CTR 0.69 % / pos 8.6. 7d (2026-11-28..2026-12-04): 23 clics / 5.185 impr / CTR 0.44 % / pos 9.4 vs prev7 (2026-11-21..2026-11-27): 29 clics / 4.938 impr / CTR 0.59 % / pos 8.4. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días ni las del test Opus 11-08 (medición 28 d el 2026-12-06). Medir 2026-12-19 (14 d).
