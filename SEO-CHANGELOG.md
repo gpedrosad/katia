@@ -2,6 +2,27 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-10 — Contenido nuevo: expansión de /preguntas/es-normal-no-pronunciar-la-r-a-los-4 (BOOST, sin página nueva)
+
+### `/preguntas/es-normal-no-pronunciar-la-r-a-los-4`
+- Contexto (28 d hasta 2026-12-08): 96 impresiones, posición media 8,7, impresiones creciendo x2,7, 0 clics. Las queries muestran intención general sobre la R, no solo a los 4 años:
+  - «mi hijo no pronuncia la r»: 4 impr, pos 24,8, 0 clics
+  - «a que edad se pronuncia la r»: 2 impr, pos 17, 0 clics
+  - «a que edad pronuncian la r»: 2 impr, pos 26, 0 clics
+  - «hasta que edad es normal no poder pronunciar la r»: 1 impr, pos 12, 0 clics
+  - (90 d) «mi hija no puede pronunciar la r»: 1 impr, pos 22, 0 clics
+- Se agregaron 3 secciones antes de «Dónde seguir leyendo»:
+  - «¿A qué edad se pronuncia la R?»: referencia publicada de erre fuerte hacia los 5 o 6 años, mayoría de sonidos más consolidada hacia los 4, ritmo individual y distinción R suave («pera») vs erre fuerte («perro»), sin edades para la R suave ni grupos consonánticos.
+  - «Mi hijo no pronuncia la R: cuándo consultar»: señales (varios sonidos, poca inteligibilidad fuera de la casa, frustración o evitación, erre ausente pasados los 5 o 6) y rol de la evaluación del habla para distinguir dislalia de otra dificultad.
+  - «¿Hasta qué edad es normal no decir la R?»: respuesta directa en la primera oración con la referencia de 5 o 6 años, matizada con la referencia publicada de 4 o 5 años cuando hay varios errores.
+- Enlaces internos nuevos en el cuerpo: /preguntas/a-que-edad-se-le-entiende, /dislalia/lo-entienden-en-casa-no-afuera, /servicios/evaluacion-del-habla-infantil-chillan, /dislalia, /preguntas/hay-que-esperar-a-los-4-anos, /dislalia/cambia-sonidos-al-hablar, /preguntas/conviene-corregir-cuando-habla-mal.
+- 3 FAQs nuevas: «¿A qué edad se pronuncia la R?», «¿Hasta qué edad es normal no pronunciar la R?», «¿Es lo mismo no decir la R que no decir la RR?».
+- `tambien`: se agregó /preguntas/hay-que-esperar-a-los-4-anos.
+- Sin cambios en TITLE, H1, DESCRIPTION, answer, metadata ni bloques existentes.
+
+Medir: 2026-12-24 (14 d) y 2027-01-07 (28 d)
+Copy: claude-opus-5-5 (effort high) vía API de Anthropic; revisado y aplicado por Grok Bot (run-2026-12-10).
+
 ## 2026-12-09 — Lote CTR 2026-12-09: tercer intento de hitos del lenguaje por edad + JSON-LD alineado
 
 Search Console (último día completo 2026-12-08). 90d: 191 clics / 29.159 impr / CTR 0.66 % / pos 8.8. 7d (2026-12-02..2026-12-08): 15 clics / 4.671 impr / CTR 0.32 % / pos 10.5 vs prev7 (2026-11-25..2026-12-01): 22 clics / 5.096 impr / CTR 0.43 % / pos 8.3. Copy: claude-opus-5-5 (effort high) vía API de Anthropic, revisado y aplicado por Grok Bot. No se tocaron páginas editadas en los últimos 7 días (02–08/12). Hoy se midió a 14 d el lote del 25/11 (antes 11–24/11 vs después 25/11–08/12). Medir 2026-12-23 (14 d).
