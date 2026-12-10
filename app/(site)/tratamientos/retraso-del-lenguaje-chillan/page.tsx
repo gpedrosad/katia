@@ -4,6 +4,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/retraso-del-lenguaje-chillan";
 const WHATSAPP_LINK = whatsappUrl(
@@ -95,7 +96,7 @@ const serviceJsonLd = {
   name: "Tratamiento de retraso del lenguaje infantil",
   description:
     "Evaluación y terapia fonoaudiológica para niños con retraso del lenguaje expresivo o mixto en Chillán.",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   serviceType: "Terapia de lenguaje infantil",
 };
@@ -109,7 +110,7 @@ const medicalWebPageJsonLd = {
   description:
     "Tratamiento presencial del retraso del lenguaje en Chillán: para quién es, qué incluye la evaluación y cómo son las sesiones.",
   dateModified: "2026-10-19",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@id": `${SITE_URL}${PAGE_PATH}#service` },
 };
 

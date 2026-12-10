@@ -5,6 +5,7 @@ import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/recursos/estimular-lenguaje-en-casa";
 const WHATSAPP_HREF = whatsappUrl(
@@ -66,18 +67,12 @@ export const metadata = buildPageMetadata({
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: "Cómo empezar la terapia de lenguaje en casa",
   description:
     "Cómo empezar y cómo hacer terapia de lenguaje en casa: modela, expande y no interrogues. Complementa la evaluación en Chillán y no la reemplaza.",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

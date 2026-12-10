@@ -52,7 +52,7 @@ export default function NodulosVocalesPage() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     name: "Nódulos Vocales - Tratamiento Online",
-    medicalSpecialty: "SpeechTherapy",
+    medicalSpecialty: "https://schema.org/SpeechPathology",
     about: {
       "@type": "MedicalCondition",
       name: "Nódulos Vocales",

@@ -10,8 +10,8 @@ import {
 } from "@/lib/site";
 import { GOOGLE_REVIEWS_AGGREGATE } from "@/lib/google-reviews";
 import {
-  MEDICAL_BUSINESS_ID,
   buildMedicalBusinessJsonLd,
+  buildPersonJsonLd,
 } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/sobre-katia-dominguez-fonoaudiologa-chillan";
@@ -19,9 +19,9 @@ const WHATSAPP_LINK = whatsappUrl("Hola, quiero agendar una evaluación con Kati
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Katia Domínguez, fonoaudióloga en Chillán",
+  title: "Katia Domínguez: fonoaudióloga infantil en Chillán",
   description:
-    "Katia Domínguez, fonoaudióloga infantil en Chillán. U. de Chile, +20 años en lenguaje, habla, TEL y lectoescritura.",
+    "Fonoaudióloga titulada en la Universidad de Chile, con postítulo en trastorno fonológico y más de 20 años en lenguaje, habla y lectoescritura infantil.",
   keywords: [
     "Katia Domínguez",
     "katia dominguez",
@@ -95,14 +95,7 @@ const faqs = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Person",
-      "@id": `${SITE_URL}/#person`,
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga Infantil",
-      url: SITE_URL,
-      worksFor: { "@id": MEDICAL_BUSINESS_ID },
-    },
+    buildPersonJsonLd(),
     buildMedicalBusinessJsonLd({
       description:
         "Fonoaudióloga infantil en Chillán. Evaluación y terapia de lenguaje, habla, TEL, TEA y lectoescritura.",

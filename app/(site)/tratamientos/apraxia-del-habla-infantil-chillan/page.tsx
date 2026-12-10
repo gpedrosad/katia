@@ -4,6 +4,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/apraxia-del-habla-infantil-chillan";
 const WHATSAPP_LINK = whatsappUrl("Hola, sospecho apraxia del habla en mi hijo. Busco evaluación en Chillán");
@@ -51,7 +52,7 @@ const serviceJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#service`,
   name: "Tratamiento de apraxia del habla infantil",
   description: "Terapia fonoaudiológica para apraxia del habla infantil (CAS) en Chillán.",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   serviceType: "Terapia de motricidad del habla",
   dateModified: "2026-10-16",

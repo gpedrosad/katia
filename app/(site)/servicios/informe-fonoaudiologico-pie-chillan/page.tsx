@@ -3,11 +3,7 @@ import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
-import {
-  SERVICE_AREA_CITY,
-  SERVICE_AREA_COUNTRY,
-  SERVICE_AREA_REGION,
-} from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const faqItems = [
   {
@@ -55,17 +51,7 @@ export default function InformePiePage() {
     name: "Informe Fonoaudiológico para PIE",
     description:
       "Elaboración de informes fonoaudiológicos con test estandarizados (TEPROSIF-R, TECAL, STSG) válidos para ingresar al Programa de Integración Escolar y escuelas de lenguaje en la comuna de Chillán.",
-    provider: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: SERVICE_AREA_CITY,
-        addressRegion: SERVICE_AREA_REGION,
-        addressCountry: SERVICE_AREA_COUNTRY,
-      },
-    },
+    provider: { "@id": MEDICAL_BUSINESS_ID },
     areaServed: "Chillán, Región de Ñuble",
     dateModified: "2026-10-16",
   };

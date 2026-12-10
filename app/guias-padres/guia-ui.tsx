@@ -10,6 +10,7 @@ import {
   BUSINESS_PHONE_DISPLAY,
   SITE_URL,
 } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 export type Faq = {
   question: string;
@@ -61,21 +62,14 @@ export function articleJsonLd(input: {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: `${SITE_URL}/opengraph-image`,
     headline: input.headline,
     description: input.description,
     inLanguage: "es-CL",
     datePublished: "2026-10-17",
     dateModified: "2026-10-17",
-    author: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      url: `${SITE_URL}/sobre-katia-dominguez-fonoaudiologa-chillan`,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Katia Domínguez - Fonoaudióloga",
-      url: SITE_URL,
-    },
+    author: PERSON_REF,
+    publisher: BUSINESS_REF,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": url,

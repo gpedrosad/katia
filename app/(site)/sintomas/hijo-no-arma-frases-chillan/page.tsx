@@ -56,7 +56,7 @@ const medicalWebPageJsonLd = {
   name: "No arma frases a los 2 o 3 años: cuándo consultar en Chillán",
   description:
     "A los 3 años se esperan oraciones de 3 o 4 palabras. Si a los 3, o con 3 años y medio, sigue en palabras sueltas, pide evaluación en Chillán.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Retraso del lenguaje expresivo" },
 };
 

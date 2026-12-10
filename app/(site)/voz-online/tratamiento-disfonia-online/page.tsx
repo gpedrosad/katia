@@ -42,7 +42,7 @@ export default function TratamientoDisfoniaPage() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     name: "Tratamiento de Disfonía Online",
-    medicalSpecialty: "SpeechTherapy",
+    medicalSpecialty: "https://schema.org/SpeechPathology",
     about: {
       "@type": "MedicalCondition",
       name: "Disfonía",

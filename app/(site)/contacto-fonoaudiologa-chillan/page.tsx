@@ -6,6 +6,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import {
   BUSINESS_HOURS,
   BUSINESS_PHONE_DISPLAY,
+  BUSINESS_PHONE_E164,
   GOOGLE_BUSINESS_PROFILE_URL,
   SERVICE_AREA_CITY,
   SERVICE_AREA_REGION,
@@ -24,9 +25,9 @@ const WHATSAPP_LINK = whatsappUrl(
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Contacto fonoaudióloga infantil en Chillán",
+  title: "Contacto: fonoaudióloga infantil en Chillán | WhatsApp",
   description:
-    "Contacto de fonoaudiología infantil en Chillán: WhatsApp 9 9549 7838, lunes a viernes 10:00-18:00. Agenda tu evaluación presencial en Ñuble.",
+    "WhatsApp +56 9 9549 7838, lunes a viernes de 10:00 a 18:00. Atención presencial en Chillán; el lugar exacto se confirma al agendar la evaluación.",
   keywords: [
     "contacto fonoaudióloga Chillán",
     "agendar fonoaudiólogo infantil Chillán",
@@ -67,7 +68,7 @@ const jsonLd = {
       "@type": "ContactPage",
       "@id": `${SITE_URL}${PAGE_PATH}#contact`,
       url: `${SITE_URL}${PAGE_PATH}`,
-      name: "Contacto fonoaudióloga infantil en Chillán",
+      name: "Contacto: fonoaudióloga infantil en Chillán | WhatsApp",
       inLanguage: "es-CL",
       mainEntity: { "@id": MEDICAL_BUSINESS_ID },
     },
@@ -102,7 +103,7 @@ export default function ContactoPage() {
             <p className="mb-6 text-xl text-gray-600">Reserva tu evaluación presencial en Chillán. Respuesta en horario hábil, de lunes a viernes.</p>
             <ul className="mb-8 space-y-3 text-gray-700">
               <li className="flex gap-3"><span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">✓</span><span>Atención presencial en {SERVICE_AREA_CITY}, {SERVICE_AREA_REGION}</span></li>
-              <li className="flex gap-3"><span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">✓</span><span>Teléfono / WhatsApp: {BUSINESS_PHONE_DISPLAY}</span></li>
+              <li className="flex gap-3"><span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">✓</span><span>Teléfono / WhatsApp:{" "}<a href={`tel:${BUSINESS_PHONE_E164}`} className="font-medium text-rose-700 underline">{BUSINESS_PHONE_DISPLAY}</a></span></li>
               <li className="flex gap-3"><span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">✓</span><span>Respuesta {BUSINESS_HOURS.daysLabel}, {BUSINESS_HOURS.opens}–{BUSINESS_HOURS.closes}</span></li>
               <li className="flex gap-3"><span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">✓</span><span>Evaluación con informe y orientación clínica</span></li>
             </ul>

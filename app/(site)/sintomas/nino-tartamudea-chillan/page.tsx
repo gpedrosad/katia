@@ -46,7 +46,7 @@ const medicalWebPageJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#webpage`,
   name: "¿Tu hijo tartamudea? Cuándo actuar en Chillán",
   description: "¿Tu hijo repite sílabas o se traba al hablar? Diferencia disfluencia normal y tartamudez. Qué hacer y evaluación de fluidez fonoaudiológica en Chillán.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Trastornos de la fluidez del habla" },
   dateModified: "2026-10-16",
 };

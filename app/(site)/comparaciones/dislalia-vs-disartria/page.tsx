@@ -4,6 +4,7 @@ import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/comparaciones/dislalia-vs-disartria";
 const TITLE = "Dislalia y disartria en niños: cómo suena cada una";
@@ -56,21 +57,14 @@ const faqs = [
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: TITLE,
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-24",
   dateModified: "2026-12-05",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    url: `${SITE_URL}/sobre-katia-dominguez-fonoaudiologa-chillan`,
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-    url: SITE_URL,
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

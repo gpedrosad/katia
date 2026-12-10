@@ -7,6 +7,7 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/tel-trastorno-especifico-lenguaje";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero consultar por TEL");
@@ -60,11 +61,7 @@ const jsonLd = {
   name: "Evaluación y terapia del TEL y del TDL",
   description:
     "Evaluación, diagnóstico y terapia del TEL en Chillán. También llamado TDL, trastorno del desarrollo del lenguaje.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",

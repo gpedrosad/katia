@@ -4,6 +4,7 @@ import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 export const metadata = buildPageMetadata({
   path: "/voz-online/rehabilitacion-vocal-profesionales-voz",
@@ -61,11 +62,7 @@ export default function RehabilitacionVocalProfesionalesPage() {
     name: "Rehabilitación de la voz en profesionales",
     description:
       "Rehabilitación de la voz en profesionales: cantantes, locutores, actores y profesores. Terapia vocal online en Chile, por videollamada.",
-    provider: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga",
-    },
+    provider: { "@id": MEDICAL_BUSINESS_ID },
     areaServed: {
       "@type": "Country",
       name: "Chile",

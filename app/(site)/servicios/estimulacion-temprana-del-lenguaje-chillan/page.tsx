@@ -42,7 +42,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   name: "Estimulación del lenguaje infantil en Chillán",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: {
     "@type": "TherapeuticProcedure",
     name: "Estimulación del lenguaje infantil",

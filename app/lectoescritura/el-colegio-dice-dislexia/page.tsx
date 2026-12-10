@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { faqJsonLd, GuiaPage, guiaMetadata } from "@/app/guias-padres/guia-ui";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PATH = "/lectoescritura/el-colegio-dice-dislexia";
 const TITLE = "El colegio dice dislexia: qué evaluar";
@@ -51,21 +52,14 @@ export const metadata = guiaMetadata({
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: TITLE,
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-24",
   dateModified: "2026-10-24",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    url: `${SITE_URL}/sobre-katia-dominguez-fonoaudiologa-chillan`,
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-    url: SITE_URL,
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PATH}`,

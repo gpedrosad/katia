@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { OG_IMAGE, SITE_URL } from "./site";
+import { WEBSITE_ID } from "./local-business-schema";
 
 type BuildPageMetadataInput = {
   path: string;
@@ -95,14 +96,19 @@ export function buildWebPageJsonLd({
   const normalizedPath = normalizePath(path);
   const pageUrl =
     normalizedPath === "/" ? SITE_URL : `${SITE_URL}${normalizedPath}`;
+  // Home: `${SITE_URL}/#webpage` (con slash), igual que #business / #person.
+  const pageId =
+    normalizedPath === "/" ? `${SITE_URL}/#webpage` : `${pageUrl}#webpage`;
 
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": `${pageUrl}#webpage`,
+    "@id": pageId,
     name,
     description,
     url: pageUrl,
+    isPartOf: { "@id": WEBSITE_ID },
+    inLanguage: "es-CL",
     ...(speakable
       ? {
           speakable: {

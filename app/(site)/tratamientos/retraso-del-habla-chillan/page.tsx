@@ -5,6 +5,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/retraso-del-habla-chillan";
 const WHATSAPP_LINK = whatsappUrl(
@@ -53,7 +54,7 @@ const serviceJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#service`,
   name: "Terapia para retraso del habla infantil",
   description: "Tratamiento fonoaudiológico de dificultades de articulación y claridad del habla en niños en Chillán.",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   serviceType: "Terapia del habla infantil",
 };

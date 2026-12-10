@@ -3,7 +3,11 @@ import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
-import { BUSINESS_HOURS, BUSINESS_PHONE_E164 } from "@/lib/site";
+import {
+  BUSINESS_HOURS,
+  BUSINESS_PHONE_DISPLAY,
+  BUSINESS_PHONE_E164,
+} from "@/lib/site";
 import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const faqItems = [
@@ -35,9 +39,9 @@ const faqItems = [
 
 export const metadata = buildPageMetadata({
   path: "/agendar-hora-fonoaudiologo-infantil-chillan",
-  title: "Agendar Hora Fonoaudiólogo Infantil en Chillán",
+  title: "Agendar hora con fonoaudióloga infantil en Chillán",
   description:
-    "Agendar hora fonoaudióloga infantil en Chillán por WhatsApp. La primera cita es evaluación (60-90 min), con informe y plan. Lun–vie 10:00–18:00.",
+    "Escribe por WhatsApp con la edad de tu hijo y el motivo. La primera cita es una evaluación con informe y plan. Lunes a viernes, 10:00 a 18:00.",
   keywords: [
     "agendar hora fonoaudiólogo infantil chillán",
     "agendar hora fonoaudióloga infantil",
@@ -166,6 +170,15 @@ export default function AgendarHoraPage() {
             <p className="text-sm text-rose-600 mt-2">
               Respuestas {BUSINESS_HOURS.daysLabel}, {BUSINESS_HOURS.opens} a{" "}
               {BUSINESS_HOURS.closes}.
+            </p>
+            <p className="text-sm text-gray-600 mt-2">
+              Teléfono / WhatsApp:{" "}
+              <a
+                href={`tel:${BUSINESS_PHONE_E164}`}
+                className="font-medium text-rose-700 underline"
+              >
+                {BUSINESS_PHONE_DISPLAY}
+              </a>
             </p>
           </div>
 

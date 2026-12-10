@@ -5,6 +5,7 @@ import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/recursos/primera-evaluacion-fonoaudiologica-infantil";
 const WHATSAPP_HREF = whatsappUrl(
@@ -64,19 +65,13 @@ export const metadata = buildPageMetadata({
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline:
     "Primera evaluación fonoaudiológica: qué esperar y cómo preparar a tu hijo",
   description:
     "Qué pasa en la primera evaluación fonoaudiológica de tu hijo, qué llevar y cómo es el informe fonoaudiológico. Unos 60 minutos, presencial en Chillán.",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

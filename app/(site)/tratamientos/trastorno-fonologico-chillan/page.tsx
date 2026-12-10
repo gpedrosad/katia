@@ -4,6 +4,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/trastorno-fonologico-chillan";
 const WHATSAPP_LINK = whatsappUrl("Hola, busco ayuda por trastorno fonológico en Chillán");
@@ -55,7 +56,7 @@ const serviceJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#service`,
   name: "Tratamiento de trastorno fonológico infantil",
   description: "Terapia fonoaudiológica para trastornos fonológicos y conciencia fonológica en Chillán.",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   serviceType: "Terapia fonológica infantil",
 };
@@ -69,7 +70,7 @@ const medicalWebPageJsonLd = {
   description:
     "Tratamiento del trastorno fonológico en Chillán: terapia presencial de cómo organiza los sonidos. Distinto de la dislalia y de la página de señales.",
   dateModified: "2026-10-30",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@id": `${SITE_URL}${PAGE_PATH}#service` },
 };
 

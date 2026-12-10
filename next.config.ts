@@ -116,6 +116,19 @@ const nextConfig: NextConfig = {
         destination: "/servicios/informe-fonoaudiologico-pie-chillan",
         permanent: true,
       },
+      // Directorios padre «hackeables» que daban 404 (auditoría 2026-12-09, QW9).
+      // Solo la ruta exacta; las páginas hijas no se ven afectadas.
+      // Reemplazar por hubs reales cuando existan (E5).
+      {
+        source: "/voz-online",
+        destination: "/voz-online/fonoaudiologa-de-voz-online",
+        permanent: true,
+      },
+      {
+        source: "/tratamientos",
+        destination: "/chillan",
+        permanent: true,
+      },
     ];
   },
 };

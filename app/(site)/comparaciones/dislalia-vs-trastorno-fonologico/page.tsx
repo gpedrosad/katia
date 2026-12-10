@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/comparaciones/dislalia-vs-trastorno-fonologico";
 
@@ -47,18 +48,12 @@ const faqs = [
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: "Diferencia entre dislalia y trastorno fonológico",
   description:
     "Diferencia entre dislalia y trastorno fonológico: en la dislalia falla un fonema; en el fonológico, una regla cambia muchos sonidos. Evaluación en Chillán.",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

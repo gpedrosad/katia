@@ -7,15 +7,16 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/evaluacion-fonoaudiologica";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero agendar una evaluación fonoaudiológica");
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Evaluación fonoaudiológica infantil en Chillán: qué incluye",
+  title: "Evaluación fonoaudiológica infantil en Chillán con informe",
   description:
-    "Qué incluye la evaluación fonoaudiológica de tu hijo: entrevista contigo, pruebas de lenguaje y habla, informe escrito y plan de tratamiento. En Chillán.",
+    "Unos 60 minutos, presencial en Chillán: entrevista contigo, pruebas de lenguaje y habla según la edad, informe escrito y plan. Agenda por WhatsApp.",
   keywords: [
     "evaluación fonoaudiológica",
     "evaluacion fonoaudiologica",
@@ -76,11 +77,7 @@ const jsonLd = {
   name: "Evaluación Fonoaudiológica",
   description:
     "Evaluación completa del lenguaje, habla y comunicación en niños con informe detallado.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",

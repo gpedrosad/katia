@@ -46,7 +46,7 @@ const medicalWebPageJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#webpage`,
   name: "¿Tu hijo pronuncia mal? Guía para padres en Chillán",
   description: "¿Tu hijo pronuncia mal letras o palabras? Causas frecuentes, señales por edad y cuándo ir al fonoaudiólogo en Chillán. Terapia de articulación presencial.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Trastornos de la articulación del habla" },
   dateModified: "2026-10-16",
 };

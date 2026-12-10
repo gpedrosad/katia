@@ -56,7 +56,7 @@ export default function ParalisisCordalPage() {
     "@type": "MedicalWebPage",
     dateModified: "2026-11-06",
     name: TITLE,
-    medicalSpecialty: "SpeechTherapy",
+    medicalSpecialty: "https://schema.org/SpeechPathology",
     about: {
       "@type": "MedicalCondition",
       name: "Parálisis de Cuerda Vocal",

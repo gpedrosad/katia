@@ -54,7 +54,7 @@ const medicalWebPageJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#webpage`,
   name: "¿Mi hijo no habla bien? Cuándo consultar en Chillán",
   description: "Si tu hijo no habla bien para su edad, conoce señales de alerta y cuándo consultar fonoaudióloga en Chillán. Orientación presencial y evaluación infantil.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Dificultades del lenguaje y el habla infantil" },
 };
 

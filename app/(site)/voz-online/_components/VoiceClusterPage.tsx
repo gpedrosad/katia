@@ -5,6 +5,7 @@ import { GeoFAQ, type GeoFAQItem } from "@/app/_components/GeoFAQ";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 import { BUSINESS_HOURS, SITE_URL, whatsappUrl } from "@/lib/site";
+import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 
 export type VoiceArea =
   | { "@type": "Country" | "City" | "State" | "AdministrativeArea"; name: string }
@@ -122,14 +123,14 @@ export function VoiceClusterPage({
           <div className="not-prose my-10 flex flex-col items-center gap-4 text-center">
             <p className="max-w-xl text-base text-sky-950">
               Para agendar,{" "}
-              <a
+              <TrackedWhatsAppLink
                 href={whatsappUrl(whatsappMessage)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-sky-800 underline"
               >
                 escribe por WhatsApp
-              </a>
+              </TrackedWhatsAppLink>
               . Ahí se consulta si hay hora. El detalle de la videollamada está en{" "}
               <Link
                 href="/voz-online/como-es-la-sesion-de-voz-online"

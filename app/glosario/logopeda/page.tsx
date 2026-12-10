@@ -5,6 +5,7 @@ import { Header } from "@/app/_components/Header";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { BUSINESS_HOURS, SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/glosario/logopeda";
 const WHATSAPP_HREF = whatsappUrl(
@@ -72,21 +73,15 @@ export const metadata = buildPageMetadata({
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: "¿Qué es un logopeda?",
   description:
     "Sí. Logopeda y fonoaudiólogo son lo mismo. En España y otros países se dice logopeda; en Chile, fonoaudiólogo o fonoaudióloga.",
   datePublished: "2026-10-09",
   dateModified: "2026-11-03",
   inLanguage: "es-CL",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

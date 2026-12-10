@@ -7,6 +7,7 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/tea-trastorno-espectro-autista";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero consultar por TEA y comunicación");
@@ -72,11 +73,7 @@ const jsonLd = {
   name: "Fonoaudióloga para niños con autismo en Chillán",
   description:
     "Servicio de comunicación, lenguaje y pragmática para niños con autismo en Chillán. Las señales locales están en otra página.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",

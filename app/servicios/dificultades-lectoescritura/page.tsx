@@ -7,6 +7,7 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/dificultades-lectoescritura";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero consultar por dificultades de lectura y escritura");
@@ -81,11 +82,7 @@ const jsonLd = {
   name: "Tratamiento de Dificultades de Lectoescritura",
   description:
     "Evaluación y tratamiento de dificultades de lectura y escritura en niños en Chillán.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",

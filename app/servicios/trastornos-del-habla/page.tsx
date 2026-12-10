@@ -7,6 +7,7 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/trastornos-del-habla";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero consultar por trastornos del habla");
@@ -90,11 +91,7 @@ const jsonLd = {
   name: "Trastornos del habla infantil",
   description:
     "Mapa de trastornos del habla infantil: dislalia, trastorno fonológico, apraxia, tartamudez y disartria.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",

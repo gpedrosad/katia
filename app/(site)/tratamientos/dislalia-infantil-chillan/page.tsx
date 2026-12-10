@@ -4,6 +4,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/dislalia-infantil-chillan";
 const WHATSAPP_LINK = whatsappUrl("Hola, busco ayuda con dislalia o pronunciación de mi hijo en Chillán");
@@ -45,7 +46,7 @@ const serviceJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#service`,
   name: "Tratamiento de dislalia infantil",
   description: "Terapia fonoaudiológica para corrección de errores de articulación en niños en Chillán.",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   dateModified: "2026-10-30",
 };

@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/comparaciones/retraso-del-habla-vs-retraso-del-lenguaje";
 const WHATSAPP_LINK = whatsappUrl(
@@ -51,19 +52,13 @@ const faqs = [
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline:
     "Retraso del habla o del lenguaje: qué cambia y cuándo consultar",
   description:
     "Retraso del habla o del lenguaje: pronunciar mal no es lo mismo que tener pocas palabras o frases cortas. Señales y evaluación en Chillán.",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "Katia Domínguez - Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": `${SITE_URL}${PAGE_PATH}`,

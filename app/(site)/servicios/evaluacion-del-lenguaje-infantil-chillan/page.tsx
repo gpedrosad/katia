@@ -5,6 +5,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/evaluacion-del-lenguaje-infantil-chillan";
 const WHATSAPP_MESSAGE =
@@ -99,11 +100,7 @@ const serviceJsonLd = {
   name: "Evaluación del lenguaje infantil",
   description:
     "Evaluación clínica del lenguaje comprensivo y expresivo en niños en Chillán, con informe y orientación.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
   serviceType: "Evaluación del lenguaje infantil",
 };

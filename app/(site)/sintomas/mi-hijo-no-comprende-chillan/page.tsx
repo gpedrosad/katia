@@ -45,7 +45,7 @@ const medicalWebPageJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#webpage`,
   name: "¿Mi hijo no comprende? Cuándo consultar en Chillán",
   description: "Si tu hijo no comprende instrucciones o preguntas para su edad, conoce señales de alerta y cuándo consultar fonoaudióloga en Chillán.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Dificultades de comprensión del lenguaje infantil" },
 };
 

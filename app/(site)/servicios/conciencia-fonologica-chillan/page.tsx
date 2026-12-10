@@ -47,7 +47,7 @@ export default function ConcienciaFonologicaPage() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     name: "Evaluación y estimulación de conciencia fonológica en Chillán",
-    medicalSpecialty: "SpeechTherapy",
+    medicalSpecialty: "https://schema.org/SpeechPathology",
     about: {
       "@type": "TherapeuticProcedure",
       name: "Estimulación de Conciencia Fonológica",

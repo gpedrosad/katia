@@ -4,6 +4,7 @@ import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/tratamientos/tel-trastorno-especifico-lenguaje-chillan";
 const WHATSAPP_LINK = whatsappUrl("Hola, necesito evaluación o tratamiento por TEL en Chillán");
@@ -70,7 +71,7 @@ const serviceJsonLd = {
   description:
     "Tratamiento fonoaudiológico presencial del TEL en Chillán: evaluación, terapia de lenguaje e informe para el colegio.",
   dateModified: "2026-10-15",
-  provider: { "@type": "Person", name: "Katia Domínguez", jobTitle: "Fonoaudióloga" },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
 };
 

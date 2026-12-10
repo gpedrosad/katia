@@ -13,9 +13,9 @@ import { StickyWhatsApp } from "../chillan/lenguaje-infantil/_components/StickyW
 const PAGE_PATH = "/fonoaudiologa-ninos-chillan";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero agendar una evaluación de lenguaje para mi hijo/a");
 const PAGE_TITLE =
-  "Fonoaudiología infantil en Chillán | Evaluación y terapia";
+  "Fonoaudiólogo infantil en Chillán: evaluación y terapia";
 const PAGE_DESCRIPTION =
-  "Fonoaudiología infantil en Chillán con fonoaudióloga para niños. Evaluación de lenguaje y habla, informe y plan de terapia. Presencial. +20 años.";
+  "¿Tu hijo habla poco, no arma frases o no se le entiende? Fonoaudióloga infantil presencial en Chillán: evaluación de 60 min, informe y plan. +20 años.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,

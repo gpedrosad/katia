@@ -4,7 +4,8 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
-import { whatsappUrl } from "@/lib/site";
+import { SITE_URL, whatsappUrl } from "@/lib/site";
+import { BUSINESS_REF, PERSON_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/glosario/tel";
 const WHATSAPP_LINK = whatsappUrl("Hola, quiero consultar por TEL");
@@ -74,14 +75,12 @@ export const metadata = buildPageMetadata({
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  image: `${SITE_URL}/opengraph-image`,
   headline: "¿Qué es el TEL? Trastorno Específico del Lenguaje",
   description:
     "Guía completa sobre el TEL: definición, síntomas, diagnóstico y opciones de tratamiento.",
-  author: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  author: PERSON_REF,
+  publisher: BUSINESS_REF,
   datePublished: "2024-06-01",
   dateModified: "2026-10-15",
 };

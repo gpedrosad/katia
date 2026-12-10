@@ -74,12 +74,7 @@ export default function FonoaudiologaVozOnlinePage() {
       serviceType: "Teleconsulta",
       availableLanguage: "Español",
     },
-    provider: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga",
-      alumniOf: "Universidad de Chile",
-    },
+    provider: { "@id": MEDICAL_BUSINESS_ID },
   };
 
   return (

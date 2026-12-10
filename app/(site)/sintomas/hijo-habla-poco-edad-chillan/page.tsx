@@ -55,7 +55,7 @@ const medicalWebPageJsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#webpage`,
   name: "Mi hijo habla poco para su edad",
   description: "Guía para padres sobre vocabulario limitado en la infancia y cuándo consultar fonoaudióloga en Chillán.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Retraso del lenguaje expresivo" },
   dateModified: "2026-10-16",
 };

@@ -55,7 +55,7 @@ const medicalWebPageJsonLd = {
   name: "¿Tu hijo no entiende instrucciones? Ayuda en Chillán",
   description:
     "Si no sigue «ven» o dos pasos, puede ser comprensión del lenguaje y, a veces, TEA. No diagnostica. Qué hacer y evaluación en Chillán.",
-  medicalSpecialty: "SpeechTherapy",
+  medicalSpecialty: "https://schema.org/SpeechPathology",
   about: { "@type": "MedicalCondition", name: "Déficit de comprensión del lenguaje" },
 };
 

@@ -8,6 +8,7 @@ import { StickyWhatsApp } from "../lenguaje-infantil/_components/StickyWhatsApp"
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { buildPageMetadata, buildWebPageJsonLd } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const DESCRIPTION_MAX_LENGTH = 155;
 const DESCRIPTION_SUFFIX =
@@ -28,6 +29,8 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
     "Señales de retraso del habla en Chillán y cuándo consultar. El tratamiento está en su página. Distinto del retraso del lenguaje.",
   "trastorno-fonologico":
     "Señales de trastorno fonológico en Chillán y cuándo consultar. El tratamiento está en su página. Distinto de la dislalia.",
+  "retraso-del-lenguaje":
+    "Retraso del lenguaje en Chillán: pocas palabras a los 2 años o no junta dos. Evaluación presencial con informe y terapia. Agenda por WhatsApp.",
 };
 
 const TITLE_OVERRIDES: Record<string, string> = {
@@ -40,6 +43,7 @@ const TITLE_OVERRIDES: Record<string, string> = {
   lectoescritura: "Lectoescritura en Chillán | Base del lenguaje",
   "retraso-del-habla": "Retraso del habla en Chillán | Señales",
   "trastorno-fonologico": "Trastorno fonológico en Chillán | Señales",
+  "retraso-del-lenguaje": "Retraso del lenguaje en Chillán: señales y evaluación",
 };
 
 const KEYWORD_OVERRIDES: Record<string, string[]> = {
@@ -187,7 +191,7 @@ function buildPatologiaMetadataDescription(
     .slice(0, maxBaseLength)
     .replace(/\s+\S*$/, "")
     .trim()
-    .replace(/[.,;:!?-–—\s]+$/, "");
+    .replace(/[.,;:!?\-–—\s]+$/u, "");
 
   return `${trimmedBase}.${DESCRIPTION_SUFFIX}`;
 }
@@ -246,11 +250,7 @@ export default async function PatologiaChillanPage({
     "@id": `${SITE_URL}/chillan/${p.slug}#service`,
     name: p.titulo,
     description: p.descripcion,
-    provider: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga",
-    },
+    provider: { "@id": MEDICAL_BUSINESS_ID },
     areaServed: { "@type": "City", name: "Chillán" },
     serviceType: p.titulo,
     ...(SCHEMA_DATE_MODIFIED[slug]

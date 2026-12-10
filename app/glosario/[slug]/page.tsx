@@ -13,6 +13,7 @@ import {
   getTerminoBySlug,
   type GlosarioTermino,
 } from "../terminos";
+import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const DATE_PUBLISHED = "2024-01-15";
 const DATE_MODIFIED = "2026-05-20";
@@ -49,19 +50,13 @@ function buildArticleJsonLd(
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: `${SITE_URL}/opengraph-image`,
     headline: termino.headline,
     description: termino.metaDescription,
     datePublished: DATE_PUBLISHED,
     dateModified,
-    author: {
-      "@type": "Person",
-      name: "Katia Domínguez",
-      jobTitle: "Fonoaudióloga",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Katia Domínguez - Fonoaudióloga",
-    },
+    author: PERSON_REF,
+    publisher: BUSINESS_REF,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_URL}${pagePath}`,

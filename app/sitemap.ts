@@ -20,6 +20,8 @@ const REDIRECT_PATHS = new Set([
   "/servicios/problemas-lectoescritura-chillan",
   "/servicios/informe-fonoaudiológico-pie-chillan",
   "/servicios/informe-fonoaudiol%C3%B3gico-pie-chillan",
+  "/voz-online",
+  "/tratamientos",
 ]);
 
 /** Prefijos que no se indexan aunque falte el noindex en el archivo. */
@@ -99,32 +101,72 @@ function isNoIndex(urlPath: string, file: string): boolean {
  * lastmod por archivo, no por mtime del checkout.
  * En Vercel el clone deja el mismo mtime en casi todas las páginas y el
  * sitemap publicaba «ahora» para cada URL. Preferimos la fecha del último
- * commit del page.tsx; si el build no tiene ese historial, el JSON de respaldo.
+ * commit del page.tsx.
+ *
+ * Ojo con el clon superficial (Vercel clona ~10 commits): el commit límite
+ * aparece como si hubiera tocado todos los archivos, y `git log` le asignaba
+ * su fecha a casi todo el sitio (157/167 URLs con el mismo lastmod, auditoría
+ * 2026-12-09). Los archivos cuyo último commit visible es un límite del clon
+ * quedan sin fecha conocida y se publican sin lastmod: mejor ninguno que uno falso.
  */
-let gitDates: Map<string, Date> | null = null;
+let gitDates: Map<string, Date | null> | null = null;
 let jsonDates: Map<string, string> | null = null;
+let gitAvailable = false;
 
-function loadGitDates(): Map<string, Date> {
-  if (gitDates) return gitDates;
-  const dates = new Map<string, Date>();
-  gitDates = dates;
+/** Hashes de los commits límite de un clon superficial (vacío si el clon es completo). */
+function shallowBoundary(): Set<string> {
   try {
-    const out = execFileSync("git", ["log", "--pretty=format:%cI", "--name-only"], {
+    const file = execFileSync("git", ["rev-parse", "--git-path", "shallow"], {
       cwd: process.cwd(),
       encoding: "utf8",
-      maxBuffer: 32 * 1024 * 1024,
       stdio: ["ignore", "pipe", "ignore"],
-    });
+    }).trim();
+    const abs = path.isAbsolute(file) ? file : path.join(process.cwd(), file);
+    if (!fs.existsSync(abs)) return new Set();
+    return new Set(
+      fs
+        .readFileSync(abs, "utf8")
+        .split("\n")
+        .map((line) => line.trim())
+        .filter(Boolean),
+    );
+  } catch {
+    return new Set();
+  }
+}
+
+/** `null` = el archivo existe en el historial pero su fecha no es confiable. */
+function loadGitDates(): Map<string, Date | null> {
+  if (gitDates) return gitDates;
+  const dates = new Map<string, Date | null>();
+  gitDates = dates;
+  try {
+    const out = execFileSync(
+      "git",
+      ["log", "--pretty=format:@@%H %cI", "--name-only"],
+      {
+        cwd: process.cwd(),
+        encoding: "utf8",
+        maxBuffer: 32 * 1024 * 1024,
+        stdio: ["ignore", "pipe", "ignore"],
+      },
+    );
+    gitAvailable = true;
+    const boundary = shallowBoundary();
     let current: Date | null = null;
     for (const raw of out.split("\n")) {
       const line = raw.trim();
       if (!line) continue;
-      if (/^\d{4}-\d{2}-\d{2}T/.test(line)) {
-        const parsed = new Date(line);
-        current = Number.isNaN(parsed.getTime()) ? null : parsed;
+      const header = /^@@([0-9a-f]{7,64}) (\d{4}-\d{2}-\d{2}T\S+)$/.exec(line);
+      if (header) {
+        const parsed = new Date(header[2]);
+        current =
+          boundary.has(header[1]) || Number.isNaN(parsed.getTime())
+            ? null
+            : parsed;
         continue;
       }
-      if (!current || dates.has(line)) continue;
+      if (dates.has(line)) continue;
       dates.set(line, current);
     }
   } catch {
@@ -147,16 +189,21 @@ function loadJsonDates(): Map<string, string> {
   return dates;
 }
 
-function lastModifiedFor(file: string): Date {
+/** Fecha del último cambio real, o `undefined` si no hay una confiable. */
+function lastModifiedFor(file: string): Date | undefined {
   const rel = path.relative(process.cwd(), file).split(path.sep).join("/");
-  const fromGit = loadGitDates().get(rel);
-  if (fromGit) return fromGit;
-  const fromJson = loadJsonDates().get(rel);
-  if (fromJson) {
-    const parsed = new Date(fromJson);
-    if (!Number.isNaN(parsed.getTime())) return parsed;
+  const git = loadGitDates();
+  if (git.has(rel)) return git.get(rel) ?? undefined;
+  // El JSON es un respaldo viejo (mtimes del 2026-10-17): solo para builds sin git.
+  if (!gitAvailable) {
+    const fromJson = loadJsonDates().get(rel);
+    if (fromJson) {
+      const parsed = new Date(fromJson);
+      if (!Number.isNaN(parsed.getTime())) return parsed;
+    }
   }
-  return fs.statSync(file).mtime;
+  // Sin fecha confiable (p. ej. archivo nuevo sin commit): sin lastmod.
+  return undefined;
 }
 
 function priorityFor(urlPath: string): number {
@@ -208,10 +255,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...byPath.entries()]
     .sort(([a], [b]) => a.localeCompare(b, "es"))
-    .map(([urlPath, file]) => ({
-      url: urlPath === "/" ? SITE_URL : `${SITE_URL}${urlPath}`,
-      lastModified: lastModifiedFor(file),
-      changeFrequency: changeFrequencyFor(urlPath),
-      priority: priorityFor(urlPath),
-    }));
+    .map(([urlPath, file]) => {
+      const lastModified = lastModifiedFor(file);
+      return {
+        url: urlPath === "/" ? SITE_URL : `${SITE_URL}${urlPath}`,
+        ...(lastModified ? { lastModified } : {}),
+        changeFrequency: changeFrequencyFor(urlPath),
+        priority: priorityFor(urlPath),
+      };
+    });
 }

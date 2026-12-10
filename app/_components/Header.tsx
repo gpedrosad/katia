@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 
 const navItems = [
   { href: "/", label: "Inicio" },
@@ -37,14 +38,14 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <a
+            <TrackedWhatsAppLink
               href="https://wa.me/56995497838?text=Hola%2C%20quiero%20agendar%20una%20hora"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-green-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-800"
             >
               Agendar hora
-            </a>
+            </TrackedWhatsAppLink>
           </nav>
 
           {/* Mobile menu button */}
@@ -79,14 +80,14 @@ export function Header() {
                   {item.label}
                 </Link>
               ))}
-              <a
+              <TrackedWhatsAppLink
                 href="https://wa.me/56995497838?text=Hola%2C%20quiero%20agendar%20una%20hora"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 rounded-full bg-green-700 px-4 py-3 text-center font-semibold text-white transition-colors hover:bg-green-800"
               >
                 Agendar hora por WhatsApp
-              </a>
+              </TrackedWhatsAppLink>
             </nav>
           </div>
         )}

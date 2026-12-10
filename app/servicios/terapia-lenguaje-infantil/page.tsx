@@ -7,15 +7,16 @@ import { Footer } from "../../_components/Footer";
 import { Header } from "../../_components/Header";
 import { WhatsAppCTA } from "../../_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../../_components/StickyWhatsApp";
+import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/servicios/terapia-lenguaje-infantil";
 const WHATSAPP_HREF = whatsappUrl("Hola, quiero consultar por terapia de lenguaje infantil");
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Terapia de lenguaje infantil presencial en Chillán",
+  title: "Terapia de lenguaje infantil en Chillán | Presencial",
   description:
-    "Terapia para retraso del lenguaje, vocabulario limitado y dificultades de comprensión o expresión. Con ejercicios para casa. Presencial en Chillán.",
+    "Para niños que hablan poco, no arman frases o no comprenden bien. Terapia presencial en Chillán, con la familia y ejercicios para casa. Agenda por WhatsApp.",
   keywords: ["terapia de lenguaje infantil Chillán",
     "especialista en terapia de lenguaje para niños",
     "terapia de lenguaje infantil",
@@ -77,11 +78,7 @@ const jsonLd = {
   name: "Terapia de Lenguaje Infantil",
   description:
     "Evaluación y tratamiento de trastornos del lenguaje en niños de 2 a 10 años en Chillán.",
-  provider: {
-    "@type": "Person",
-    name: "Katia Domínguez",
-    jobTitle: "Fonoaudióloga",
-  },
+  provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
     name: "Chillán",
