@@ -2,6 +2,20 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-12 — Contenido nuevo: boost de /lectoescritura/escribe-letras-al-reves
+
+### `/lectoescritura/escribe-letras-al-reves`
+- Página en crecimiento (28 d: 134 impr, pos media 13,8, x4,4, 0 clics). Sin cambios en PATH, TITLE, DESCRIPTION, metadata, keywords ni encabezado de GuiaPage.
+- 4 secciones nuevas antes de «Si el colegio pide un papel»:
+  - «Qué significa que escriba letras al revés»: escritura en espejo con ejemplos (b/d, p/q, números espejados), sin cifras. Apunta a «letras al reves» (2 impr, p8,5) y «cuando escribem las letras al.reves que dice» (1 impr, p11).
+  - «Escribir al revés no es lo mismo que leer al revés»: trazo vs. lectura; enlace a `/lectoescritura/le-cuesta-leer-en-primero`. Apunta a «leer al reves» (2 impr, p7,5 en 90 d).
+  - «¿Escribir al revés es dislexia?»: enlaces a `/lectoescritura/el-colegio-dice-dislexia` y `/comparaciones/dislexia-vs-dislalia`.
+  - «Qué puedes hacer en casa»: sin corregir cada letra, letra en palabra significativa, juegos con sonidos; enlace a `/lectoescritura/habilidades-de-conciencia-fonologica`.
+- 3 FAQs nuevas al final (también en FAQ JSON-LD): «Mi hija escribe al revés, ¿tengo que preocuparme?» (query «mi hija escribe al reves», 2 impr, p5,5), «¿Es lo mismo leer al revés que escribir al revés?» y «¿Cómo se escribe: «al revés» o «alrevés»?» (queries ortográficas «como se escribe al revés» 10 impr p44,1 y «cómo se escribe al revés» 8 impr p48,4 en 90 d; «como se escribe al reves» 2 impr p71).
+- `related`: se agregó `/lectoescritura/el-colegio-dice-dislexia`.
+
+Medir: 2026-12-26 (14 d) y 2027-01-09 (28 d)
+
 ## 2026-12-10 — Contenido nuevo: expansión de /preguntas/es-normal-no-pronunciar-la-r-a-los-4 (BOOST, sin página nueva)
 
 ### `/preguntas/es-normal-no-pronunciar-la-r-a-los-4`
