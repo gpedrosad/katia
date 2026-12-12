@@ -23,6 +23,21 @@ const faqs = [
     answer:
       "A veces lo piden para orientar el apoyo. Tú también puedes pedir la evaluación sin esperar esa solicitud. La página del informe fonoaudiológico PIE explica para qué sirve ese documento.",
   },
+  {
+    question: "Mi hija escribe al revés, ¿tengo que preocuparme?",
+    answer:
+      "No necesariamente. Si espeja alguna letra pero cada vez escribe más y lee mejor, puede ser parte de aprender. Conviene consultar si además confunde letras al leer, adivina palabras o evita escribir.",
+  },
+  {
+    question: "¿Es lo mismo leer al revés que escribir al revés?",
+    answer:
+      "No. Escribir al revés tiene que ver con la dirección del trazo; leer con dificultad tiene que ver con unir sonidos y letras. Lo que más orienta es cómo lee, no cuántas letras espeja en el cuaderno.",
+  },
+  {
+    question: "¿Cómo se escribe: «al revés» o «alrevés»?",
+    answer:
+      "Se escribe separado y con tilde: «al revés». Si llegaste aquí porque tu hijo o hija escribe letras al revés, lo importante es mirar si la lectura también avanza.",
+  },
 ];
 
 export const metadata = guiaMetadata({
@@ -53,6 +68,7 @@ export default function EscribeAlRevesPage() {
         { href: "/lectoescritura/confunde-letras-al-leer", label: "Confunde letras al leer" },
         { href: "/chillan/lectoescritura", label: "Lectoescritura en Chillán" },
         { href: "/servicios/informe-fonoaudiologico-pie-chillan", label: "Informe para el colegio" },
+        { href: "/lectoescritura/el-colegio-dice-dislexia", label: "El colegio dice dislexia" },
       ]}
       jsonLd={[
         articleJsonLd({
@@ -100,6 +116,66 @@ export default function EscribeAlRevesPage() {
           conciencia fonológica
         </Link>
         .
+      </p>
+      <h2>Qué significa que escriba letras al revés</h2>
+      <p>
+        Escribir una letra al revés, o en espejo, quiere decir que la forma
+        ya está, pero la orientación todavía no se fija. Algunos ejemplos que
+        aparecen en los cuadernos:
+      </p>
+      <ul>
+        <li>La b y la d, o la p y la q, que se parecen y solo cambian de lado.</li>
+        <li>Números como el 3 o el 7 mirando hacia el otro lado.</li>
+        <li>Una letra dada vuelta dentro de una palabra que igual se entiende.</li>
+      </ul>
+      <p>
+        Son ejemplos, no una lista para contar errores. Mira el conjunto: si
+        escribe cada vez más palabras, si lo que escribe se puede leer y qué
+        pasa con esa misma letra cuando lee.
+      </p>
+      <h2>Escribir al revés no es lo mismo que leer al revés</h2>
+      <p>
+        Al escribir, lo que sale al revés es el trazo: la mano dibuja la letra
+        hacia el lado equivocado. Al leer, la pregunta es otra: si confunde
+        letras parecidas, si adivina la palabra por el dibujo o la primera
+        letra, o si se traba y no logra unir los sonidos. Puede espejar una
+        letra y leer bien, o escribirla derecha y que leer le cueste. Si está
+        en primero básico y la lectura no avanza, sigue en{" "}
+        <Link href="/lectoescritura/le-cuesta-leer-en-primero">
+          le cuesta leer en primero
+        </Link>
+        .
+      </p>
+      <h2>¿Escribir al revés es dislexia?</h2>
+      <p>
+        Una letra espejada sola no alcanza para hablar de dislexia. Lo que
+        importa es si además la lectura no despega o si le cuesta unir el
+        sonido con la letra, aunque ya la haya visto muchas veces. Eso se
+        evalúa; no se decide mirando el cuaderno. Si el colegio ya usó esa
+        palabra, revisa{" "}
+        <Link href="/lectoescritura/el-colegio-dice-dislexia">
+          el colegio dice dislexia
+        </Link>
+        , y si se te mezcla con dificultades del habla, está{" "}
+        <Link href="/comparaciones/dislexia-vs-dislalia">
+          dislexia vs dislalia
+        </Link>
+        .
+      </p>
+      <h2>Qué puedes hacer en casa</h2>
+      <ul>
+        <li>No corregir cada letra: elige una sola, cuando venga al caso.</li>
+        <li>Mostrar la letra en una palabra que le importe, como su nombre.</li>
+        <li>Jugar con sonidos: con qué empieza una palabra, qué palabras riman, cuántos aplausos tiene.</li>
+        <li>Leer juntos sin convertirlo en prueba.</li>
+      </ul>
+      <p>
+        Para ideas de juegos con sonidos, revisa{" "}
+        <Link href="/lectoescritura/habilidades-de-conciencia-fonologica">
+          habilidades de conciencia fonológica
+        </Link>
+        . Jugar en casa no reemplaza una evaluación si la lectura sigue
+        trabada.
       </p>
       <h2>Si el colegio pide un papel</h2>
       <p>
