@@ -38,10 +38,12 @@ const TITLE_OVERRIDES: Record<string, string> = {
   "tea-comunicacion": "Comunicación y Lenguaje en Niños con TEA | Chillán",
   "apraxia-del-habla":
     "Apraxia del Habla Infantil Chillán | Eval. Especializada",
-  dislalia: "Dislalia en Chillán | Señales por edad",
+  dislalia: "Dislalia en Chillán | Señales por edad y cuándo consultar",
   dislexia: "Fonoaudiología y dislexia en Chillán: evaluación",
+  disfemia: "Disfemia (Tartamudez) en Chillán | Evaluación y terapia",
   lectoescritura: "Lectoescritura en Chillán | Base del lenguaje",
-  "retraso-del-habla": "Retraso del habla en Chillán | Señales",
+  "retraso-del-habla":
+    "Retraso del habla en Chillán | Señales y cuándo consultar",
   "trastorno-fonologico": "Trastorno fonológico en Chillán | Señales",
   "retraso-del-lenguaje": "Retraso del lenguaje en Chillán: señales y evaluación",
 };
