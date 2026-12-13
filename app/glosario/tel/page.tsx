@@ -93,7 +93,7 @@ const faqJsonLd = {
     name: faq.question,
     acceptedAnswer: {
       "@type": "Answer",
-      text: faq.acceptedAnswer,
+      text: faq.answer,
     },
   })),
 };

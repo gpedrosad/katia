@@ -148,20 +148,6 @@ const EXTRA_FAQS: Record<string, { q: string; a: string }[]> = {
   ],
 };
 
-function statSnippet(slug: string): string {
-  switch (slug) {
-    case "tel":
-      return "";
-    case "tea-comunicacion":
-      return " Aproximadamente el 40% de los niños con TEA tiene retraso significativo del lenguaje.";
-    case "retraso-del-habla":
-    case "trastorno-fonologico":
-      return "";
-    default:
-      return " La intervención temprana mejora significativamente el pronóstico.";
-  }
-}
-
 function buildPatologiaMetadataDescription(
   slug: string,
   baseDescription: string
@@ -274,7 +260,7 @@ export default async function PatologiaChillanPage({
       name: `¿Qué es ${patologiaLabel}?`,
       acceptedAnswer: {
         "@type": "Answer" as const,
-        text: `${p.descripcion}${statSnippet(slug)}`,
+        text: p.descripcion,
       },
     },
     {
@@ -282,7 +268,7 @@ export default async function PatologiaChillanPage({
       name: "¿Dónde se atiende en Chillán?",
       acceptedAnswer: {
         "@type": "Answer" as const,
-        text: "Atención presencial en Chillán. La evaluación dura aproximadamente 60 minutos e incluye informe con diagnóstico y plan de tratamiento. Se agenda por WhatsApp al +56995497838.",
+        text: "Atención presencial en Chillán. La evaluación dura aproximadamente 60 minutos e incluye informe con diagnóstico y plan de tratamiento. Se agenda por WhatsApp.",
       },
     },
     {
@@ -290,37 +276,34 @@ export default async function PatologiaChillanPage({
       name: "¿Cuándo llevar al fonoaudiólogo en Chillán?",
       acceptedAnswer: {
         "@type": "Answer" as const,
-        text: `Consulta si tu hijo presenta señales persistentes para su edad relacionadas con ${patologiaLabel.toLowerCase()}. Revisa definición y causas en el glosario (${SITE_URL}${p.glosarioHref}) o agenda evaluación presencial en Chillán (${SITE_URL}/agendar-hora-fonoaudiologo-infantil-chillan).`,
+        text: `Consulta si tu hijo presenta señales persistentes para su edad relacionadas con ${patologiaLabel.toLowerCase()}. Puedes revisar más información en el glosario o agendar evaluación presencial en Chillán.`,
       },
     },
   ];
 
-  const teaSpecificFaqs = slug === "tea-comunicacion" ? [
-    {
-      "@type": "Question" as const,
-      name: "¿Qué trabaja la fonoaudióloga con niños con TEA en Chillán?",
-      acceptedAnswer: {
-        "@type": "Answer" as const,
-        text: "Trabajamos comunicación funcional (pedir, comentar, rechazar), lenguaje expresivo y comprensivo, pragmática (uso social del lenguaje) y, cuando corresponde, sistemas aumentativos o alternativos de comunicación.",
-      },
-    },
-    {
-      "@type": "Question" as const,
-      name: "¿A qué edad conviene iniciar terapia fonoaudiológica en niños con TEA?",
-      acceptedAnswer: {
-        "@type": "Answer" as const,
-        text: "Cuanto antes, mejor. La intervención temprana favorece el desarrollo de la comunicación, reduce la frustración familiar y del niño, y mejora las habilidades sociales a futuro.",
-      },
-    },
-    {
-      "@type": "Question" as const,
-      name: "¿El tratamiento es solo para niños con TEA que no hablan?",
-      acceptedAnswer: {
-        "@type": "Answer" as const,
-        text: "No. Algunos niños con TEA hablan bien pero tienen dificultades pragmáticas (uso social del lenguaje, turnos conversacionales, lenguaje literal). La fonoaudióloga trabaja ambos perfiles: quienes tienen poco lenguaje verbal y quienes necesitan mejorar el uso funcional del lenguaje.",
-      },
-    },
-  ] : [];
+  const teaFaqs =
+    slug === "tea-comunicacion"
+      ? [
+          {
+            q: "¿Qué trabaja la fonoaudióloga con niños con TEA en Chillán?",
+            a: "Trabajamos comunicación funcional (pedir, comentar, rechazar), lenguaje expresivo y comprensivo, pragmática (uso social del lenguaje) y, cuando corresponde, sistemas aumentativos o alternativos de comunicación.",
+          },
+          {
+            q: "¿A qué edad conviene iniciar terapia fonoaudiológica en niños con TEA?",
+            a: "Cuanto antes, mejor. La intervención temprana favorece el desarrollo de la comunicación, reduce la frustración familiar y del niño, y mejora las habilidades sociales a futuro.",
+          },
+          {
+            q: "¿El tratamiento es solo para niños con TEA que no hablan?",
+            a: "No. Algunos niños con TEA hablan bien pero tienen dificultades pragmáticas (uso social del lenguaje, turnos conversacionales, lenguaje literal). La fonoaudióloga trabaja ambos perfiles: quienes tienen poco lenguaje verbal y quienes necesitan mejorar el uso funcional del lenguaje.",
+          },
+        ]
+      : [];
+
+  const teaSpecificFaqs = teaFaqs.map((faq) => ({
+    "@type": "Question" as const,
+    name: faq.q,
+    acceptedAnswer: { "@type": "Answer" as const, text: faq.a },
+  }));
 
   const telSpecificFaqs =
     slug === "tel"
@@ -330,7 +313,7 @@ export default async function PatologiaChillanPage({
             name: "¿Esta página explica el tratamiento del TEL?",
             acceptedAnswer: {
               "@type": "Answer" as const,
-              text: "No. Esta es la página local de TEL en Chillán: señales y cómo pedir la evaluación presencial. La definición breve está en el glosario y cómo es la terapia está en la página de tratamiento del TEL en Chillán.",
+              text: "No. Esta es la página local: señales y cómo pedir la evaluación presencial. Cómo es la terapia está en tratamiento del TEL en Chillán. La definición breve está en el glosario.",
             },
           },
           {
@@ -338,7 +321,7 @@ export default async function PatologiaChillanPage({
             name: "¿Dónde sigo si quiero la definición o la terapia?",
             acceptedAnswer: {
               "@type": "Answer" as const,
-              text: "Definición breve: glosario de TEL. Tratamiento (cómo es la terapia, qué puedes esperar): tratamiento del TEL en Chillán. Si la pregunta es si el TEL se cura, esa respuesta está en la página de servicio.",
+              text: "Definición breve: glosario de TEL. Tratamiento: página de tratamiento del TEL en Chillán. Si la pregunta es si el TEL se cura, esa respuesta está en la página de servicio.",
             },
           },
         ]
@@ -877,6 +860,20 @@ export default async function PatologiaChillanPage({
                   </details>
                 </>
               ) : null}
+              {teaFaqs.map((faq) => (
+                <details
+                  key={faq.q}
+                  className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
+                >
+                  <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
+                    <span>{faq.q}</span>
+                    <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
+                      ▼
+                    </span>
+                  </summary>
+                  <p className="mt-4 text-gray-600">{faq.a}</p>
+                </details>
+              ))}
               {(EXTRA_FAQS[slug] ?? []).map((faq) => (
                 <details
                   key={faq.q}
