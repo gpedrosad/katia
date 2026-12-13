@@ -6,6 +6,8 @@ import { PATOLOGIAS, getPatologiaBySlug } from "./patologias";
 import { WhatsAppCTA } from "../lenguaje-infantil/_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../lenguaje-infantil/_components/StickyWhatsApp";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
+import { Footer } from "@/app/_components/Footer";
+import { Header } from "@/app/_components/Header";
 import { buildPageMetadata, buildWebPageJsonLd } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
@@ -356,7 +358,8 @@ export default async function PatologiaChillanPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <div className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
+      <Header />
+      <main className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
         {/* Hero */}
         <section className="relative overflow-hidden px-4 pb-16 pt-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-6xl">
@@ -977,16 +980,11 @@ export default async function PatologiaChillanPage({
             </p>
           </div>
         </section>
+      </main>
 
-        <footer className="bg-gray-950 px-4 py-8 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl text-center text-sm text-gray-400">
-            <p>© {new Date().getFullYear()} Katia Domínguez - Fonoaudióloga</p>
-            <p className="mt-2">Chillán, Chile</p>
-          </div>
-        </footer>
+      <Footer />
 
-        <StickyWhatsApp href={whatsappUrl} />
-      </div>
+      <StickyWhatsApp href={whatsappUrl} />
     </>
   );
 }

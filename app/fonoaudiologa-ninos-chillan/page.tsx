@@ -4,6 +4,8 @@ import { buildMedicalBusinessJsonLd } from "@/lib/local-business-schema";
 import { Portrait } from "@/app/_components/Portrait";
 import Link from "next/link";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
+import { Footer } from "@/app/_components/Footer";
+import { Header } from "@/app/_components/Header";
 
 // Componentes compartidos
 import { ConcernCard } from "../chillan/lenguaje-infantil/_components/ConcernCard";
@@ -315,6 +317,7 @@ export default function FonoaudiologaNinosChillanPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
 
+      <Header />
       <main className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
         {/* Hero Section */}
         <section className="relative overflow-hidden px-4 pb-16 pt-12 sm:px-6 lg:px-8">
@@ -828,14 +831,7 @@ export default function FonoaudiologaNinosChillanPage() {
         </section>
       </main>
 
-      <footer className="bg-gray-950 px-4 py-8 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl text-center text-sm text-gray-400">
-          <p>© {new Date().getFullYear()} Katia Domínguez - Fonoaudióloga</p>
-          <p className="mt-2">
-            Fonoaudióloga en Chillán • Terapia de lenguaje para niños
-          </p>
-        </div>
-      </footer>
+      <Footer />
 
       <StickyWhatsApp href={WHATSAPP_HREF} />
     </>
