@@ -11,6 +11,9 @@ function apexToCanonical(source: string, destination: string) {
 }
 
 const nextConfig: NextConfig = {
+  images: {
+    formats: ["image/avif", "image/webp"],
+  },
   turbopack: {
     root: path.resolve(process.cwd()),
   },
