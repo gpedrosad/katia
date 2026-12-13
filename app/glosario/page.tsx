@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Breadcrumbs } from "../_components/Breadcrumbs";
 import { Footer } from "../_components/Footer";
+import { GeoFAQ } from "../_components/GeoFAQ";
 import { Header } from "../_components/Header";
 import { GLOSARIO_CATEGORIES, GLOSARIO_TERMINOS } from "./terminos";
 import { buildPageMetadata } from "@/lib/seo";
@@ -22,36 +23,23 @@ export const metadata = buildPageMetadata({
   ],
 });
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "¿Qué es la dislalia?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "La dislalia es un trastorno del habla en el que el niño tiene dificultad para pronunciar sonidos correctamente (omite, sustituye o distorsiona fonemas). Con evaluación y tratamiento fonoaudiológico, la mayoría de los casos mejora de forma significativa.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "¿Qué es el TEL?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "El TEL o TDL (Trastorno del Desarrollo del Lenguaje) es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual. Afecta aproximadamente al 7% de los niños y mejora con intervención temprana.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "¿Cuándo llevar a mi hijo al fonoaudiólogo en Chillán?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Conviene consultar si el lenguaje o la pronunciación van claramente por detrás de otros niños de su edad, si persisten dificultades más de 6 meses sin mejoría, o si el colegio o el pediatra lo recomiendan. En Chillán puedes agendar una evaluación fonoaudiológica presencial.",
-      },
-    },
-  ],
-};
+const faqItems = [
+  {
+    question: "¿Qué es la dislalia?",
+    answer:
+      "La dislalia es un trastorno del habla en el que el niño tiene dificultad para pronunciar sonidos correctamente (omite, sustituye o distorsiona fonemas). Con evaluación y tratamiento fonoaudiológico, la mayoría de los casos mejora de forma significativa.",
+  },
+  {
+    question: "¿Qué es el TEL?",
+    answer:
+      "El TEL o TDL (Trastorno del Desarrollo del Lenguaje) es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual. Afecta aproximadamente al 7% de los niños y mejora con intervención temprana.",
+  },
+  {
+    question: "¿Cuándo llevar a mi hijo al fonoaudiólogo en Chillán?",
+    answer:
+      "Conviene consultar si el lenguaje o la pronunciación van claramente por detrás de otros niños de su edad, si persisten dificultades más de 6 meses sin mejoría, o si el colegio o el pediatra lo recomiendan. En Chillán puedes agendar una evaluación fonoaudiológica presencial.",
+  },
+];
 
 const itemListJsonLd = {
   "@context": "https://schema.org",
@@ -71,10 +59,6 @@ const itemListJsonLd = {
 export default function GlosarioPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
@@ -237,6 +221,11 @@ export default function GlosarioPage() {
                 </div>
               </div>
             ))}
+
+            <GeoFAQ
+              items={faqItems}
+              className="mt-12 rounded-2xl border border-rose-100 bg-white p-8 shadow-sm"
+            />
 
             <div className="mt-12 rounded-2xl bg-rose-50 p-8 text-center">
               <h2 className="mb-4 text-2xl font-bold text-gray-900">
