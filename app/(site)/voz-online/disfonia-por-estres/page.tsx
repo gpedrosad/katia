@@ -7,9 +7,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 const PATH = "/voz-online/disfonia-por-estres";
-const TITLE = "Disfonía por estrés: ¿se puede perder la voz?";
+const TITLE = "Perder la voz por estrés: por qué pasa y qué hacer";
 const DESCRIPTION =
-  "¿Se puede perder la voz por estrés? El estrés aprieta la voz: suena tensa y cuesta hablar. Cuándo ver al otorrino y qué trabaja la terapia online.";
+  "Quedarte sin voz o con la voz tensa por estrés tiene explicación. Por qué pasa, cuándo ver al otorrino y cómo ayuda la terapia de voz online por videollamada.";
 
 export const metadata = buildPageMetadata({
   path: PATH,
