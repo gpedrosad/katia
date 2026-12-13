@@ -407,34 +407,42 @@ export default function Home() {
             </div>
             <div className="grid gap-4 sm:grid-cols-3">
               <Link
-                href="/sintomas/hijo-no-arma-frases-chillan"
+                href="/recursos/hitos-del-lenguaje-por-edad"
                 className="rounded-xl border-2 border-gray-100 bg-gray-50 p-6 text-center transition-colors hover:border-rose-200"
               >
-                <span className="mb-3 block text-3xl">📖</span>
-                <h3 className="font-semibold text-gray-900">2 años no forma frases</h3>
+                <span className="mb-3 block text-3xl">📊</span>
+                <h3 className="font-semibold text-gray-900">Hitos del desarrollo del lenguaje</h3>
                 <p className="mt-2 text-sm text-gray-600">
-                  Señales por edad y cuándo evaluar
+                  Etapas del desarrollo del lenguaje de 0 a 6 años
                 </p>
               </Link>
               <Link
-                href="/sintomas/hijo-habla-poco-edad-chillan"
+                href="/recursos/senales-de-alerta-del-lenguaje-y-habla"
                 className="rounded-xl border-2 border-gray-100 bg-gray-50 p-6 text-center transition-colors hover:border-rose-200"
               >
-                <span className="mb-3 block text-3xl">📚</span>
-                <h3 className="font-semibold text-gray-900">Habla poco</h3>
+                <span className="mb-3 block text-3xl">⚠️</span>
+                <h3 className="font-semibold text-gray-900">Señales de alerta en el habla</h3>
                 <p className="mt-2 text-sm text-gray-600">
-                  Qué mirar a los 18 meses, 2 y 3 años
+                  Cuándo consultar a un fonoaudiólogo y cuándo esperar
                 </p>
               </Link>
               <Link
-                href="/sintomas/nino-pronuncia-mal-chillan"
+                href="/recursos/estimular-lenguaje-en-casa"
                 className="rounded-xl border-2 border-gray-100 bg-gray-50 p-6 text-center transition-colors hover:border-rose-200"
               >
-                <span className="mb-3 block text-3xl">📋</span>
-                <h3 className="font-semibold text-gray-900">No se le entiende</h3>
+                <span className="mb-3 block text-3xl">🏠</span>
+                <h3 className="font-semibold text-gray-900">Cómo estimular el lenguaje en casa</h3>
                 <p className="mt-2 text-sm text-gray-600">
-                  Pronunciación y habla poco clara
+                  Estrategias simples para el día a día junto a tu hijo
                 </p>
+              </Link>
+            </div>
+            <div className="mt-8 text-center">
+              <Link
+                href="/recursos"
+                className="text-base font-medium text-rose-600 hover:underline"
+              >
+                Ver todos los recursos y guías →
               </Link>
             </div>
           </div>

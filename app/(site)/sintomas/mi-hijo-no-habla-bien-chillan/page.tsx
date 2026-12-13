@@ -85,7 +85,7 @@ export default function MiHijoNoHablaBienPage() {
             <Breadcrumbs
               items={[
                 { label: "Inicio", href: "/" },
-                { label: "Síntomas", href: "/fonoaudiologa-ninos-chillan" },
+                { label: "Síntomas", href: "/sintomas" },
                 { label: "No habla bien" },
               ]}
             />

@@ -33,7 +33,7 @@ export const PATOLOGIAS = [
       "Dificultad para contar lo que pasó o seguir instrucciones",
     ],
     servicioHref: "/servicios/terapia-lenguaje-infantil",
-    glosarioHref: "/glosario",
+    glosarioHref: "/glosario/retraso-del-lenguaje",
     whatsappText: "Hola, quiero consultar por retraso del lenguaje",
   },
   {

@@ -66,7 +66,7 @@ export default function InformePiePage() {
         <Breadcrumbs
           items={[
             { label: "Inicio", href: "/" },
-            { label: "Servicios", href: "/fonoaudiologa-ninos-chillan" },
+            { label: "Servicios", href: "/servicios" },
             { label: "Informe PIE" },
           ]}
         />

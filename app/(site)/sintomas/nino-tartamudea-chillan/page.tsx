@@ -78,7 +78,7 @@ export default function NinoTartamudeaPage() {
             <Breadcrumbs
               items={[
                 { label: "Inicio", href: "/" },
-                { label: "Síntomas", href: "/fonoaudiologa-ninos-chillan" },
+                { label: "Síntomas", href: "/sintomas" },
                 { label: "Tartamudez" },
               ]}
             />

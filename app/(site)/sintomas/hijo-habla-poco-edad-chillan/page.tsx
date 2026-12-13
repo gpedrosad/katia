@@ -87,7 +87,7 @@ export default function HablaPocoPage() {
             <Breadcrumbs
               items={[
                 { label: "Inicio", href: "/" },
-                { label: "Síntomas", href: "/fonoaudiologa-ninos-chillan" },
+                { label: "Síntomas", href: "/sintomas" },
                 { label: "Habla poco" },
               ]}
             />

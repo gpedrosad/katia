@@ -86,7 +86,7 @@ export default function NinoNoEntiendeInstruccionesPage() {
             <Breadcrumbs
               items={[
                 { label: "Inicio", href: "/" },
-                { label: "Síntomas", href: "/fonoaudiologa-ninos-chillan" },
+                { label: "Síntomas", href: "/sintomas" },
                 { label: "No entiende instrucciones" },
               ]}
             />
