@@ -72,26 +72,6 @@ const articleJsonLd = {
   url: `${SITE_URL}${PAGE_PATH}`,
 };
 
-const breadcrumbJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Comparaciones",
-      item: `${SITE_URL}/comparaciones`,
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      name: "Dislalia vs disartria",
-      item: `${SITE_URL}${PAGE_PATH}`,
-    },
-  ],
-};
-
 const rows = [
   {
     aspect: "Qué es",
@@ -133,10 +113,6 @@ export default function DislaliaVsDisartriaPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <main className="min-h-screen bg-gradient-to-b from-rose-50 to-white">
         <section className="px-4 py-12 sm:px-6 lg:px-8">

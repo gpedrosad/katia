@@ -135,29 +135,6 @@ const jsonLd = {
         acceptedAnswer: { "@type": "Answer", text: f.a },
       })),
     },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          item: { "@id": SITE_URL, name: "Inicio" },
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          item: { "@id": `${SITE_URL}/servicios`, name: "Servicios" },
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          item: {
-            "@id": `${SITE_URL}${PAGE_PATH}`,
-            name: "Evaluación infantil",
-          },
-        },
-      ],
-    },
   ],
 };
 
