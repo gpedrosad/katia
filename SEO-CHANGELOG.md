@@ -2,6 +2,26 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-13 — Lote CTR 2026-12-13: voz online (perder la voz por estrés y afonía)
+
+Search Console (último día 2026-12-12, dataState all). Modelo: claude-opus-5-5 (effort high, API Anthropic directa). Revisado y aplicado por Grok Bot. Medir 2026-12-27 (14 d: 2026-11-29..2026-12-12 vs 2026-12-13..2026-12-26).
+
+### `/voz-online/disfonia-por-estres`
+- Antes 28d (2026-11-15..2026-12-12): 2 clics / 201 impr / CTR 1,00 % / pos 9,2; 7d 0/54 vs prev7 0/56.
+- Consultas: «perder la voz por estres» 0/7 p8,6; «se puede perder la voz por estres» 0/7 p8,9; «perdida de voz por estres» 0/4 p9,2; «quedar sin voz por estres» 0/2 p8,5; «disfonia por estres» 0/3 p31,7.
+- Consulta objetivo: «perder la voz por estrés». Title y H1 (misma constante) «Disfonía por estrés: ¿se puede perder la voz?» → «Perder la voz por estrés: por qué pasa y qué hacer».
+- Meta → «Quedarte sin voz o con la voz tensa por estrés tiene explicación. Por qué pasa, cuándo ver al otorrino y cómo ayuda la terapia de voz online por videollamada.»
+- Motivo: las impresiones de primera página vienen de la formulación coloquial; «disfonía» rankea en p30+.
+
+### `/voz-online/afonia-perdi-la-voz`
+- Antes 28d: 0 clics / 132 impr / pos 9,0; 7d 0/47 vs prev7 0/48.
+- Consultas: «perdí la voz» 0/3 p7; «no me sale la voz» p8; «quede sin voz» p9; «no tengo voz» p11; «que hacer si no tengo voz» p1; «que hacer si estoy afonica y no puedo hablar» p1 (1 impr cada una).
+- Title «Afonía: me quedé sin voz, qué hacer y cuándo consultar» → «Me quedé sin voz (afonía): qué hacer y cuándo consultar» (vuelve al title del 21/10, igual al H1; el cambio del 30/10 se hizo con 16 impr).
+- Meta → «¿No te sale la voz o no tienes voz? Qué hacer ahora, señales para ir al otorrino y cuándo sirve la terapia de voz online para adultos en Chile.»
+- H1 sin cambios.
+
+No tocadas (Opus): `/preguntas/cuanto-dura-una-terapia-de-lenguaje` (1 consulta con 1 impr) y `/voz-online/voz-ronca-causas-tratamiento` (137 impr sin consultas visibles). `/voz-online/voz-despues-de-un-resfrio` sigue en pausa (decisión 11/12).
+
 ## 2026-12-12 — Contenido nuevo: boost de /lectoescritura/escribe-letras-al-reves
 
 ### `/lectoescritura/escribe-letras-al-reves`

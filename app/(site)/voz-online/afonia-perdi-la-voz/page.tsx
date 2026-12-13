@@ -7,9 +7,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 const PATH = "/voz-online/afonia-perdi-la-voz";
-const TITLE = "Afonía: me quedé sin voz, qué hacer y cuándo consultar";
+const TITLE = "Me quedé sin voz (afonía): qué hacer y cuándo consultar";
 const DESCRIPTION =
-  "Afonía es quedarte sin voz. El otorrino mira las cuerdas; la terapia de voz online ayuda si vuelve por el uso. Adultos, videollamada en Chile.";
+  "¿No te sale la voz o no tienes voz? Qué hacer ahora, señales para ir al otorrino y cuándo sirve la terapia de voz online para adultos en Chile.";
 
 export const metadata = buildPageMetadata({
   path: PATH,
