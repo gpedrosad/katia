@@ -113,7 +113,7 @@ export function buildWebPageJsonLd({
       ? {
           speakable: {
             "@type": "SpeakableSpecification",
-            cssSelector: ["article h1", "article > p:first-of-type"],
+            cssSelector: ["h1", "[data-speakable]"],
           },
         }
       : {}),
