@@ -45,6 +45,11 @@ const sintomas = [
     description: "Comprensión del lenguaje y dificultades auditivas vs lenguaje.",
   },
   {
+    href: "/sintomas/mi-hijo-no-comprende-chillan",
+    title: "Mi hijo no comprende",
+    description: "Comprensión de preguntas, relatos y lenguaje comprensivo.",
+  },
+  {
     href: "/sintomas/nino-tartamudea-chillan",
     title: "Niño tartamudea",
     description: "Fluidez del habla, disfemia e intervención temprana.",

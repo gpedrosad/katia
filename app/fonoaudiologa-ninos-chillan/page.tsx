@@ -241,6 +241,7 @@ const guiasPorTema = [
   { href: "/sintomas/hijo-habla-poco-edad-chillan", label: "Mi hijo de 2 años habla poco" },
   { href: "/sintomas/hijo-no-arma-frases-chillan", label: "Mi hijo de 2 años no forma frases" },
   { href: "/sintomas/nino-no-entiende-instrucciones-chillan", label: "Niño no entiende instrucciones" },
+  { href: "/sintomas/mi-hijo-no-comprende-chillan", label: "Mi hijo no comprende bien" },
   { href: "/sintomas/nino-tartamudea-chillan", label: "Niño tartamudea" },
   { href: "/tratamientos/dislalia-infantil-chillan", label: "Tratamiento dislalia infantil" },
   { href: "/agendar-hora-fonoaudiologo-infantil-chillan", label: "Agendar hora de evaluación en Chillán" },
@@ -262,6 +263,8 @@ const guiasPorTema = [
   },
   { href: "/recursos", label: "Recursos y guías para padres" },
   { href: "/servicios/evaluacion-fonoaudiologica", label: "Evaluación fonoaudiológica infantil" },
+  { href: "/servicios/informe-fonoaudiologico-pie-chillan", label: "Informe fonoaudiológico para PIE" },
+  { href: "/servicios/test-de-lenguaje-infantil-chillan", label: "Test de lenguaje infantil en Chillán" },
 ];
 
 const benefits = [

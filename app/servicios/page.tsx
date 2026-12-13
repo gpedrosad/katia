@@ -60,6 +60,13 @@ const serviceGroups = [
         description:
           "Evaluación de unos 60 minutos del lenguaje y el habla, con informe y plan de tratamiento.",
       },
+      {
+        href: "/servicios/test-de-lenguaje-infantil-chillan",
+        emoji: "📝",
+        title: "Test de lenguaje infantil en Chillán",
+        description:
+          "Aplicación de test estandarizados (TEPROSIF-R, TECAL, STSG) con informe para colegio o PIE.",
+      },
     ],
   },
   {
