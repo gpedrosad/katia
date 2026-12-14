@@ -62,6 +62,7 @@ export default function ElTelSeCuraPage() {
         "/preguntas/cuanto-dura-una-terapia-de-lenguaje",
         "/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo",
         "/preguntas/el-colegio-pidio-un-informe",
+        "/preguntas/como-se-diagnostica-el-tel",
       ]}
       faqs={[
         {
@@ -83,6 +84,16 @@ export default function ElTelSeCuraPage() {
           question: "¿TEL y TDL son lo mismo?",
           answer:
             "Sí. TEL es trastorno específico del lenguaje. TDL es trastorno del desarrollo del lenguaje, el nombre que se usa más ahora. Los dos se refieren a la misma condición.",
+        },
+        {
+          question: "¿El trastorno del lenguaje se puede superar?",
+          answer:
+            "No se habla de cura, porque es una condición del desarrollo que acompaña. Con terapia y apoyo en la casa y en el colegio, lo que hoy le cuesta a tu hijo puede mejorar mucho. Cómo se ve en su caso se mira en la evaluación, sin prometer resultados.",
+        },
+        {
+          question: "¿El TEL se pasa solo con la edad?",
+          answer:
+            "No se espera que se resuelva solo con el tiempo. Al crecer, las dificultades pueden mostrarse de otra forma, pero no desaparecen por esperar. Si te preocupa cómo habla o entiende tu hijo, conviene evaluar en vez de esperar.",
         },
       ]}
     >
@@ -188,6 +199,74 @@ export default function ElTelSeCuraPage() {
         están en{" "}
         <Link href="/preguntas/cuanto-dura-una-terapia-de-lenguaje">
           ¿cuánto dura una terapia de lenguaje?
+        </Link>
+        .
+      </p>
+
+      <h2>¿Cómo se llama ahora el TEL?</h2>
+      <p>
+        Puedes encontrar los dos nombres porque el término fue cambiando con
+        el tiempo. Un informe hecho hace algunos años puede decir TEL, y uno
+        más reciente, TDL. En internet conviven textos escritos con uno y con
+        otro, y en el colegio a veces se sigue usando TEL, o expresiones como
+        «TEL expresivo» o «TEL mixto».
+      </p>
+      <p>
+        Más que el nombre, fíjate en qué dificultades concretas describe el
+        informe: si le cuesta comprender, expresarse, encontrar palabras o
+        armar frases. Eso es lo que orienta el apoyo. Si un cambio de nombre
+        te confunde, puedes preguntarlo en la devolución de la evaluación.
+      </p>
+
+      <h2>Si no se cura, ¿qué cambia con la terapia?</h2>
+      <p>En general, la terapia puede trabajar áreas como estas:</p>
+      <ul>
+        <li>Comprensión: entender preguntas, instrucciones y lo que escucha.</li>
+        <li>Vocabulario: aprender y usar palabras nuevas.</li>
+        <li>Armar frases: unir palabras y ordenar lo que quiere decir.</li>
+        <li>Contar lo que pasó: relatar algo que vivió o una historia.</li>
+      </ul>
+      <p>
+        No todos los niños trabajan lo mismo ni en el mismo orden: los
+        objetivos salen de la evaluación. El avance se mira en la vida
+        diaria, no solo en la sesión: si pide lo que necesita en la casa, si
+        se suma al juego con otros niños, si logra seguir lo que pasa en la
+        sala.
+      </p>
+
+      <h2>Qué puedes hacer tú en casa</h2>
+      <ul>
+        <li>
+          Háblale a su ritmo: frases cortas, pausas y tiempo para que
+          responda, sin apurarlo.
+        </li>
+        <li>
+          Amplía lo que dice sin corregirlo: si dice «auto rojo», tú puedes
+          responder «sí, el auto rojo va rápido». Por qué conviene así, en{" "}
+          <Link href="/preguntas/conviene-corregir-cuando-habla-mal">
+            ¿conviene corregir cuando habla mal?
+          </Link>
+          .
+        </li>
+        <li>
+          Lean juntos: miren las imágenes, pregúntale qué está pasando y deja
+          que él cuente.
+        </li>
+        <li>
+          Coordina con el colegio: cuéntale a la profesora qué se está
+          trabajando para que el apoyo vaya en la misma línea. Si hay PIE,
+          revisa{" "}
+          <Link href="/preguntas/el-pie-reemplaza-la-terapia">
+            si el PIE reemplaza la terapia
+          </Link>
+          .
+        </li>
+      </ul>
+      <p>
+        Esto acompaña la terapia, no la reemplaza. Más ideas para el día a
+        día en{" "}
+        <Link href="/recursos/estimular-lenguaje-en-casa">
+          cómo estimular el lenguaje en casa
         </Link>
         .
       </p>
