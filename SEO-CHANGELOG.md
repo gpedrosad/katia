@@ -2,6 +2,18 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-14 — Contenido nuevo: profundización de /preguntas/el-tel-se-cura (BOOST)
+
+### `/preguntas/el-tel-se-cura`
+Página en crecimiento (28 d: 557 impr, 8 clics, pos media 5,1; x3,6). Sin cambios en title, description, H1, keywords ni bloques existentes. Se agregó al final del cuerpo:
+- **«¿Cómo se llama ahora el TEL?»**: por qué aparecen TEL y TDL en informes antiguos, en el colegio («TEL expresivo», «TEL mixto») y en internet, y que lo importante son las dificultades concretas que describe el informe. Apunta a «tel como se llama ahora» (12 impr, p9,1), «tel o tdl» (2, p6,0), «tel y tdl es lo mismo» (2, p7,0) y «tel mixto» (90 d: 3, p3,7).
+- **«Si no se cura, ¿qué cambia con la terapia?»**: áreas que se trabajan en general (comprensión, vocabulario, armar frases, contar lo que pasó), avance medido en la vida diaria y objetivos definidos por la evaluación. Sin plazos ni porcentajes. Refuerza «el tel se cura» (124, p3,9), «trastorno del lenguaje se cura» (31, p6,3) y «tdl se cura» (28, p4,7).
+- **«Qué puedes hacer tú en casa»**: 4 bullets prácticos con enlaces nuevos a /preguntas/conviene-corregir-cuando-habla-mal, /preguntas/el-pie-reemplaza-la-terapia y /recursos/estimular-lenguaje-en-casa.
+- **2 FAQs nuevas**: «¿El trastorno del lenguaje se puede superar?» (para «trastorno del lenguaje se cura», «el trastorno del lenguaje se cura»: 1, p5,0) y «¿El TEL se pasa solo con la edad?» (para «se quita», «no se cura?», «se cura?»).
+- `tambien`: se sumó /preguntas/como-se-diagnostica-el-tel (para «diagnóstico tel», «causas del tel»).
+
+Medir: 2026-12-28 (14 d) y 2027-01-11 (28 d)
+
 ## 2026-12-13 — Lote CTR 2026-12-13: voz online (perder la voz por estrés y afonía)
 
 Search Console (último día 2026-12-12, dataState all). Modelo: claude-opus-5-5 (effort high, API Anthropic directa). Revisado y aplicado por Grok Bot. Medir 2026-12-27 (14 d: 2026-11-29..2026-12-12 vs 2026-12-13..2026-12-26).
