@@ -105,6 +105,16 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
           answer:
             "Depende de tu caso y de cómo vayas a costear la atención. Para coordinar una hora puedes escribir por WhatsApp y contar el motivo. Las situaciones en que se pide una orden se explican en la pregunta «¿Necesito orden médica para ir al fonoaudiólogo?» de esta misma sección.",
         },
+        {
+          question: "¿Qué es la fonoaudiología infantil?",
+          answer:
+            "Es la parte de la fonoaudiología que trabaja con niños: lenguaje, habla, lectoescritura y comunicación, entre otras áreas. Parte con una evaluación y, si hace falta, sigue con terapia. En Chillán, Katia Domínguez la atiende de forma presencial.",
+        },
+        {
+          question: "¿Qué hace un fonoaudiólogo con adultos?",
+          answer:
+            "La fonoaudiología también trabaja con adultos, por ejemplo en la voz. En este sitio, la línea de adultos es la terapia de voz online. La atención de niños es presencial en Chillán.",
+        },
       ]}
     >
       <h2>¿Qué es una fonoaudióloga infantil?</h2>
@@ -286,6 +296,52 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
         explica en la página de{" "}
         <Link href="/servicios/informe-fonoaudiologico-pie-chillan">
           informe fonoaudiológico
+        </Link>
+        .
+      </p>
+      <h2>Fonoaudiología infantil: qué es y qué abarca</h2>
+      <p>
+        Un fonoaudiólogo o una fonoaudióloga infantil es el profesional de la
+        comunicación que trabaja con niños. También se le dice fono infantil o
+        fonoaudiólogo pediátrico. La fonoaudiología infantil abarca, entre
+        otras áreas, el lenguaje, el habla, la lectoescritura y la
+        comunicación.
+      </p>
+      <p>
+        Cada área tiene su puerta de entrada. Si tu duda es de lenguaje, lee{" "}
+        <Link href="/preguntas/hay-que-esperar-a-los-4-anos">
+          ¿hay que esperar a los 4 años?
+        </Link>
+        . Si es de habla, mira{" "}
+        <Link href="/preguntas/a-que-edad-se-le-entiende">
+          ¿a qué edad se le entiende lo que dice?
+        </Link>{" "}
+        o{" "}
+        <Link href="/preguntas/es-normal-no-pronunciar-la-r-a-los-4">
+          ¿es normal no pronunciar la r a los 4?
+        </Link>
+        . Si es lectoescritura, revisa{" "}
+        <Link href="/preguntas/es-tarde-consultar-en-basica">
+          ¿es tarde consultar en básica?
+        </Link>
+        . Si es la comunicación con otros, está{" "}
+        <Link href="/preguntas/habla-en-casa-y-calla-en-el-jardin">
+          habla en casa y calla en el jardín
+        </Link>
+        . Y si no sabes a quién consultar, parte por{" "}
+        <Link href="/preguntas/fonoaudiologo-o-psicologo">
+          ¿fonoaudiólogo o psicólogo?
+        </Link>
+        .
+      </p>
+      <h2>¿Y con adultos?</h2>
+      <p>
+        La fonoaudiología no es solo infantil. Con adultos también trabaja, por
+        ejemplo, la voz. Katia Domínguez atiende voz online para adultos; la
+        atención de niños sigue siendo presencial en Chillán. Esa línea está
+        en{" "}
+        <Link href="/voz-online/fonoaudiologa-de-voz-online">
+          fonoaudióloga de voz online
         </Link>
         .
       </p>

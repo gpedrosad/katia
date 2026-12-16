@@ -107,4 +107,10 @@ export const PREGUNTAS: readonly PreguntaResumen[] = [
     teaser:
       "Oraciones más claras hacia los 3 años, y más aún a los 4 y 5. La tabla de cuándo empiezan a hablar está en los hitos.",
   },
+  {
+    href: "/preguntas/que-es-la-anamnesis-del-pie",
+    question: "¿Qué es la anamnesis del PIE?",
+    teaser:
+      "Es la historia de tu hijo contada por la familia. En el PIE la organiza el colegio. Cómo prepararte.",
+  },
 ] as const;
