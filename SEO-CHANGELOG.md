@@ -2,6 +2,35 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-16 — Contenido nuevo: anamnesis del PIE + boost «qué hace un fonoaudiólogo infantil»
+
+### `/preguntas/que-es-la-anamnesis-del-pie` (nueva)
+- Página informativa para padres a quienes el colegio les pide una anamnesis para el PIE. Hoy la query cae en `/servicios/informe-fonoaudiologico-pie-chillan`, que es transaccional y no responde qué es.
+- Queries reales (90 d hasta 2026-12-14, en la página de servicio): «anamnesis pie» 23 impr, pos 10,4, 0 clics; «anamnesis ministerio de educacion» 1 impr, pos 18.
+- Contenido: qué es una anamnesis (categorías generales), que en el PIE la organiza el establecimiento (sin nombrar decretos ni formularios), cómo prepararse, diferencia entre anamnesis, evaluación (parte con entrevista con la familia) e informe, qué no decide la página y cierre con enlaces al informe PIE y a agendar en Chillán.
+- 4 FAQs, related (5) y tambien (3).
+- Agregada al final de `PREGUNTAS` en `app/preguntas/catalogo.ts`.
+- Enlazada desde `tambien` de `/preguntas/el-pie-reemplaza-la-terapia`.
+
+### `/preguntas/que-hace-un-fonoaudiologo-infantil` (boost)
+- Sin cambios en PATH, TITLE, DESCRIPTION, keywords, crumb ni answer.
+- 28 d: 160 impr, 1 clic, pos 15,4.
+- Queries reales (90 d): «que hace un fonoaudiólogo infantil» 63 impr p6,9; «fonoaudiólogo infantil» 36 p12,2; «que hace una fonoaudióloga infantil» 28 p6,7; «fonoaudiología infantil» 11 p45,7; «que hace un fonoaudiologo» 6 p23,5; «que es una fonoaudióloga infantil» 5 p6,2; «fonoaudiología infantil que es» 2 p10; «fonoaudiologo pediatrico» 1 p11; «fono infantil» 1 p4.
+- Nueva sección h2 «Fonoaudiología infantil: qué es y qué abarca». Define en pocas frases e incluye las variantes «fono infantil» y «fonoaudiólogo pediátrico». Enlaza una pregunta por área: lenguaje, habla, lectoescritura y comunicación, más el límite con psicología.
+- Nueva sección h2 «¿Y con adultos?», breve. Enlaza a `/voz-online/fonoaudiologa-de-voz-online`.
+- Ambas secciones van insertadas antes de «Qué haces tú en ese proceso».
+- 2 FAQs nuevas: «¿Qué es la fonoaudiología infantil?» reemplaza a «¿Qué es una fonoaudióloga infantil?», porque esa FAQ ya existía. También se suma «¿Qué hace un fonoaudiólogo con adultos?».
+
+Medir: 2026-12-30 (14 d) y 2027-01-13 (28 d)
+
+## 2026-12-15 — (corrida CTR día por medio, copiado de ctr-tracking) Medición 14 d Lote 41 + revisión CTR (claude-opus-5-5): sin cambios
+
+Medición 14 d (2026-12-15) del lote CTR 2026-12-01. Ventanas: antes 2026-11-17..11-30 vs después 2026-12-01..12-14 (GSC dataState all, filtro por URL).
+- /glosario/praxias-orofaciales: 0/194 (pos 7,4) → 0/209 (pos 8,5). Segundo intento sin clics (17/11 y 01/12). Opus (high) decidió no hacer un tercer title: «praxias orofaciales» 0/173 p7,9 parece buscar ejercicios/imágenes y la página no los tiene; el snippet no puede prometerlos. Siguiente paso posible: sección de ejercicios validada por Katia (decisión de Gonzalo/Katia), no otro title.
+- /: meta del 01/12 0/411 (pos 5,4) → 6/295 (2,03 %, pos 5,8). Mejoró: se mantiene.
+- Revisión Opus de las 4 listas (praxias, habla-como-bebe 0/287 p8,1, necesito-orden-medica 1/133 p5,5, confunde-letras 0/103 p6,6): las 4 «no_tocar» (muestra chica, intención ajena o problema de posición). Revisado por Grok Bot: de acuerdo. Próximo: habla-como-bebe hacia el 22/12 (14 d del refuerzo 08/12).
+- Sin PR hoy.
+
 ## 2026-12-14 — Contenido nuevo: profundización de /preguntas/el-tel-se-cura (BOOST)
 
 ### `/preguntas/el-tel-se-cura`

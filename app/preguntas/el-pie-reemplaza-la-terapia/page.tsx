@@ -58,6 +58,7 @@ export default function PieReemplazaTerapiaPage() {
         "/preguntas/escuela-de-lenguaje-o-fonoaudiologa",
         "/preguntas/el-colegio-pidio-un-informe",
         "/preguntas/el-tel-se-cura",
+        "/preguntas/que-es-la-anamnesis-del-pie",
       ]}
       faqs={[
         {
