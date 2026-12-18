@@ -2,6 +2,17 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-18 — Contenido nuevo: boost de /lectoescritura/confunde-letras-al-leer
+
+### `/lectoescritura/confunde-letras-al-leer`
+- Página en crecimiento (28 d: 95 impr, 1 clic, pos media 6,3, x2,42; 90 d: 182 impr, pos 6,8). Sin cambios en TITLE, DESCRIPTION, keywords, h1, lead, related ni CTA; solo se agregó contenido.
+- Nueva sección h2 «Qué significa confundir letras al leer»: distingue letras parecidas en la forma (b/d, p/q), cambiar cualquier letra y confundir palabras al leer adivinando por la primera letra. Enlace a /glosario/dislexia. Apunta a «confundir letras» (90 d: 5 impr, pos 10,4), «confundir las letras» (90 d: 3 impr, pos 6,7), «confunde las letras» (1 impr, pos 11,0), «confundir palabras al leer» (1 impr, pos 8,0) y «letras que confunden los dislexicos» (1 impr, pos 11,0).
+- Nueva sección h2 «Leer y escribir no son lo mismo»: diferencia confundir letras al leer de escribirlas al revés, sin repetir el enlace existente a /lectoescritura/escribe-letras-al-reves; enlaza a /chillan/lectoescritura.
+- Nueva sección h2 «Qué puedes hacer en casa»: frase corta con ayuda, anotar qué pasó, juegos de sonidos, leer juntos sin prueba. Enlaces a /lectoescritura/habilidades-de-conciencia-fonologica y /guias-padres/lectura-compartida-de-cuentos.
+- 2 FAQs nuevas al final del array (alimentan el FAQPage JSON-LD existente): «¿Es normal que mi hijo confunda letras al leer?» y «¿Qué letras se confunden más al leer?».
+
+Medir: 2027-01-01 (14 d) y 2027-01-15 (28 d)
+
 ## 2026-12-16 — Contenido nuevo: anamnesis del PIE + boost «qué hace un fonoaudiólogo infantil»
 
 ### `/preguntas/que-es-la-anamnesis-del-pie` (nueva)
