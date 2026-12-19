@@ -7,9 +7,10 @@ import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/comparaciones/dislalia-vs-disartria";
-const TITLE = "Dislalia y disartria en niños: cómo suena cada una";
+const TITLE = "Diferencia entre dislalia y disartria: tabla comparativa";
+const H1 = "Dislalia y disartria en niños: cómo suena cada una";
 const DESCRIPTION =
-  "¿Habla arrastrada o solo cambia un sonido? La dislalia afecta sonidos sueltos; la disartria, la calidad global del habla. Evaluación en Chillán.";
+  "La dislalia es omitir, sustituir o distorsionar sonidos; la disartria, una alteración motora del habla de origen neurológico. Tabla y evaluación en Chillán.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
@@ -58,11 +59,11 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   image: `${SITE_URL}/opengraph-image`,
-  headline: TITLE,
+  headline: H1,
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-24",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-19",
   author: PERSON_REF,
   publisher: BUSINESS_REF,
   mainEntityOfPage: {
@@ -126,7 +127,7 @@ export default function DislaliaVsDisartriaPage() {
             />
 
             <article className="prose prose-rose lg:prose-lg max-w-none">
-              <h1 className="text-4xl font-extrabold text-gray-900">{TITLE}</h1>
+              <h1 className="text-4xl font-extrabold text-gray-900">{H1}</h1>
               <p className="lead text-lg text-gray-700" data-speakable>
                 Dislalia y disartria no son el mismo cuadro. La dislalia es
                 articular mal los sonidos —omitirlos, sustituirlos o

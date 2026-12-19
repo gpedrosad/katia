@@ -2,6 +2,25 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-19 — Lote CTR 2026-12-19: reintento de dislexia vs dislalia y dislalia vs disartria (medición 14 d del 05/12)
+
+Medición formal 14 d de los cambios CTR del 2026-12-05. Ventanas: antes 2026-11-21..2026-12-04 vs después 2026-12-05..2026-12-18.
+
+- `/comparaciones/dislexia-vs-dislalia`: 3/2.466 (0,12 %, pos 7,2) → 1/1.340 (0,07 %, pos 7,4) — sin mejora (≤0,1 %), se reintenta hoy.
+- `/comparaciones/dislalia-vs-disartria`: 0/1.129 (0,00 %, pos 6,9) → 0/833 (0,00 %, pos 8,0) — 0 clics, se reintenta hoy.
+
+Cambios CTR aplicados hoy (modelo: `claude-opus-5-5` high effort; fecha de medición 14 d: **2027-01-02**):
+
+### `/comparaciones/dislexia-vs-dislalia`
+
+Consulta objetivo: `diferencia entre dislexia y dislalia` (28 d: 3.806 impr / 4 clics / 0,11 % / pos 7,3). Title → `Diferencia entre dislexia y dislalia: tabla comparativa`. H1 desacoplado: `Dislexia y dislalia en niños: cómo distinguirlas`. Meta → «La dislalia es una dificultad para pronunciar sonidos al hablar; la dislexia, para leer y escribir. Pueden ir juntas. Tabla, edades y evaluación en Chillán.». `dateModified: 2026-12-19`.
+Modelo: claude-opus-5-5. Aplicado 2026-12-19. Medir 2027-01-02 (14 d).
+
+### `/comparaciones/dislalia-vs-disartria`
+
+Consulta objetivo: `diferencia entre dislalia y disartria` (28 d: 1.962 impr / 0 clics / 0,00 % / pos 7,4). Title → `Diferencia entre dislalia y disartria: tabla comparativa`. H1 desacoplado: `Dislalia y disartria en niños: cómo suena cada una`. Meta → «La dislalia es omitir, sustituir o distorsionar sonidos; la disartria, una alteración motora del habla de origen neurológico. Tabla y evaluación en Chillán.». `dateModified: 2026-12-19`.
+Modelo: claude-opus-5-5. Aplicado 2026-12-19. Medir 2027-01-02 (14 d).
+
 ## 2026-12-18 — Contenido nuevo: boost de /lectoescritura/confunde-letras-al-leer
 
 ### `/lectoescritura/confunde-letras-al-leer`
