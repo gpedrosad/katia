@@ -6,9 +6,10 @@ import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PAGE_PATH = "/comparaciones/dislexia-vs-dislalia";
-const TITLE = "Dislexia y dislalia en niños: cómo distinguirlas";
+const TITLE = "Diferencia entre dislexia y dislalia: tabla comparativa";
+const H1 = "Dislexia y dislalia en niños: cómo distinguirlas";
 const DESCRIPTION =
-  "¿Tu hijo cambia sonidos al hablar o le cuesta leer? La dislalia se escucha al hablar; la dislexia se nota al leer y escribir. Evaluación en Chillán.";
+  "La dislalia es una dificultad para pronunciar sonidos al hablar; la dislexia, para leer y escribir. Pueden ir juntas. Tabla, edades y evaluación en Chillán.";
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
@@ -63,7 +64,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   image: `${SITE_URL}/opengraph-image`,
-  headline: TITLE,
+  headline: H1,
   description: DESCRIPTION,
   inLanguage: "es-CL",
   author: PERSON_REF,
@@ -73,7 +74,7 @@ const articleJsonLd = {
     "@id": `${SITE_URL}${PAGE_PATH}`,
   },
   datePublished: "2026-10-23",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-19",
 };
 
 const faqJsonLd = {
@@ -143,7 +144,7 @@ export default function DislexiaVsDislaliaPage() {
             />
 
             <article className="prose prose-rose lg:prose-lg max-w-none">
-              <h1 className="text-4xl font-extrabold text-gray-900">{TITLE}</h1>
+              <h1 className="text-4xl font-extrabold text-gray-900">{H1}</h1>
               <p className="lead text-lg text-gray-700" data-speakable>
                 Dislexia y dislalia no son el mismo cuadro: la dislalia es la
                 pronunciación de los sonidos al hablar y la dislexia es leer y
