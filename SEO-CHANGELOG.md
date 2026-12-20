@@ -2,6 +2,18 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-20 — Contenido nuevo: expansión de /voz-online/higiene-vocal-cuidado-voz
+
+### `app/(site)/voz-online/higiene-vocal-cuidado-voz/page.tsx`
+- Contexto GSC: 28d 47 impr, 1 clic, pos 10,4 (90d 126 impr, 2 clics, pos 8,8), crecimiento x1,32. La página solo tenía un H2 y 5 FAQs.
+- Se agregaron 3 secciones H2 después de "10 reglas de oro para cuidar tu voz":
+  - **"Pauta de higiene vocal y hábitos en el día a día"**: hábitos para sumar y evitar en jornada laboral, llamadas y videollamadas. Apunta a "pauta de higiene vocal" (p2) y "habitos de higiene vocal" (p38).
+  - **"Hidratación, ambiente y el término «limpieza vocal»"**: hidratación del cuerpo y del ambiente (calefacción, aire acondicionado, aire seco) sin cifras nuevas; aclara qué se busca con "limpieza vocal" y enlaza a ejercicios para la voz y evaluación vocal. Apunta a "hidratación y cuerdas vocales" (p17), "limpieza vocal" (p10) y "que es la higiene vocal" (p10).
+  - **"Salud vocal: cuándo consultar y acompañamiento online"**: señales generales para evaluar (manteniendo solo el plazo de 2 semanas ya presente), enlaces a voz en call center, proyección de voz y reflujo y voz; terapia en español por videollamada desde Chile con coordinación horaria. Apunta a "salud vocal" (p32) e "higiene vocal" (p11).
+- 3 FAQs nuevas al final de `faqItems` (render en GeoFAQ + JSON-LD FAQPage): pauta de higiene vocal, «limpieza vocal», hábitos para quienes trabajan con la voz.
+- `dateModified` → "2026-12-20". Sin cambios en title, description, alternates, keywords ni H1.
+- Medir: 2027-01-03 (14 d) y 2027-01-17 (28 d)
+
 ## 2026-12-19 — Lote CTR 2026-12-19: reintento de dislexia vs dislalia y dislalia vs disartria (medición 14 d del 05/12)
 
 Medición formal 14 d de los cambios CTR del 2026-12-05. Ventanas: antes 2026-11-21..2026-12-04 vs después 2026-12-05..2026-12-18.

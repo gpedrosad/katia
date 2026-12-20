@@ -44,13 +44,29 @@ const faqItems = [
     answer:
       "Evita hablar en exceso fuera del trabajo, reduce el volumen en ambientes ruidosos, y respeta períodos de reposo vocal regular después de uso intenso.",
   },
+  {
+    question: "¿Qué incluye una pauta de higiene vocal?",
+    answer:
+      "Una pauta de higiene vocal ordena hábitos concretos para tu día: hidratación, pausas de silencio entre bloques de uso, calentamiento antes de hablar mucho, volumen conversacional, cuidado del ambiente y evitar carraspear o gritar. En la evaluación se ajusta a tu profesión, tus horarios y la forma en que usas la voz.",
+  },
+  {
+    question: "¿Existe la «limpieza vocal»?",
+    answer:
+      "No es un término de fonoaudiología. Quien busca «limpieza vocal» suele querer despejar la voz, quitar la sensación de flema o dejar de sentirla «sucia». En terapia eso se trabaja con higiene vocal, ejercicios específicos para la voz y una evaluación para entender qué está pasando.",
+  },
+  {
+    question:
+      "¿Cuáles son los hábitos de higiene vocal más importantes si trabajo con mi voz?",
+    answer:
+      "Tener agua a mano durante la jornada, alternar bloques de habla con tareas en silencio, calentar la voz antes de las horas de más uso, no competir con el ruido y usar micrófono o audífonos con micrófono cuando puedas. Si igual terminas el día ronco o cansado, conviene evaluar tu voz.",
+  },
 ];
 
 export default function HigieneVocalPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-20",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -178,6 +194,172 @@ export default function HigieneVocalPage() {
                 </div>
               ))}
             </div>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mt-8 text-teal-900">
+              Pauta de higiene vocal y hábitos en el día a día
+            </h2>
+            <p>
+              Las reglas de arriba funcionan mejor cuando se convierten en una
+              pauta concreta para tu jornada. La idea no es memorizar una lista,
+              sino organizar tu día para que la voz no llegue agotada a la
+              última reunión o a la última llamada.
+            </p>
+            <p>
+              <strong>Hábitos que conviene sumar:</strong>
+            </p>
+            <ul>
+              <li>
+                Deja una botella de agua en tu escritorio o en tu puesto de
+                trabajo, para tomar a sorbos entre llamadas sin tener que
+                acordarte.
+              </li>
+              <li>
+                Ordena tu agenda alternando bloques de habla con tareas en
+                silencio (correos, informes, planificación), en vez de
+                concentrar todas las reuniones seguidas.
+              </li>
+              <li>
+                En videollamadas, usa audífonos con micrófono y revisa el
+                volumen de salida: si te escuchas bien, no necesitas subir la
+                voz para compensar.
+              </li>
+              <li>
+                Antes de una presentación o un turno largo de atención, haz un
+                calentamiento breve en vez de partir &ldquo;en frío&rdquo;.
+              </li>
+              <li>
+                Al terminar la jornada, date un rato de silencio antes de
+                seguir conversando en casa.
+              </li>
+            </ul>
+            <p>
+              <strong>Hábitos que conviene evitar:</strong>
+            </p>
+            <ul>
+              <li>
+                Hablar por teléfono en la calle, en el auto o en lugares con
+                mucho ruido, donde terminas forzando sin darte cuenta.
+              </li>
+              <li>
+                Sostener el celular entre el hombro y la oreja: la tensión del
+                cuello y los hombros también se nota en la voz.
+              </li>
+              <li>
+                Encadenar reuniones sin pausas y dejar la hidratación para el
+                final del día.
+              </li>
+              <li>
+                Interrumpir o hablar encima de otros en reuniones grupales; es
+                mejor pedir el turno y hablar a tu volumen habitual.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mt-8 text-teal-900">
+              Hidratación, ambiente y el término «limpieza vocal»
+            </h2>
+            <p>
+              La hidratación tiene dos caras. Una es la del cuerpo: el agua que
+              tomas a lo largo del día es la que mantiene lubricadas las mucosas
+              de la laringe. La otra es la del ambiente: el aire que respiras
+              mientras hablas también influye en cómo se sienten tus cuerdas
+              vocales.
+            </p>
+            <p>
+              La calefacción en invierno, el aire acondicionado en oficinas y
+              los ambientes de aire seco tienden a resecar las mucosas. Como
+              referencia práctica, ventila los espacios cuando puedas, evita
+              hablar con el flujo de aire directo sobre la cara y, si usas
+              humidificador, mantenlo limpio. Si notas la garganta seca al
+              final del día, revisa tanto lo que tomas como el lugar donde
+              pasas más horas hablando.
+            </p>
+            <p>
+              Mucha gente busca «limpieza vocal» cuando siente la voz opaca,
+              con flema o con ganas constantes de aclararla. No existe una
+              técnica que «limpie» las cuerdas vocales, y la tentación de
+              carraspear para despejarlas suele empeorar la sensación. En
+              fonoaudiología eso se aborda con higiene vocal, con{" "}
+              <Link
+                href="/voz-online/ejercicios-para-la-voz"
+                className="font-semibold text-teal-600"
+              >
+                ejercicios para la voz
+              </Link>{" "}
+              adaptados a tu caso y con una{" "}
+              <Link
+                href="/voz-online/evaluacion-vocal-online"
+                className="font-semibold text-teal-600"
+              >
+                evaluación vocal
+              </Link>{" "}
+              que permite entender de dónde viene la molestia.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mt-8 text-teal-900">
+              Salud vocal: cuándo consultar y acompañamiento online
+            </h2>
+            <p>
+              La salud vocal no es solo evitar la ronquera: es poder usar tu voz
+              cómodamente durante toda la jornada. Además de la ronquera que
+              dura más de 2 semanas, vale la pena evaluar tu voz si notas que:
+            </p>
+            <ul>
+              <li>Tu voz se cansa y empeora a medida que avanza el día.</li>
+              <li>Sientes esfuerzo, tensión o molestia al hablar.</li>
+              <li>Te cuesta que te escuchen sin subir el volumen.</li>
+              <li>
+                Al cantar perdiste notas o control que antes tenías.
+              </li>
+              <li>
+                Los mismos síntomas vuelven una y otra vez, aunque descanses.
+              </li>
+            </ul>
+            <p>
+              Algunas profesiones exigen más a la voz y se benefician de una
+              pauta específica. Si trabajas atendiendo llamadas, revisa la{" "}
+              <Link
+                href="/voz-online/voz-en-call-center"
+                className="font-semibold text-teal-600"
+              >
+                voz en call center
+              </Link>
+              ; si haces clases, presentaciones o hablas en público, te sirve
+              trabajar la{" "}
+              <Link
+                href="/voz-online/proyeccion-de-voz"
+                className="font-semibold text-teal-600"
+              >
+                proyección de voz
+              </Link>{" "}
+              para ganar presencia sin forzar. Y si tienes ardor, carraspeo al
+              despertar o voz más grave en las mañanas, mira la relación entre{" "}
+              <Link
+                href="/voz-online/reflujo-y-voz"
+                className="font-semibold text-teal-600"
+              >
+                reflujo y voz
+              </Link>
+              .
+            </p>
+            <p>
+              La terapia de voz se realiza en español por videollamada desde
+              Chile, así que puedes hacerla desde tu casa o tu oficina. Si vives
+              en otro país, coordinamos el horario según tu zona horaria para
+              que las sesiones calcen con tu rutina. En la{" "}
+              <Link
+                href="/voz-online/fonoaudiologa-de-voz-online"
+                className="font-semibold text-teal-600"
+              >
+                fonoaudióloga de voz online
+              </Link>{" "}
+              encuentras cómo se organiza el acompañamiento completo.
+            </p>
           </section>
 
           <div className="bg-teal-50 p-6 rounded-xl my-8 border border-teal-100">
