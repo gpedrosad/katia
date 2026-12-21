@@ -2,6 +2,17 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-21 — Lote CTR 2026-12-21: snippet de /preguntas/el-tel-se-cura
+
+### `/preguntas/el-tel-se-cura`
+- URL: `/preguntas/el-tel-se-cura`
+- Consulta objetivo: `el tel se cura / tdl se cura / trastorno del lenguaje se cura`
+- GSC 28d: 607 impr, 6 clics, 0,99 % CTR, pos 4,8
+- TITLE → `¿El TEL se cura? Qué cambia con terapia (hoy llamado TDL)`
+- DESCRIPTION → `El TEL, hoy TDL (trastorno del desarrollo del lenguaje), no se cura, pero puede mejorar mucho. Qué esperar con terapia, en casa y en el colegio.`
+- H1 sin cambios: `¿El TEL se cura?`
+- Modelo: `claude-opus-5-5`. Aplicado 2026-12-21. Medir 2027-01-04 (14 d).
+
 ## 2026-12-20 — Contenido nuevo: expansión de /voz-online/higiene-vocal-cuidado-voz
 
 ### `app/(site)/voz-online/higiene-vocal-cuidado-voz/page.tsx`
