@@ -4,9 +4,9 @@ import { buildPageMetadata } from "@/lib/seo";
 
 const PATH = "/preguntas/el-tel-se-cura";
 const H1 = "¿El TEL se cura?";
-const TITLE = "¿El TEL o TDL se cura? Qué esperar y cómo ayudar a tu hijo";
+const TITLE = "¿El TEL se cura? Qué cambia con terapia (hoy llamado TDL)";
 const DESCRIPTION =
-  "El TEL o TDL (trastorno del desarrollo del lenguaje) no se cura ni se pasa solo, pero con terapia y apoyo en casa y colegio puede mejorar mucho.";
+  "El TEL, hoy TDL (trastorno del desarrollo del lenguaje), no se cura, pero puede mejorar mucho. Qué esperar con terapia, en casa y en el colegio.";
 
 export const metadata = buildPageMetadata({
   path: PATH,
