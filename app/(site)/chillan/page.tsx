@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { PATOLOGIAS } from "@/app/chillan/[slug]/patologias";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
+import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 import { buildPageMetadata } from "@/lib/seo";
+import { whatsappUrl } from "@/lib/site";
 
 const PAGE_PATH = "/chillan";
 
@@ -83,12 +85,16 @@ export default function ChillanPatologiasHubPage() {
           >
             Fonoaudióloga infantil
           </Link>
-          <Link
-            href="/agendar-hora-fonoaudiologo-infantil-chillan"
+          <TrackedWhatsAppLink
+            href={whatsappUrl(
+              "Hola, quiero agendar una evaluación fonoaudiológica en Chillán",
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
             className="font-semibold text-rose-700 underline"
           >
             Agendar hora
-          </Link>
+          </TrackedWhatsAppLink>
           <Link href="/glosario" className="font-semibold text-rose-700 underline">
             Glosario (dislalia, TEL…)
           </Link>

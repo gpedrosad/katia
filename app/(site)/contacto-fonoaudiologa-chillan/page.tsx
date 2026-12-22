@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
+import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
 import {
@@ -204,7 +205,7 @@ export default function ContactoPage() {
 
         <section className="bg-white px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto grid max-w-4xl gap-4 sm:grid-cols-3">
-            <Link href="/agendar-hora-fonoaudiologo-infantil-chillan" className="rounded-xl border p-4 text-center hover:border-rose-300 hover:bg-rose-50"><span className="text-2xl">📅</span><p className="mt-2 font-medium">Agendar hora</p></Link>
+            <TrackedWhatsAppLink href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="rounded-xl border p-4 text-center hover:border-rose-300 hover:bg-rose-50"><span className="text-2xl">📅</span><p className="mt-2 font-medium">Agendar hora</p></TrackedWhatsAppLink>
             <Link href="/servicios/evaluacion-fonoaudiologica" className="rounded-xl border p-4 text-center hover:border-rose-300 hover:bg-rose-50"><span className="text-2xl">📋</span><p className="mt-2 font-medium">Evaluación</p></Link>
             <Link href="/sobre-katia-dominguez-fonoaudiologa-chillan" className="rounded-xl border p-4 text-center hover:border-rose-300 hover:bg-rose-50"><span className="text-2xl">👩‍⚕️</span><p className="mt-2 font-medium">Sobre Katia</p></Link>
           </div>

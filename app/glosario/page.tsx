@@ -5,7 +5,7 @@ import { GeoFAQ } from "../_components/GeoFAQ";
 import { Header } from "../_components/Header";
 import { GLOSARIO_CATEGORIES, GLOSARIO_TERMINOS } from "./terminos";
 import { buildPageMetadata } from "@/lib/seo";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 
 export const metadata = buildPageMetadata({
@@ -235,12 +235,16 @@ export default function GlosarioPage() {
                 Si alguno de estos términos te suena familiar, una evaluación
                 profesional puede aclarar tus dudas.
               </p>
-              <Link
-                href="/agendar-hora-fonoaudiologo-infantil-chillan"
+              <TrackedWhatsAppLink
+                href={whatsappUrl(
+                  "Hola, quiero agendar una evaluación fonoaudiológica en Chillán",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mb-4 inline-block text-sm font-medium text-rose-600 underline"
               >
                 Agendar evaluación en Chillán
-              </Link>
+              </TrackedWhatsAppLink>
               <br />
               <TrackedWhatsAppLink
                 href="https://wa.me/56995497838?text=Hola%2C%20tengo%20una%20consulta"
