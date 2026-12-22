@@ -9,7 +9,7 @@ import { Header } from "@/app/_components/Header";
 
 // Componentes compartidos
 import { ConcernCard } from "../chillan/lenguaje-infantil/_components/ConcernCard";
-import { WhatsAppCTA } from "../chillan/lenguaje-infantil/_components/WhatsAppCTA";
+import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../chillan/lenguaje-infantil/_components/StickyWhatsApp";
 
 const PAGE_PATH = "/fonoaudiologa-ninos-chillan";

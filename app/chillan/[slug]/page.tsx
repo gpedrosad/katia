@@ -3,13 +3,13 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PATOLOGIAS, getPatologiaBySlug } from "./patologias";
-import { WhatsAppCTA } from "../lenguaje-infantil/_components/WhatsAppCTA";
+import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { StickyWhatsApp } from "../lenguaje-infantil/_components/StickyWhatsApp";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { Footer } from "@/app/_components/Footer";
 import { Header } from "@/app/_components/Header";
 import { buildPageMetadata, buildWebPageJsonLd } from "@/lib/seo";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
 
 const DESCRIPTION_MAX_LENGTH = 155;
@@ -232,7 +232,7 @@ export default async function PatologiaChillanPage({
     p.descripcion
   );
 
-  const whatsappUrl = `https://wa.me/56995497838?text=${encodeURIComponent(p.whatsappText)}`;
+  const whatsappHref = whatsappUrl(p.whatsappText);
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -666,7 +666,7 @@ export default async function PatologiaChillanPage({
                     </span>
                   </li>
                 </ul>
-                <WhatsAppCTA href={whatsappUrl}>
+                <WhatsAppCTA href={whatsappHref}>
                   Agendar evaluación por WhatsApp
                 </WhatsAppCTA>
                 <p className="mt-4 text-sm text-gray-600">
@@ -761,7 +761,7 @@ export default async function PatologiaChillanPage({
               </p>
             ) : null}
             <div className="text-center">
-              <WhatsAppCTA href={whatsappUrl}>
+              <WhatsAppCTA href={whatsappHref}>
                 Consultar mi caso por WhatsApp
               </WhatsAppCTA>
             </div>
@@ -969,7 +969,7 @@ export default async function PatologiaChillanPage({
               Una evaluación a tiempo puede marcar la diferencia. Escríbeme y
               conversemos sin compromiso.
             </p>
-            <WhatsAppCTA href={whatsappUrl} className="text-lg sm:text-xl">
+            <WhatsAppCTA href={whatsappHref} className="text-lg sm:text-xl">
               Agendar evaluación por WhatsApp
             </WhatsAppCTA>
             <p className="mt-6 text-base text-gray-300">
@@ -981,7 +981,7 @@ export default async function PatologiaChillanPage({
 
       <Footer />
 
-      <StickyWhatsApp href={whatsappUrl} />
+      <StickyWhatsApp href={whatsappHref} />
     </>
   );
 }

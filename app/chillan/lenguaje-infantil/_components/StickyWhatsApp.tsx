@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 
 interface StickyWhatsAppProps {
   href: string;
@@ -23,21 +24,13 @@ export function StickyWhatsApp({ href }: StickyWhatsAppProps) {
     return () => window.removeEventListener("scroll", toggleVisibility);
   }, []);
 
-  const handleClick = () => {
-    if (typeof window !== "undefined") {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: "whatsapp_lead", label: href });
-    }
-  };
-
   if (!isVisible) return null;
 
   return (
-    <a
+    <TrackedWhatsAppLink
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={handleClick}
       className="fixed bottom-4 left-0 right-0 z-50 mx-4 flex items-center justify-center gap-2 rounded-full bg-green-700 px-6 py-4 text-center font-semibold text-white shadow-2xl transition-all hover:bg-green-800 sm:bottom-6 sm:left-auto sm:right-6 sm:mx-0 sm:w-auto sm:px-8"
       style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
     >
@@ -47,6 +40,6 @@ export function StickyWhatsApp({ href }: StickyWhatsAppProps) {
       <span className="text-base sm:text-lg">
         Agendar evaluación<span className="sr-only"> por WhatsApp</span>
       </span>
-    </a>
+    </TrackedWhatsAppLink>
   );
 }
