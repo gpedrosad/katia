@@ -106,8 +106,8 @@ export default function RepitePalabrasPage() {
           qué hacer cuando se traba
         </Link>
         . Si además en el jardín se calla, lee{" "}
-        <Link href="/tartamudez/no-quiere-hablar-en-el-jardin">
-          no quiere hablar en el jardín
+        <Link href="/preguntas/habla-en-casa-y-calla-en-el-jardin">
+          habla en casa y calla en el jardín
         </Link>
         .
       </p>

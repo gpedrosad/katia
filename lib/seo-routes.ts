@@ -44,11 +44,9 @@ const SINTOMA_SLUGS: { slug: string; label: string }[] = [
     label: "Niño no entiende instrucciones",
   },
   { slug: "nino-tartamudea-chillan", label: "Niño tartamudea" },
-  { slug: "mi-hijo-no-comprende-chillan", label: "Mi hijo no comprende" },
 ];
 
 const SERVICIO_CHILLAN_SLUGS: { slug: string; label: string }[] = [
-  { slug: "test-de-lenguaje-infantil-chillan", label: "Test de lenguaje infantil" },
   { slug: "terapia-del-habla-infantil-chillan", label: "Terapia del habla infantil" },
   {
     slug: "estimulacion-temprana-del-lenguaje-chillan",
@@ -58,14 +56,6 @@ const SERVICIO_CHILLAN_SLUGS: { slug: string; label: string }[] = [
   {
     slug: "informe-fonoaudiologico-pie-chillan",
     label: "Informe fonoaudiológico PIE",
-  },
-  {
-    slug: "evaluacion-del-lenguaje-infantil-chillan",
-    label: "Evaluación del lenguaje infantil",
-  },
-  {
-    slug: "evaluacion-del-habla-infantil-chillan",
-    label: "Evaluación del habla infantil",
   },
 ];
 
@@ -161,10 +151,6 @@ export const SEO_ROUTE_SECTIONS: SeoRouteSection[] = [
       route("/servicios/terapia-lenguaje-infantil", "Terapia lenguaje infantil"),
       route("/servicios/trastornos-del-habla", "Trastornos del habla"),
       route("/servicios/evaluacion-fonoaudiologica", "Evaluación fonoaudiológica"),
-      route(
-        "/servicios/tel-trastorno-especifico-lenguaje",
-        "TEL — trastorno específico del lenguaje"
-      ),
       route("/servicios/tea-trastorno-espectro-autista", "TEA — trastorno del espectro autista"),
       route("/servicios/dificultades-lectoescritura", "Dificultades lectoescritura"),
     ],
@@ -176,14 +162,6 @@ export const SEO_ROUTE_SECTIONS: SeoRouteSection[] = [
       route(
         "/agendar-hora-fonoaudiologo-infantil-chillan",
         "Agendar hora fonoaudiólogo infantil"
-      ),
-      route(
-        "/servicios/evaluacion-del-lenguaje-infantil-chillan",
-        "Evaluación del lenguaje infantil"
-      ),
-      route(
-        "/servicios/evaluacion-del-habla-infantil-chillan",
-        "Evaluación del habla infantil"
       ),
     ],
   },
@@ -253,7 +231,6 @@ export const SEO_ROUTE_SECTIONS: SeoRouteSection[] = [
       route("/glosario/tel", "TEL (página estática)"),
       route("/glosario/retraso-del-habla", "Retraso del habla (página estática)"),
       route("/glosario/logopeda", "Logopeda (página estática)"),
-      route("/glosario/tdl", "TDL (trastorno del desarrollo del lenguaje)"),
       ...GLOSARIO_TERMINOS.map((t) => route(`/glosario/${t.slug}`, t.term)),
     ],
   },

@@ -204,8 +204,8 @@ export default function HablaComoBebePage() {
         <p>
           A esta edad, si el habla aniñada se mantiene en el tiempo y no es
           algo de un momento puntual, conviene una{" "}
-          <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-            evaluación del habla
+          <Link href="/servicios/evaluacion-fonoaudiologica">
+            evaluación fonoaudiológica
           </Link>{" "}
           en vez de seguir esperando. Lleva las notas de la semana que
           describimos arriba.

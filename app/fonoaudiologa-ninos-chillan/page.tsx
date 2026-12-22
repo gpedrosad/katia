@@ -243,7 +243,6 @@ const guiasPorTema = [
   { href: "/sintomas/hijo-habla-poco-edad-chillan", label: "Mi hijo de 2 años habla poco" },
   { href: "/sintomas/hijo-no-arma-frases-chillan", label: "Mi hijo de 2 años no forma frases" },
   { href: "/sintomas/nino-no-entiende-instrucciones-chillan", label: "Niño no entiende instrucciones" },
-  { href: "/sintomas/mi-hijo-no-comprende-chillan", label: "Mi hijo no comprende bien" },
   { href: "/sintomas/nino-tartamudea-chillan", label: "Niño tartamudea" },
   { href: "/tratamientos/dislalia-infantil-chillan", label: "Tratamiento dislalia infantil" },
   { href: "/agendar-hora-fonoaudiologo-infantil-chillan", label: "Agendar hora de evaluación en Chillán" },
@@ -252,11 +251,9 @@ const guiasPorTema = [
   { href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan", label: "TEL en Chillán" },
   { href: "/tratamientos/trastorno-fonologico-chillan", label: "Tratamiento del trastorno fonológico en Chillán" },
   { href: "/tratamientos/apraxia-del-habla-infantil-chillan", label: "Apraxia del habla infantil" },
-  { href: "/chillan/dislalia", label: "Dislalia en Chillán" },
   { href: "/chillan/retraso-del-lenguaje", label: "Retraso del lenguaje en Chillán" },
-  { href: "/chillan/tel", label: "TEL en Chillán" },
   { href: "/chillan/dislexia", label: "Dislexia y fonoaudiología" },
-  { href: "/chillan/lectoescritura", label: "Dificultades de lectoescritura" },
+  { href: "/servicios/dificultades-lectoescritura", label: "Dificultades de lectoescritura" },
   { href: "/glosario", label: "Glosario fonoaudiológico" },
   { href: "/comparaciones", label: "Comparaciones clínicas (dislalia, TEL…)" },
   {
@@ -266,7 +263,6 @@ const guiasPorTema = [
   { href: "/recursos", label: "Recursos y guías para padres" },
   { href: "/servicios/evaluacion-fonoaudiologica", label: "Evaluación fonoaudiológica infantil" },
   { href: "/servicios/informe-fonoaudiologico-pie-chillan", label: "Informe fonoaudiológico para PIE" },
-  { href: "/servicios/test-de-lenguaje-infantil-chillan", label: "Test de lenguaje infantil en Chillán" },
 ];
 
 const benefits = [

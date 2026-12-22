@@ -42,12 +42,7 @@ const sintomas = [
   {
     href: "/sintomas/nino-no-entiende-instrucciones-chillan",
     title: "Niño no entiende instrucciones",
-    description: "Comprensión del lenguaje y dificultades auditivas vs lenguaje.",
-  },
-  {
-    href: "/sintomas/mi-hijo-no-comprende-chillan",
-    title: "Mi hijo no comprende",
-    description: "Comprensión de preguntas, relatos y lenguaje comprensivo.",
+    description: "Comprensión de instrucciones, preguntas y lenguaje comprensivo.",
   },
   {
     href: "/sintomas/nino-tartamudea-chillan",

@@ -233,9 +233,9 @@ export default function DislaliaVsDisartriaPage() {
                 <Link href="/comparaciones/tel-vs-retraso-del-lenguaje">
                   TEL o retraso del lenguaje
                 </Link>
-                . La hora de habla es la{" "}
-                <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-                  evaluación del habla infantil
+                . La evaluación de habla y lenguaje está en{" "}
+                <Link href="/servicios/evaluacion-fonoaudiologica">
+                  evaluación fonoaudiológica infantil
                 </Link>
                 , y el servicio general está en{" "}
                 <Link href="/servicios/trastornos-del-habla">

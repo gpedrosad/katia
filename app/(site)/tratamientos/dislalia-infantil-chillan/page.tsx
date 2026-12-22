@@ -20,8 +20,8 @@ export const metadata = buildPageMetadata({
 const signalsByAge = [
   { age: "3 años", concern: "Omite consonantes al inicio («ato» por gato); puede ser esperable en parte." },
   { age: "4 años", concern: "Persisten sustituciones («tasa» por casa) que dificultan entenderlo." },
-  { age: "5 años", concern: "No dice la «r» ni otros sonidos que sus pares ya dominan." },
-  { age: "6 años", concern: "El colegio o familiares le piden repetir con frecuencia." },
+  { age: "5 años", concern: "No dice la «r» o distorsiona otros fonemas (como s o l) que sus pares ya dominan." },
+  { age: "6 años", concern: "A los 5-6 años persisten errores que deberían estar superados y el colegio o la familia le piden repetir." },
   { age: "7+ años", concern: "Errores de articulación afectan lectura, ortografía o autoestima." },
 ];
 
@@ -38,6 +38,7 @@ const faqs = [
   { q: "¿A qué edad debería decir bien la «r»?", a: "La «r» fuerte suele consolidarse entre 4 y 6 años. Si a los 5-6 años sigue muy alterada y afecta la inteligibilidad, conviene evaluar." },
   { q: "¿La dislalia se corrige con terapia?", a: "En la mayoría de los casos sí, con un plan fonoaudiológico ordenado y práctica en casa. El tiempo depende de cuántos sonidos están involucrados." },
   { q: "¿Puede ser el frenillo?", a: "A veces un frenillo corto limita la movilidad de la lengua. Lo revisamos en la evaluación y, si corresponde, coordinamos con el equipo médico." },
+  { q: "¿Dónde se atiende la dislalia en Chillán?", a: "Atención presencial en Chillán. La evaluación dura aproximadamente 60 minutos e incluye informe con diagnóstico y plan de tratamiento. Se agenda por WhatsApp." },
 ];
 
 const serviceJsonLd = {
@@ -99,7 +100,7 @@ export default function DislaliaInfantilPage() {
         <section className="bg-teal-50 px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center text-gray-600">
             <p className="text-lg">
-              Si quieres saber qué es, revisa <Link href="/glosario/dislalia" className="font-semibold text-teal-600 underline">qué es la dislalia</Link>. Si dudas de si consultar, mira las señales de <Link href="/chillan/dislalia" className="font-semibold text-teal-600 underline">dislalia en Chillán</Link>. Si buscas la atención general, mira la <Link href="/fonoaudiologa-ninos-chillan" className="font-semibold text-teal-600 underline">fonoaudiología infantil en Chillán</Link>. También: <Link href="/servicios/trastornos-del-habla" className="font-semibold text-teal-600 underline">trastornos del habla</Link> y{" "}
+              Si quieres saber qué es, revisa <Link href="/glosario/dislalia" className="font-semibold text-teal-600 underline">qué es la dislalia</Link>. Si buscas la atención general, mira la <Link href="/fonoaudiologa-ninos-chillan" className="font-semibold text-teal-600 underline">fonoaudiología infantil en Chillán</Link>. También: <Link href="/servicios/trastornos-del-habla" className="font-semibold text-teal-600 underline">trastornos del habla</Link> y{" "}
               <Link href="/servicios/evaluacion-fonoaudiologica" className="font-semibold text-teal-600 underline">evaluación fonoaudiológica</Link>. Para dudas de padres (la ese, sonidos que cambian, solo se entiende en casa): <Link href="/dislalia" className="font-semibold text-teal-600 underline">guías de dislalia</Link>. Si lo que se desordena es el patrón de los sonidos, y no un fonema aislado, el tratamiento está en <Link href="/tratamientos/trastorno-fonologico-chillan" className="font-semibold text-teal-600 underline">trastorno fonológico en Chillán</Link>. La diferencia con la lectura está en <Link href="/comparaciones/dislexia-vs-dislalia" className="font-semibold text-teal-600 underline">dislexia y dislalia</Link>.
             </p>
           </div>

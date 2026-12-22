@@ -35,8 +35,8 @@ export default function ComoSeDiagnosticaElTelPage() {
       ctaLabel="Agendar la evaluación por WhatsApp"
       related={[
         {
-          href: "/servicios/tel-trastorno-especifico-lenguaje",
-          label: "TEL: qué es y cómo se acompaña",
+          href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+          label: "TEL: diagnóstico y tratamiento en Chillán",
         },
         { href: "/glosario/tel", label: "Qué es el TEL" },
         {
@@ -101,8 +101,8 @@ export default function ComoSeDiagnosticaElTelPage() {
         <Link href="/preguntas/el-tel-se-cura">¿el TEL se cura?</Link>. La
         definición breve está en el <Link href="/glosario/tel">glosario de TEL</Link>
         . Qué es el cuadro y cómo se acompaña, en{" "}
-        <Link href="/servicios/tel-trastorno-especifico-lenguaje">
-          TEL: diagnóstico y tratamiento
+        <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
+          TEL: diagnóstico y tratamiento en Chillán
         </Link>
         . La diferencia con un retraso del lenguaje, en{" "}
         <Link href="/comparaciones/tel-vs-retraso-del-lenguaje">

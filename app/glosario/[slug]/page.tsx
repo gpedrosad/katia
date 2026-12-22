@@ -192,13 +192,9 @@ export default async function GlosarioTermPage({ params }: PageProps) {
                   <Link href="/chillan/dislexia">
                     fonoaudiología y dislexia en Chillán
                   </Link>
-                  . Si leer o escribir cuesta, el apoyo está en{" "}
+                  . Si leer o escribir cuesta, el apoyo presencial está en{" "}
                   <Link href="/servicios/dificultades-lectoescritura">
-                    dificultades de lectoescritura
-                  </Link>{" "}
-                  y la página local de la base oral en{" "}
-                  <Link href="/chillan/lectoescritura">
-                    lectoescritura en Chillán
+                    dificultades de lectoescritura en Chillán
                   </Link>
                   . La atención general está en{" "}
                   <Link href="/fonoaudiologa-ninos-chillan">

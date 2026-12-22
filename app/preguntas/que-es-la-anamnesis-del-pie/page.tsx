@@ -161,9 +161,8 @@ export default function QueEsLaAnamnesisDelPiePage() {
       <p>
         No lista requisitos, cupos, plazos ni formularios. Eso lo informa el
         establecimiento. Tampoco dice si tu hijo entra o no al PIE. Si en los
-        papeles aparece TEL o TDL, las definiciones están en el glosario de{" "}
-        <Link href="/glosario/tel">TEL</Link> y de{" "}
-        <Link href="/glosario/tdl">TDL</Link>.
+        papeles aparece TEL o TDL, la definición está en el glosario de{" "}
+        <Link href="/glosario/tel">TEL (TDL)</Link>.
       </p>
 
       <h2>Cómo pedir la evaluación o el informe en Chillán</h2>

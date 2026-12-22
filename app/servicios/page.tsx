@@ -58,14 +58,7 @@ const serviceGroups = [
         emoji: "📋",
         title: "Evaluación fonoaudiológica en Chillán",
         description:
-          "Evaluación de unos 60 minutos del lenguaje y el habla, con informe y plan de tratamiento.",
-      },
-      {
-        href: "/servicios/test-de-lenguaje-infantil-chillan",
-        emoji: "📝",
-        title: "Test de lenguaje infantil en Chillán",
-        description:
-          "Aplicación de test estandarizados (TEPROSIF-R, TECAL, STSG) con informe para colegio o PIE.",
+          "Evaluación de unos 60 minutos del lenguaje y el habla, con test estandarizados (TEPROSIF-R, TECAL, STSG), informe y plan de tratamiento.",
       },
     ],
   },
@@ -118,11 +111,11 @@ const serviceGroups = [
     title: "TEL y TEA",
     items: [
       {
-        href: "/servicios/tel-trastorno-especifico-lenguaje",
+        href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
         emoji: "💬",
         title: "TEL — Trastorno Específico del Lenguaje",
         description:
-          "Diagnóstico y tratamiento del Trastorno Específico del Lenguaje (TEL) en niños.",
+          "Diagnóstico y tratamiento del Trastorno Específico del Lenguaje (TEL/TDL) en niños en Chillán.",
       },
       {
         href: "/servicios/tea-trastorno-espectro-autista",

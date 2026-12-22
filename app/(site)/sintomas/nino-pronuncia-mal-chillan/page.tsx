@@ -154,11 +154,10 @@ export default function NinoPronunciaMalPage() {
             </h2>
             <p className="mb-8 text-center text-gray-600">
               Revisa{" "}
-              <Link href="/tratamientos/dislalia-infantil-chillan">dislalia</Link>
+              <Link href="/tratamientos/dislalia-infantil-chillan">dislalia en Chillán</Link>
               ,{" "}
               <Link href="/tratamientos/trastorno-fonologico-chillan">trastorno fonológico</Link>
-              , <Link href="/glosario/dislalia">glosario</Link>,{" "}
-              <Link href="/chillan/dislalia">dislalia en Chillán</Link>,{" "}
+              , <Link href="/glosario/dislalia">glosario de dislalia</Link>,{" "}
               <Link href="/servicios/terapia-del-habla-infantil-chillan">terapia del habla</Link>{" "}
               y <Link href="/servicios/evaluacion-fonoaudiologica">evaluación</Link>.{" "}
               La atención general está en la <Link href="/fonoaudiologa-ninos-chillan">fonoaudiología infantil en Chillán</Link>.{" "}

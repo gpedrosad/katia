@@ -52,7 +52,7 @@ export default function OtitisAudicionPage() {
         { href: "/fonoaudiologa-ninos-chillan", label: "Fonoaudióloga infantil en Chillán" },
         { href: "/servicios/evaluacion-fonoaudiologica", label: "Evaluación fonoaudiológica" },
         { href: "/recursos/senales-de-alerta-del-lenguaje-y-habla", label: "Señales de alerta" },
-        { href: "/servicios/evaluacion-del-habla-infantil-chillan", label: "Evaluación del habla" },
+        { href: "/sintomas/nino-no-entiende-instrucciones-chillan", label: "No entiende instrucciones" },
       ]}
       jsonLd={[
         articleJsonLd({
@@ -161,8 +161,8 @@ export default function OtitisAudicionPage() {
         </Link>
         . Si la queja principal es que pronuncia mal incluso cuando está sano,
         mira también la{" "}
-        <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-          evaluación del habla
+        <Link href="/servicios/terapia-del-habla-infantil-chillan">
+          terapia del habla infantil en Chillán
         </Link>
         . El oído puede ser parte de la historia y no toda la historia.
       </p>

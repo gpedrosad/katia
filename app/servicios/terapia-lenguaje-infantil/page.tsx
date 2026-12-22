@@ -448,13 +448,13 @@ export default function TerapiaLenguajeInfantilPage() {
                   Trastornos del habla
                 </p>
               </a>
-              <a
-                href="/servicios/tel-trastorno-especifico-lenguaje"
+              <Link
+                href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan"
                 className="rounded-xl border border-gray-200 p-4 text-center transition-colors hover:border-rose-300 hover:bg-rose-50"
               >
                 <span className="text-2xl">💬</span>
                 <p className="mt-2 font-medium text-gray-900">TEL</p>
-              </a>
+              </Link>
               <a
                 href="/servicios/evaluacion-fonoaudiologica"
                 className="rounded-xl border border-gray-200 p-4 text-center transition-colors hover:border-rose-300 hover:bg-rose-50"

@@ -81,7 +81,7 @@ const services = [
       "Evaluación completa con informe detallado y plan de tratamiento.",
   },
   {
-    href: "/servicios/tel-trastorno-especifico-lenguaje",
+    href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
     emoji: "💬",
     title: "TEL",
     description: "Trastorno Específico del Lenguaje: diagnóstico y tratamiento.",

@@ -197,10 +197,10 @@ export default function EstimularLenguajeEnCasaPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
+                    href="/servicios/evaluacion-fonoaudiologica"
                     className="font-medium text-rose-600 underline"
                   >
-                    Evaluación del lenguaje
+                    Evaluación fonoaudiológica
                   </Link>
                 </li>
                 <li>
@@ -326,8 +326,8 @@ export default function EstimularLenguajeEnCasaPage() {
                 evaluar si hay señales de alerta persistentes, si no hay progreso
                 después de varias semanas o si el colegio reporta dificultades.
                 Una{" "}
-                <Link href="/servicios/evaluacion-del-lenguaje-infantil-chillan">
-                  evaluación del lenguaje
+                <Link href="/servicios/evaluacion-fonoaudiologica">
+                  evaluación del lenguaje y del habla
                 </Link>{" "}
                 puede identificar si hay retraso, trastorno del lenguaje o habla, y
                 si corresponde{" "}

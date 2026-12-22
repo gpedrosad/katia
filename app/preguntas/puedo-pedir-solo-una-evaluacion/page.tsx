@@ -45,8 +45,8 @@ export default function SoloEvaluacionPage() {
           label: "Evaluación fonoaudiológica",
         },
         {
-          href: "/servicios/test-de-lenguaje-infantil-chillan",
-          label: "Test de lenguaje infantil",
+          href: "/servicios/informe-fonoaudiologico-pie-chillan",
+          label: "Informe para el PIE o colegio",
         },
       ]}
       tambien={[
@@ -88,10 +88,10 @@ export default function SoloEvaluacionPage() {
         Según el motivo, el foco puede estar en el lenguaje, en el habla o en
         los dos. Si el colegio pidió pruebas con nombre y apellido, la página
         de{" "}
-        <Link href="/servicios/test-de-lenguaje-infantil-chillan">
-          test de lenguaje infantil
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica en Chillán
         </Link>{" "}
-        explica ese tipo de evaluación. Tú no tienes que elegir el test antes
+        explica qué test se aplican (TEPROSIF-R, TECAL y STSG). Tú no tienes que elegir el test antes
         de escribir.
       </p>
       <h2>Qué se decide al terminar</h2>

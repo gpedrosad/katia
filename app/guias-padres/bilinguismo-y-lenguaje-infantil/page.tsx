@@ -51,7 +51,7 @@ export default function BilinguismoPage() {
       related={[
         { href: "/fonoaudiologa-ninos-chillan", label: "Fonoaudióloga infantil en Chillán" },
         { href: "/recursos/hitos-del-lenguaje-por-edad", label: "Hitos del lenguaje por edad" },
-        { href: "/servicios/evaluacion-del-lenguaje-infantil-chillan", label: "Evaluación del lenguaje" },
+        { href: "/servicios/evaluacion-fonoaudiologica", label: "Evaluación fonoaudiológica" },
         { href: "/glosario/tel", label: "Qué es el TEL" },
       ]}
       jsonLd={[
@@ -147,8 +147,8 @@ export default function BilinguismoPage() {
         <Link href="/glosario/tel">TEL</Link>— no se ponen por ser bilingüe.
         Se plantean cuando la comprensión o la expresión quedan por detrás en
         el conjunto de sus idiomas. Una{" "}
-        <Link href="/servicios/evaluacion-del-lenguaje-infantil-chillan">
-          evaluación del lenguaje
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica
         </Link>{" "}
         en Chillán puede ordenar esa diferencia. Llega con ejemplos en los dos
         idiomas, aunque quien evalúe hable solo castellano: tu descripción es

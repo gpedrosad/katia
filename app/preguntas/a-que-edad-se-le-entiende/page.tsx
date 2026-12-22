@@ -46,8 +46,8 @@ export default function AQueEdadSeLeEntiendePage() {
           label: "A los 3 años habla poco",
         },
         {
-          href: "/servicios/evaluacion-del-habla-infantil-chillan",
-          label: "Evaluación del habla en Chillán",
+          href: "/servicios/evaluacion-fonoaudiologica",
+          label: "Evaluación fonoaudiológica en Chillán",
         },
         {
           href: "/agendar-hora-fonoaudiologo-infantil-chillan",
@@ -167,9 +167,9 @@ export default function AQueEdadSeLeEntiendePage() {
         .
       </p>
       <p>
-        La evaluación del habla en la ciudad está en{" "}
-        <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-          evaluación del habla infantil en Chillán
+        La evaluación del habla y del lenguaje en la ciudad está en{" "}
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica infantil en Chillán
         </Link>
         . Cuándo llevarlo, sin repetir toda la tabla, está en{" "}
         <Link href="/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo">

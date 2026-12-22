@@ -103,8 +103,8 @@ export default function ComparacionesHubPage() {
           qué es el retraso del lenguaje
         </Link>{" "}
         y{" "}
-        <Link href="/glosario/tdl" className="font-medium text-rose-700 underline">
-          qué es el TDL
+        <Link href="/glosario/tel" className="font-medium text-rose-700 underline">
+          qué es el TEL (TDL)
         </Link>
         . Si la duda es leer o pronunciar, mira{" "}
         <Link href="/comparaciones/dislexia-vs-dislalia" className="font-medium text-rose-700 underline">

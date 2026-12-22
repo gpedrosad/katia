@@ -44,6 +44,12 @@ const faqs = [
       "TEL y TDL son el mismo diagnóstico con distinto nombre. TDL (Trastorno del Desarrollo del Lenguaje) es el término más usado actualmente en guías clínicas.",
     cite: false,
   },
+  {
+    question: "¿El TDL afecta el aprendizaje escolar?",
+    answer:
+      "Sí, el lenguaje es la base del aprendizaje. Sin apoyo, el TDL puede afectar la lectura, la escritura y la participación en clase. Por eso es importante la intervención temprana.",
+    cite: true,
+  },
 ];
 
 export const metadata = buildPageMetadata({
@@ -53,10 +59,13 @@ export const metadata = buildPageMetadata({
     "El TEL (TDL) es un trastorno del lenguaje sin causa aparente. No es solo hablar tarde: persiste al comprender o armar frases. Pide la evaluación en Chillán.",
   keywords: [
     "qué es TEL",
+    "qué es TDL",
     "definición TEL",
     "TEL significado",
     "TDL definición",
+    "trastorno del desarrollo del lenguaje",
     "qué significa TEL",
+    "TEL vs TDL",
     "diferencia TEL y retraso lenguaje",
   ],
   ogType: "article",
@@ -141,7 +150,7 @@ export default function TELGlosarioPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/tel-trastorno-especifico-lenguaje"
+                    href="/preguntas/el-tel-se-cura"
                     className="font-medium text-rose-600 underline hover:text-rose-700"
                   >
                     ¿Se cura el TEL?
@@ -159,16 +168,22 @@ export default function TELGlosarioPage() {
             </nav>
 
             <div className="prose prose-lg max-w-none">
-              <h2>Definición de TEL</h2>
+              <h2>Definición de TEL (TDL)</h2>
               <p>
                 El <strong>TEL</strong> (Trastorno Específico del Lenguaje),
-                también llamado{" "}
-                <Link href="/glosario/tdl" className="font-semibold text-rose-600">
-                  TDL
-                </Link>{" "}
-                (trastorno del desarrollo del lenguaje), es un trastorno del
-                neurodesarrollo que afecta la
-                adquisición y desarrollo del lenguaje.
+                actualmente denominado <strong>TDL</strong> (trastorno del
+                desarrollo del lenguaje), es un trastorno del neurodesarrollo
+                que afecta la adquisición y el desarrollo del lenguaje. El
+                cambio de nombre refleja que estas dificultades son del
+                desarrollo y pueden persistir más allá de la infancia temprana;
+                en la literatura antigua también se usó el término{" "}
+                <Link
+                  href="/glosario/disfasia"
+                  className="font-semibold text-rose-600"
+                >
+                  disfasia
+                </Link>
+                .
               </p>
               <p>Se diagnostica cuando:</p>
               <ul>
@@ -215,17 +230,49 @@ export default function TELGlosarioPage() {
                 <li>Mayor impacto en el aprendizaje escolar</li>
               </ul>
 
-              <h2>Señales de alerta</h2>
+              <h2>Causas posibles</h2>
+              <p>
+                El TEL/TDL no tiene una causa única identificable. Se considera
+                un trastorno del neurodesarrollo con base multifactorial:
+              </p>
+              <ul>
+                <li>
+                  Factores genéticos: hay mayor prevalencia en familias con
+                  antecedentes
+                </li>
+                <li>Dificultades en el procesamiento del lenguaje oral</li>
+                <li>
+                  Factores ambientales que pueden agravar o atenuar las
+                  dificultades
+                </li>
+                <li>
+                  No se debe a discapacidad intelectual, pérdida auditiva ni
+                  daño neurológico
+                </li>
+              </ul>
+
+              <h2>Ejemplos cotidianos y señales de alerta</h2>
               <ul>
                 <li>Primeras palabras tardías (después de los 2 años)</li>
+                <li>
+                  A los 3 años dice muy pocas palabras y no arma frases de dos o
+                  tres palabras
+                </li>
+                <li>
+                  A los 4-5 años habla con frases muy simples, como de un niño
+                  más chico
+                </li>
                 <li>Vocabulario muy limitado para la edad</li>
                 <li>
-                  Oraciones cortas cuando los pares hablan con frases más
-                  largas
+                  Cuesta entender lo que quiere decir, aunque pronuncie bien
                 </li>
-                <li>Dificultad para aprender palabras nuevas</li>
+                <li>Dificultad para aprender palabras nuevas o recordar lo que escuchó</li>
                 <li>Problemas para contar lo que pasó en el colegio</li>
                 <li>Dificultad para seguir instrucciones de 2-3 pasos</li>
+                <li>
+                  No entiende preguntas simples o responde de forma que no tiene
+                  relación
+                </li>
                 <li>Frustración al comunicarse</li>
                 <li>Dificultades escolares a pesar de ser inteligente</li>
               </ul>
@@ -323,15 +370,6 @@ export default function TELGlosarioPage() {
                   </p>
                 </Link>
                 <Link
-                  href="/chillan/tel"
-                  className="rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-rose-300"
-                >
-                  <h3 className="font-semibold text-gray-900">TEL en Chillán</h3>
-                  <p className="text-sm text-gray-600">
-                    Diagnóstico y terapia presencial en Ñuble.
-                  </p>
-                </Link>
-                <Link
                   href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan"
                   className="rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-rose-300"
                 >
@@ -339,18 +377,16 @@ export default function TELGlosarioPage() {
                     Tratamiento del TEL en Chillán
                   </h3>
                   <p className="text-sm text-gray-600">
-                    Cómo es la terapia presencial y qué puedes esperar.
+                    Evaluación, diagnóstico y terapia presencial en Ñuble.
                   </p>
                 </Link>
                 <Link
-                  href="/glosario/tdl"
+                  href="/glosario/disfasia"
                   className="rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-rose-300"
                 >
-                  <h3 className="font-semibold text-gray-900">
-                    TDL (trastorno del desarrollo del lenguaje)
-                  </h3>
+                  <h3 className="font-semibold text-gray-900">Disfasia</h3>
                   <p className="text-sm text-gray-600">
-                    El nombre actual del TEL y en qué se diferencia de un retraso.
+                    Nombre histórico del TEL/TDL en informes anteriores.
                   </p>
                 </Link>
                 <Link

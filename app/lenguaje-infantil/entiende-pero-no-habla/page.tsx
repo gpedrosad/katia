@@ -93,14 +93,10 @@ export default function EntiendePeroNoHablaPage() {
       <p>
         Si la comprensión se cae cuando no hay gestos, la duda ya no es solo
         «no habla». La página de{" "}
-        <Link href="/sintomas/mi-hijo-no-comprende-chillan">
-          no comprende
-        </Link>{" "}
-        y la de{" "}
         <Link href="/sintomas/nino-no-entiende-instrucciones-chillan">
-          no entiende instrucciones
+          no entiende instrucciones o no comprende
         </Link>{" "}
-        describen ese otro lado.
+        describe ese otro lado.
       </p>
       <h2>Si de verdad comprende y dice poco</h2>
       <p>

@@ -12,12 +12,6 @@ export const TARTAMUDEZ_ARTICULOS = [
       "En la mesa, al contar el día y al teléfono: cómo esperar sin apurarlo.",
   },
   {
-    href: "/tartamudez/no-quiere-hablar-en-el-jardin",
-    title: "No quiere hablar en el jardín",
-    summary:
-      "Timidez, cansancio o evitación. Qué preguntarle a la educadora.",
-  },
-  {
     href: "/tartamudez/empezo-a-tartamudear-de-repente",
     title: "Empezó a tartamudear de repente",
     summary:

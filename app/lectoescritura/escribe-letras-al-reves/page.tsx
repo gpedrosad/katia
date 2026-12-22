@@ -66,7 +66,7 @@ export default function EscribeAlRevesPage() {
       related={[
         { href: "/lectoescritura", label: "Guías de lectoescritura" },
         { href: "/lectoescritura/confunde-letras-al-leer", label: "Confunde letras al leer" },
-        { href: "/chillan/lectoescritura", label: "Lectoescritura en Chillán" },
+        { href: "/servicios/dificultades-lectoescritura", label: "Lectoescritura en Chillán" },
         { href: "/servicios/informe-fonoaudiologico-pie-chillan", label: "Informe para el colegio" },
         { href: "/lectoescritura/el-colegio-dice-dislexia", label: "El colegio dice dislexia" },
       ]}
@@ -108,7 +108,7 @@ export default function EscribeAlRevesPage() {
           confunde letras al leer
         </Link>{" "}
         y en{" "}
-        <Link href="/chillan/lectoescritura">
+        <Link href="/servicios/dificultades-lectoescritura">
           problemas de lectoescritura en Chillán
         </Link>
         . La base de sonidos está en{" "}

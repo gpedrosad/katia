@@ -35,10 +35,6 @@ export default function EscuelaOFonoPage() {
       ctaLabel="Agendar la evaluación por WhatsApp"
       related={[
         {
-          href: "/servicios/tel-trastorno-especifico-lenguaje",
-          label: "TEL: qué es y cómo se acompaña",
-        },
-        {
           href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
           label: "Tratamiento del TEL en Chillán",
         },
@@ -46,7 +42,7 @@ export default function EscuelaOFonoPage() {
           href: "/servicios/informe-fonoaudiologico-pie-chillan",
           label: "Informe para el PIE o la escuela",
         },
-        { href: "/glosario/tel", label: "Qué es el TEL" },
+        { href: "/glosario/tel", label: "Qué es el TEL (TDL)" },
         {
           href: "/agendar-hora-fonoaudiologo-infantil-chillan",
           label: "Agendar la evaluación",
@@ -109,11 +105,7 @@ export default function EscuelaOFonoPage() {
         una matrícula escolar.
       </p>
       <p>
-        El marco del TEL está en{" "}
-        <Link href="/servicios/tel-trastorno-especifico-lenguaje">
-          el servicio de TEL
-        </Link>{" "}
-        y el trabajo en la ciudad, en{" "}
+        El marco y el trabajo del TEL en la ciudad están en{" "}
         <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
           tratamiento del TEL en Chillán
         </Link>

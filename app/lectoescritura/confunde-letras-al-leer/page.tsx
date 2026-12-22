@@ -158,7 +158,7 @@ export default function ConfundeLetrasPage() {
         escribir una letra en espejo y leerla bien, o escribirla derecha y
         confundirla al leer. Cuando las dos cosas pasan juntas y la lectura no
         avanza, la mirada va a la lectoescritura completa, que se describe en{" "}
-        <Link href="/chillan/lectoescritura">
+        <Link href="/servicios/dificultades-lectoescritura">
           problemas de lectoescritura en Chillán
         </Link>
         .

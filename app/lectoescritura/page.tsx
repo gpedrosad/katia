@@ -49,7 +49,6 @@ export default function LectoescrituraHubPage() {
       lead="Leer y escribir se traban de formas distintas. Estas guías te ayudan a describir lo que ves. No diagnostican dislexia desde la casa."
       related={[
         { href: "/servicios/dificultades-lectoescritura", label: "Dificultades de lectoescritura" },
-        { href: "/chillan/lectoescritura", label: "Lectoescritura en Chillán" },
         { href: "/chillan/dislexia", label: "Dislexia en Chillán" },
         { href: "/servicios/conciencia-fonologica-chillan", label: "Conciencia fonológica" },
       ]}
@@ -66,10 +65,9 @@ export default function LectoescrituraHubPage() {
       <p>
         El servicio{" "}
         <Link href="/servicios/dificultades-lectoescritura">
-          dificultades de lectoescritura
+          dificultades de lectoescritura en Chillán
         </Link>{" "}
-        y las páginas de{" "}
-        <Link href="/chillan/lectoescritura">Chillán</Link> y de{" "}
+        y la página de{" "}
         <Link href="/chillan/dislexia">dislexia</Link> explican la evaluación
         local. Aquí el foco es la duda del padre: la letra, el espejo o el
         primero básico.

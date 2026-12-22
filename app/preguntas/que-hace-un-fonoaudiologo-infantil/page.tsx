@@ -214,8 +214,8 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
         <li>
           Parece comprender poco lo que le dicen o le cuesta seguir
           instrucciones (
-          <Link href="/sintomas/mi-hijo-no-comprende-chillan">
-            mi hijo no comprende
+          <Link href="/sintomas/nino-no-entiende-instrucciones-chillan">
+            niño no entiende instrucciones
           </Link>
           ).
         </li>
@@ -269,13 +269,9 @@ export default function QueHaceUnFonoaudiologoInfantilPage() {
         armar y cómo usa las frases en una situación real. En habla se mira si
         los sonidos salen claros y si una persona que no vive con él puede
         seguirlo. Si ya lee o escribe, también puede revisarse la conciencia
-        fonológica y la lectoescritura. El detalle de cada vía está en la{" "}
-        <Link href="/servicios/evaluacion-del-lenguaje-infantil-chillan">
-          evaluación del lenguaje
-        </Link>{" "}
-        y en la{" "}
-        <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-          evaluación del habla
+        fonológica y la lectoescritura. El detalle de qué se revisa está en la{" "}
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica infantil en Chillán
         </Link>
         .
       </p>

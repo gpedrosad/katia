@@ -38,12 +38,8 @@ export default function QuePreguntarPage() {
           label: "Primera evaluación",
         },
         {
-          href: "/servicios/evaluacion-del-lenguaje-infantil-chillan",
-          label: "Evaluación del lenguaje",
-        },
-        {
-          href: "/servicios/evaluacion-del-habla-infantil-chillan",
-          label: "Evaluación del habla",
+          href: "/servicios/evaluacion-fonoaudiologica",
+          label: "Evaluación fonoaudiológica",
         },
         {
           href: "/servicios/informe-fonoaudiologico-pie-chillan",
@@ -115,14 +111,10 @@ export default function QuePreguntarPage() {
         También ayuda decir si la duda es de lenguaje o de habla, aunque no
         uses esos nombres. «Entiende todo y no se le entiende» no es lo mismo
         que «habla poco y no sigue instrucciones». La{" "}
-        <Link href="/servicios/evaluacion-del-lenguaje-infantil-chillan">
-          evaluación del lenguaje
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica infantil
         </Link>{" "}
-        y la{" "}
-        <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-          evaluación del habla
-        </Link>{" "}
-        separan esos focos. En la sesión se elige por dónde empezar.
+        cubre ambos focos y en la sesión se elige por dónde empezar.
       </p>
       <h2>Cómo se cierra la visita</h2>
       <p>

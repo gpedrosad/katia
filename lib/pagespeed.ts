@@ -46,7 +46,7 @@ export type CoreWebVitalsReport = {
 
 const DEFAULT_URLS = [
   `${SITE_URL}/`,
-  `${SITE_URL}/chillan/tel`,
+  `${SITE_URL}/tratamientos/tel-trastorno-especifico-lenguaje-chillan`,
   `${SITE_URL}/fonoaudiologa-ninos-chillan`,
 ];
 

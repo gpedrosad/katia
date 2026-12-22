@@ -159,18 +159,10 @@ export default function PrimeraEvaluacionPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
+                    href="/servicios/informe-fonoaudiologico-pie-chillan"
                     className="font-medium text-rose-600 underline"
                   >
-                    Evaluación del lenguaje
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/servicios/evaluacion-del-habla-infantil-chillan"
-                    className="font-medium text-rose-600 underline"
-                  >
-                    Evaluación del habla
+                    Informe fonoaudiológico para PIE
                   </Link>
                 </li>
                 <li>

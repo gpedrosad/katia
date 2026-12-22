@@ -43,8 +43,8 @@ const services = [
     label: "Evaluación fonoaudiológica infantil",
   },
   {
-    href: "/servicios/tel-trastorno-especifico-lenguaje",
-    label: "Tratamiento TEL en Chillán",
+    href: "/servicios/informe-fonoaudiologico-pie-chillan",
+    label: "Informe fonoaudiológico PIE",
   },
   {
     href: "/servicios/tea-trastorno-espectro-autista",
@@ -169,17 +169,20 @@ const aboutLinks = [
 ];
 
 const patologiasChillan = [
-  { href: "/chillan/dislalia", label: "Tratamiento dislalia en Chillán" },
   {
     href: "/chillan/retraso-del-lenguaje",
     label: "Retraso del lenguaje en Chillán",
   },
-  { href: "/chillan/tel", label: "TEL en Chillán" },
-  { href: "/chillan/dislexia", label: "Dislexia en Chillán" },
   {
-    href: "/chillan/lectoescritura",
-    label: "Problemas de lectoescritura Chillán",
+    href: "/chillan/retraso-del-habla",
+    label: "Retraso del habla en Chillán",
   },
+  {
+    href: "/chillan/apraxia-del-habla",
+    label: "Apraxia del habla en Chillán",
+  },
+  { href: "/chillan/dislexia", label: "Dislexia en Chillán" },
+  { href: "/chillan/disfemia", label: "Tartamudez (disfemia) en Chillán" },
 ];
 
 export function Footer() {

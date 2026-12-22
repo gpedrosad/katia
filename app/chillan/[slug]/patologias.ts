@@ -5,22 +5,6 @@
 
 export const PATOLOGIAS = [
   {
-    slug: "dislalia",
-    titulo: "Dislalia en Chillán",
-    subtitulo: "Señales por edad y cuándo consultar",
-    descripcion:
-      "La dislalia es la dificultad para pronunciar algunos sonidos: el niño los omite, los cambia (dice «tasa» por casa) o los distorsiona. Si a los 5 o 6 años persiste, conviene una evaluación presencial en Chillán.",
-    senales: [
-      "Omite sonidos (dice 'ato' en vez de 'gato')",
-      "Sustituye sonidos (dice 'tasa' en vez de 'casa')",
-      "Distorsiona la r, s, l u otros fonemas",
-      "A los 5-6 años persisten errores que deberían estar superados",
-    ],
-    servicioHref: "/tratamientos/dislalia-infantil-chillan",
-    glosarioHref: "/glosario/dislalia",
-    whatsappText: "Hola, quiero consultar por dislalia",
-  },
-  {
     slug: "retraso-del-lenguaje",
     titulo: "Retraso del Lenguaje en Chillán",
     subtitulo: "Terapia para niños que hablan poco o tardan en hablar",
@@ -67,23 +51,6 @@ export const PATOLOGIAS = [
     servicioHref: "/tratamientos/trastorno-fonologico-chillan",
     glosarioHref: "/glosario/trastorno-fonologico",
     whatsappText: "Hola, quiero consultar por trastorno fonológico",
-  },
-  {
-    slug: "tel",
-    titulo: "TEL en Chillán",
-    subtitulo:
-      "Cuando a tu hijo le cuesta comprender o armar frases, y no se pasa solo",
-    descripcion:
-      "El TEL (trastorno específico del lenguaje), también llamado TDL, es una dificultad persistente para comprender o expresarse que no se explica por sordera, discapacidad intelectual u otra causa evidente. Se confirma con una evaluación, que en Chillán es presencial.",
-    senales: [
-      "Vocabulario muy limitado para su edad",
-      "Oraciones cortas cuando los pares hablan con frases largas",
-      "Dificultad para seguir instrucciones de 2-3 pasos",
-      "Problemas escolares a pesar de inteligencia normal",
-    ],
-    servicioHref: "/servicios/tel-trastorno-especifico-lenguaje",
-    glosarioHref: "/glosario/tel",
-    whatsappText: "Hola, quiero consultar por TEL",
   },
   {
     slug: "apraxia-del-habla",
@@ -148,22 +115,6 @@ export const PATOLOGIAS = [
     servicioHref: "/servicios/tea-trastorno-espectro-autista",
     glosarioHref: "/glosario/tea",
     whatsappText: "Hola, quiero consultar por TEA y comunicación",
-  },
-  {
-    slug: "lectoescritura",
-    titulo: "Lectoescritura en Chillán",
-    subtitulo: "La base suele estar en el lenguaje oral",
-    descripcion:
-      "Muchas dificultades para leer o escribir parten del lenguaje oral: conciencia fonológica, vocabulario y comprensión. En Chillán la evaluación es presencial y revisa esas bases para saber qué apoyo necesita tu hijo.",
-    senales: [
-      "Dificultad para aprender letras y sus sonidos",
-      "Lee lento o con muchos errores",
-      "Confunde letras similares",
-      "Problemas de comprensión lectora",
-    ],
-    servicioHref: "/servicios/dificultades-lectoescritura",
-    glosarioHref: "/glosario/conciencia-fonologica",
-    whatsappText: "Hola, quiero consultar por dificultades de lectoescritura",
   },
 ] as const;
 

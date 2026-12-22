@@ -50,7 +50,7 @@ export default function DislaliaHubPage() {
       related={[
         { href: "/glosario/dislalia", label: "Qué es la dislalia" },
         { href: "/tratamientos/dislalia-infantil-chillan", label: "Tratamiento en Chillán" },
-        { href: "/chillan/dislalia", label: "Señales de dislalia en Chillán" },
+        { href: "/sintomas/nino-pronuncia-mal-chillan", label: "Si no se le entiende al hablar" },
         {
           href: "/comparaciones/dislalia-vs-trastorno-fonologico",
           label: "Dislalia vs trastorno fonológico",

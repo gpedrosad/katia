@@ -468,13 +468,6 @@ export default async function PatologiaChillanPage({
                       </Link>
                       {" · "}
                       <Link
-                        href="/chillan/lectoescritura"
-                        className="font-semibold underline"
-                      >
-                        Lectoescritura en Chillán
-                      </Link>
-                      {" · "}
-                      <Link
                         href="/fonoaudiologa-ninos-chillan"
                         className="font-semibold underline"
                       >
@@ -738,10 +731,10 @@ export default async function PatologiaChillanPage({
               <p className="mb-8 text-center text-gray-700">
                 Si no sabes si es un sonido o un patrón, parte por la{" "}
                 <Link
-                  href="/servicios/evaluacion-del-habla-infantil-chillan"
+                  href="/servicios/evaluacion-fonoaudiologica"
                   className="font-medium text-rose-600 underline"
                 >
-                  evaluación del habla infantil
+                  evaluación fonoaudiológica infantil
                 </Link>{" "}
                 y las{" "}
                 <Link

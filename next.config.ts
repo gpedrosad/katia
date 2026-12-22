@@ -56,6 +56,47 @@ const nextConfig: NextConfig = {
         "/agendar",
         "/agendar-hora-fonoaudiologo-infantil-chillan",
       ),
+      // Consolidación de canibalización SEO (2026-12-22): variantes apex → canónica final.
+      apexToCanonical(
+        "/chillan/dislalia",
+        "/tratamientos/dislalia-infantil-chillan",
+      ),
+      apexToCanonical(
+        "/glosario/tdl",
+        "/glosario/tel",
+      ),
+      apexToCanonical(
+        "/chillan/tel",
+        "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+      ),
+      apexToCanonical(
+        "/servicios/tel-trastorno-especifico-lenguaje",
+        "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+      ),
+      apexToCanonical(
+        "/servicios/evaluacion-del-lenguaje-infantil-chillan",
+        "/servicios/evaluacion-fonoaudiologica",
+      ),
+      apexToCanonical(
+        "/servicios/evaluacion-del-habla-infantil-chillan",
+        "/servicios/evaluacion-fonoaudiologica",
+      ),
+      apexToCanonical(
+        "/servicios/test-de-lenguaje-infantil-chillan",
+        "/servicios/evaluacion-fonoaudiologica",
+      ),
+      apexToCanonical(
+        "/chillan/lectoescritura",
+        "/servicios/dificultades-lectoescritura",
+      ),
+      apexToCanonical(
+        "/sintomas/mi-hijo-no-comprende-chillan",
+        "/sintomas/nino-no-entiende-instrucciones-chillan",
+      ),
+      apexToCanonical(
+        "/tartamudez/no-quiere-hablar-en-el-jardin",
+        "/preguntas/habla-en-casa-y-calla-en-el-jardin",
+      ),
       {
         source: "/:path*",
         has: [{ type: "host", value: "katialafono.cl" }],
@@ -130,6 +171,57 @@ const nextConfig: NextConfig = {
       {
         source: "/tratamientos",
         destination: "/chillan",
+        permanent: true,
+      },
+      // Consolidación de canibalización SEO (2026-12-22).
+      {
+        source: "/chillan/dislalia",
+        destination: "/tratamientos/dislalia-infantil-chillan",
+        permanent: true,
+      },
+      {
+        source: "/glosario/tdl",
+        destination: "/glosario/tel",
+        permanent: true,
+      },
+      {
+        source: "/chillan/tel",
+        destination: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+        permanent: true,
+      },
+      {
+        source: "/servicios/tel-trastorno-especifico-lenguaje",
+        destination: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+        permanent: true,
+      },
+      {
+        source: "/servicios/evaluacion-del-lenguaje-infantil-chillan",
+        destination: "/servicios/evaluacion-fonoaudiologica",
+        permanent: true,
+      },
+      {
+        source: "/servicios/evaluacion-del-habla-infantil-chillan",
+        destination: "/servicios/evaluacion-fonoaudiologica",
+        permanent: true,
+      },
+      {
+        source: "/servicios/test-de-lenguaje-infantil-chillan",
+        destination: "/servicios/evaluacion-fonoaudiologica",
+        permanent: true,
+      },
+      {
+        source: "/chillan/lectoescritura",
+        destination: "/servicios/dificultades-lectoescritura",
+        permanent: true,
+      },
+      {
+        source: "/sintomas/mi-hijo-no-comprende-chillan",
+        destination: "/sintomas/nino-no-entiende-instrucciones-chillan",
+        permanent: true,
+      },
+      {
+        source: "/tartamudez/no-quiere-hablar-en-el-jardin",
+        destination: "/preguntas/habla-en-casa-y-calla-en-el-jardin",
         permanent: true,
       },
     ];

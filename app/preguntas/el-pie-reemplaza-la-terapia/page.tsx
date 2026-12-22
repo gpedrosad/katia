@@ -46,8 +46,8 @@ export default function PieReemplazaTerapiaPage() {
           label: "El colegio pidió un informe",
         },
         {
-          href: "/servicios/tel-trastorno-especifico-lenguaje",
-          label: "TEL: qué es y cómo se acompaña",
+          href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
+          label: "TEL: evaluación y tratamiento en Chillán",
         },
         {
           href: "/agendar-hora-fonoaudiologo-infantil-chillan",
@@ -114,10 +114,6 @@ export default function PieReemplazaTerapiaPage() {
         redacta el informe cuando el colegio, el PIE o una escuela lo piden.
         Esa hora no es una clase del establecimiento. El marco del TEL, que
         suele aparecer en estos papeles, está en{" "}
-        <Link href="/servicios/tel-trastorno-especifico-lenguaje">
-          el servicio de TEL
-        </Link>{" "}
-        y en{" "}
         <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
           el tratamiento del TEL en Chillán
         </Link>

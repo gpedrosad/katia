@@ -162,18 +162,10 @@ export default function SenalesDeAlertaPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
+                    href="/servicios/evaluacion-fonoaudiologica"
                     className="font-medium text-rose-600 underline"
                   >
-                    Evaluación del lenguaje
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/servicios/evaluacion-del-habla-infantil-chillan"
-                    className="font-medium text-rose-600 underline"
-                  >
-                    Evaluación del habla
+                    Evaluación fonoaudiológica en Chillán
                   </Link>
                 </li>
               </ul>
@@ -263,7 +255,7 @@ export default function SenalesDeAlertaPage() {
                 alerta juntas, si lleva semanas sin progreso o si la duda genera
                 ansiedad en la familia. Una evaluación no etiqueta al niño: aclara qué
                 ocurre y qué apoyo puede necesitar. En{" "}
-                <Link href="/servicios/evaluacion-del-lenguaje-infantil-chillan">
+                <Link href="/servicios/evaluacion-fonoaudiologica">
                   Chillán
                 </Link>{" "}
                 puedes agendar una primera consulta presencial para orientarte con

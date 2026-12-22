@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
+import { RelatedGuides } from "@/app/_components/RelatedGuides";
 import { StickyWhatsApp } from "@/app/_components/StickyWhatsApp";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
 import { buildPageMetadata } from "@/lib/seo";
@@ -18,6 +19,10 @@ export const metadata = buildPageMetadata({
     "niño no sigue instrucciones",
     "mi hijo no entiende lo que le digo",
     "niño no comprende",
+    "mi hijo no comprende Chillán",
+    "comprensión lenguaje infantil",
+    "niño no entiende preguntas",
+    "lenguaje comprensivo",
     "déficit comprensión del lenguaje",
     "fonoaudióloga Chillán",
     "fonoaudiología infantil",
@@ -26,11 +31,11 @@ export const metadata = buildPageMetadata({
 });
 
 const signalsByAge = [
-  { age: "2 años", concern: "No responde a su nombre de forma consistente o a órdenes simples («ven»)." },
-  { age: "3 años", concern: "No sigue instrucciones de un paso («trae el zapato»)." },
+  { age: "18-24 meses", concern: "No responde a su nombre de forma consistente ni a órdenes simples como «ven» o «dame»." },
+  { age: "2-3 años", concern: "No sigue instrucciones de un paso («trae el zapato») sin apoyo visual ni entiende preguntas simples («¿dónde está?», «¿qué quieres?»)." },
   { age: "4 años", concern: "Falla en instrucciones de dos pasos («toma el vaso y ponlo en la mesa»)." },
-  { age: "5-6 años", concern: "Respuestas fuera de contexto a preguntas del colegio." },
-  { age: "7+ años", concern: "Dificultad para seguir consignas escritas u orales en clase." },
+  { age: "5-6 años", concern: "Le cuesta entender explicaciones más largas, preguntas con «por qué» o da respuestas fuera de contexto en el colegio." },
+  { age: "7+ años", concern: "Dificultad para seguir consignas escritas u orales y relatos en clase." },
 ];
 
 const actionsNow = [
@@ -45,7 +50,8 @@ const faqs = [
   { q: "¿Qué hago si mi hijo no entiende lo que le digo?", a: "Combina palabra + gesto, da una instrucción a la vez y en un entorno calmado, y pídele que muestre la acción. Si a los 2-3 años no responde a órdenes simples o a los 4 falla en dos pasos, conviene evaluar lenguaje receptivo." },
   { q: "¿Puede ser TEL receptivo?", a: "Sí. El TEL puede afectar principalmente lo que el niño entiende." },
   { q: "¿Qué pasa en el colegio?", a: "Sin comprensión adecuada, falla seguir rutinas, cuentos e instrucciones de la profesora." },
-  { q: "¿Mejora con terapia?", a: "Sí, con objetivos en vocabulario, morfosintaxis comprensiva y estrategias en aula y casa." },
+  { q: "¿Es problema de audición o de lenguaje?", a: "Pueden influir ambos. Si el niño no escucha bien, no puede comprender; si escucha bien pero no entiende preguntas o instrucciones, puede haber una dificultad de lenguaje comprensivo. La evaluación ayuda a diferenciar y orientar si conviene revisar audición." },
+  { q: "¿Mejora con terapia?", a: "Sí, con objetivos en vocabulario, morfosintaxis comprensiva, narración y estrategias en aula y casa." },
 ];
 
 const medicalWebPageJsonLd = {
@@ -133,6 +139,38 @@ export default function NinoNoEntiendeInstruccionesPage() {
         </section>
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-3xl">
+            <RelatedGuides
+              intro="Esta página cubre cuándo un niño no comprende instrucciones, preguntas o relatos para su edad. Si entiende y casi no habla, esa otra situación tiene su propia guía abajo."
+              items={[
+                {
+                  href: "/lenguaje-infantil",
+                  title: "Lenguaje infantil: guías para padres",
+                },
+                {
+                  href: "/lenguaje-infantil/entiende-pero-no-habla",
+                  title: "Entiende, pero casi no habla",
+                  note: "Es el caso contrario: comprende y dice poco.",
+                },
+                {
+                  href: "/guias-padres/otitis-audicion-y-lenguaje",
+                  title: "Otitis, audición y lenguaje",
+                },
+                {
+                  href: "/guias-padres/que-contarle-a-la-educadora",
+                  title: "Qué contarle a la educadora",
+                },
+                {
+                  href: "/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo",
+                  title: "¿Cuándo llevar a mi hijo al fonoaudiólogo?",
+                },
+                {
+                  href: "/preguntas/fonoaudiologo-o-psicologo",
+                  title: "¿Fonoaudiólogo o psicólogo?",
+                },
+              ]}
+            />
+          </div>
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">Que a un niño le cueste seguir instrucciones puede tener varias causas: comprensión del lenguaje, audición o atención. Una de ellas es el trastorno del desarrollo del lenguaje (TDL o TEL). Los estudios que reúne la <a href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/" target="_blank" rel="noopener noreferrer" className="font-medium text-red-600 underline">ASHA</a> lo sitúan entre 6,4% y 8,5% de los niños, según el país y la edad.</p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
@@ -183,6 +221,11 @@ export default function NinoNoEntiendeInstruccionesPage() {
                 lenguaje puede afectar sobre todo lo que el niño entiende.
               </li>
               <li>
+                <strong>Audición:</strong> si hay dudas sobre cómo escucha,
+                conviene revisarla con un profesional para descartar una causa
+                auditiva.
+              </li>
+              <li>
                 <strong>A veces, TEA:</strong> no seguir instrucciones puede
                 relacionarse con la comprensión y, en algunos niños, con el
                 autismo. No es un diagnóstico.
@@ -190,17 +233,15 @@ export default function NinoNoEntiendeInstruccionesPage() {
             </ul>
             <p className="mb-8 text-center text-gray-600">
               Revisa{" "}
-              <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">TEL</Link>
+              <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">tratamiento del TEL en Chillán</Link>
               ,{" "}
-              <Link href="/glosario/tel">glosario</Link>
-              ,{" "}
-              <Link href="/chillan/tel">TEL en Chillán</Link>
+              <Link href="/glosario/tel">glosario de TEL</Link>
               ,{" "}
               <Link href="/servicios/terapia-lenguaje-infantil">terapia de lenguaje</Link>
               ,{" "}
               <Link href="/recursos/estimular-lenguaje-en-casa">estimulación del lenguaje en casa</Link>
               {" "}y{" "}
-              <Link href="/servicios/evaluacion-fonoaudiologica">evaluación</Link>
+              <Link href="/servicios/evaluacion-fonoaudiologica">evaluación fonoaudiológica</Link>
               . Si la duda es de autismo, sin diagnosticar desde aquí:{" "}
               <Link href="/servicios/tea-trastorno-espectro-autista">
                 fonoaudióloga para TEA
@@ -215,6 +256,38 @@ export default function NinoNoEntiendeInstruccionesPage() {
         </section>
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-3xl">
+            <RelatedGuides
+              intro="Esta página cubre cuándo un niño no comprende instrucciones, preguntas o relatos para su edad. Si entiende y casi no habla, esa otra situación tiene su propia guía abajo."
+              items={[
+                {
+                  href: "/lenguaje-infantil",
+                  title: "Lenguaje infantil: guías para padres",
+                },
+                {
+                  href: "/lenguaje-infantil/entiende-pero-no-habla",
+                  title: "Entiende, pero casi no habla",
+                  note: "Es el caso contrario: comprende y dice poco.",
+                },
+                {
+                  href: "/guias-padres/otitis-audicion-y-lenguaje",
+                  title: "Otitis, audición y lenguaje",
+                },
+                {
+                  href: "/guias-padres/que-contarle-a-la-educadora",
+                  title: "Qué contarle a la educadora",
+                },
+                {
+                  href: "/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo",
+                  title: "¿Cuándo llevar a mi hijo al fonoaudiólogo?",
+                },
+                {
+                  href: "/preguntas/fonoaudiologo-o-psicologo",
+                  title: "¿Fonoaudiólogo o psicólogo?",
+                },
+              ]}
+            />
+          </div>
           <div className="mx-auto max-w-4xl">
             <h2 className="mb-10 text-center text-3xl font-bold text-gray-900">
               Qué hacer ahora
@@ -263,6 +336,38 @@ export default function NinoNoEntiendeInstruccionesPage() {
         </section>
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-3xl">
+            <RelatedGuides
+              intro="Esta página cubre cuándo un niño no comprende instrucciones, preguntas o relatos para su edad. Si entiende y casi no habla, esa otra situación tiene su propia guía abajo."
+              items={[
+                {
+                  href: "/lenguaje-infantil",
+                  title: "Lenguaje infantil: guías para padres",
+                },
+                {
+                  href: "/lenguaje-infantil/entiende-pero-no-habla",
+                  title: "Entiende, pero casi no habla",
+                  note: "Es el caso contrario: comprende y dice poco.",
+                },
+                {
+                  href: "/guias-padres/otitis-audicion-y-lenguaje",
+                  title: "Otitis, audición y lenguaje",
+                },
+                {
+                  href: "/guias-padres/que-contarle-a-la-educadora",
+                  title: "Qué contarle a la educadora",
+                },
+                {
+                  href: "/preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo",
+                  title: "¿Cuándo llevar a mi hijo al fonoaudiólogo?",
+                },
+                {
+                  href: "/preguntas/fonoaudiologo-o-psicologo",
+                  title: "¿Fonoaudiólogo o psicólogo?",
+                },
+              ]}
+            />
+          </div>
           <div className="mx-auto max-w-4xl">
             <h2 className="mb-8 text-center text-2xl font-bold text-gray-900">
               Recursos relacionados
@@ -294,7 +399,7 @@ export default function NinoNoEntiendeInstruccionesPage() {
               ¿Crees que no comprende lo que le dices?
             </h2>
             <p className="mb-8 text-xl text-gray-200">
-              Evaluemos comprensión y comprensión en Chillán.
+              Evaluemos comprensión y lenguaje en Chillán.
             </p>
             <WhatsAppCTA href={WHATSAPP_LINK}>Agendar por WhatsApp</WhatsAppCTA>
           </div>

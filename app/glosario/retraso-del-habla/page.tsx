@@ -148,10 +148,10 @@ export default function RetrasoDelHablaPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/evaluacion-del-habla-infantil-chillan"
+                    href="/servicios/evaluacion-fonoaudiologica"
                     className="font-medium text-rose-600 underline"
                   >
-                    Evaluación del habla infantil
+                    Evaluación fonoaudiológica infantil
                   </Link>
                 </li>
                 <li>

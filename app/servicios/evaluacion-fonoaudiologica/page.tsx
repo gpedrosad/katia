@@ -28,6 +28,10 @@ export const metadata = buildPageMetadata({
     "test de lenguaje infantil",
     "informe fonoaudiológico",
     "informe para el colegio",
+    "TECAL Chillán",
+    "TEPROSIF-R Chillán",
+    "STSG",
+    "evaluación del lenguaje infantil Chillán",
   ],
 });
 
@@ -127,6 +131,30 @@ const faqJsonLd = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Se puede evaluar desde los 18-24 meses si hay señales de alerta. No existe una edad mínima estricta: si la familia o el pediatra tienen dudas sobre el desarrollo comunicativo, conviene consultar sin esperar.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Qué test de lenguaje se aplican en Chillán?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Según edad y motivo de consulta: TEPROSIF-R (fonología), TECAL (comprensión y vocabulario) y STSG (gramática). Los puntajes se comparan con rangos etarios chilenos y el informe es válido para PIE y escuelas de lenguaje.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Cómo sé si mi hijo necesita evaluación de lenguaje o de habla?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "El lenguaje abarca vocabulario, frases, comprensión y relato; el habla se enfoca en cómo suena y se entiende la pronunciación (sonidos, patrones fonológicos, praxias orofaciales y fluidez). En la evaluación presencial en Chillán revisamos el foco que tu hijo necesita, o ambos si corresponde.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "¿Sirve para sospecha de TEL, dislalia o retraso del lenguaje?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Sí. La evaluación aclara si se trata de un retraso del lenguaje, un trastorno específico del lenguaje (TEL/TDL), dislalia, trastorno fonológico u otro perfil, y define si conviene iniciar terapia.",
       },
     },
   ],
@@ -368,44 +396,109 @@ export default function EvaluacionFonoaudiologicaPage() {
           </div>
         </section>
 
-        {/* Evaluaciones específicas */}
+        {/* Lenguaje, habla y test estandarizados */}
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
-              Evaluaciones específicas en Chillán
+              Lenguaje, habla y test estandarizados en Chillán
             </h2>
             <p className="mb-8 text-center text-lg text-gray-600">
-              Si ya sabes qué área te preocupa, estas páginas detallan el
-              proceso y cuándo conviene agendar.
+              Según la edad y el motivo de consulta, la evaluación de 60 minutos
+              enfoca el lenguaje comprensivo y expresivo, el habla y la
+              pronunciación, o ambas áreas en un solo informe.
             </p>
-            <ul className="grid gap-4 sm:grid-cols-2">
-              <li>
+            <div className="mb-10 overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+              <table className="w-full text-left text-gray-700">
+                <thead className="bg-rose-50">
+                  <tr>
+                    <th className="px-6 py-4 font-semibold text-gray-900">
+                      Área evaluada
+                    </th>
+                    <th className="px-6 py-4 font-semibold text-gray-900">
+                      Qué revisamos
+                    </th>
+                    <th className="px-6 py-4 font-semibold text-gray-900">
+                      Cuándo consultan las familias
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  <tr>
+                    <td className="px-6 py-4 font-medium text-gray-900">
+                      Lenguaje infantil
+                    </td>
+                    <td className="px-6 py-4">
+                      Vocabulario, comprensión verbal, longitud y estructura de
+                      frases, uso del lenguaje en contexto, relato y señales de
+                      TEL/TDL o retraso del lenguaje.
+                    </td>
+                    <td className="px-6 py-4">
+                      Dice pocas palabras, no arma frases, le cuesta seguir
+                      instrucciones o el colegio sugiere evaluación.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="px-6 py-4 font-medium text-gray-900">
+                      Habla y pronunciación
+                    </td>
+                    <td className="px-6 py-4">
+                      Sonidos alterados, patrones fonológicos, inteligibilidad,{" "}
+                      <Link
+                        href="/glosario/praxias-orofaciales"
+                        className="font-medium text-rose-600 underline"
+                      >
+                        praxias orofaciales
+                      </Link>{" "}
+                      y fluidez.
+                    </td>
+                    <td className="px-6 py-4">
+                      Omite o cambia sonidos (como la r o la s), cuesta
+                      entenderle fuera de casa o persisten errores tras los 5
+                      años.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div className="rounded-2xl border border-rose-100 bg-rose-50/60 p-6 sm:p-8">
+              <h3 className="mb-3 text-2xl font-bold text-gray-900">
+                Test de lenguaje estandarizados en Chile (PIE y escuelas de lenguaje)
+              </h3>
+              <p className="mb-4 text-gray-700">
+                Cuando el colegio, jardín infantil o pediatra pide una evaluación
+                formal, aplicamos pruebas objetivas con puntajes comparados por
+                rango de edad en Chile:
+              </p>
+              <ul className="mb-5 space-y-2 text-gray-700">
+                <li>
+                  <strong>Test TEPROSIF-R:</strong> mide los procesos fonológicos
+                  (cómo organiza y simplifica los sonidos al hablar).
+                </li>
+                <li>
+                  <strong>Test TECAL:</strong> evalúa la comprensión del
+                  vocabulario y la gramática (cuánto entiende).
+                </li>
+                <li>
+                  <strong>Test STSG (Screening Test of Spanish Grammar):</strong>{" "}
+                  analiza la sintaxis comprensiva y expresiva (cómo forma las
+                  oraciones).
+                </li>
+              </ul>
+              <p className="text-sm text-gray-700">
+                El informe posterior documenta resultados y apoyos sugeridos para
+                colegio, ingreso al Programa de Integración Escolar o postulación
+                a escuela de lenguaje. Más detalles en{" "}
                 <Link
-                  href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
-                  className="block rounded-xl border border-rose-100 bg-rose-50/50 p-5 transition hover:border-rose-300"
+                  href="/servicios/informe-fonoaudiologico-pie-chillan"
+                  className="font-semibold text-rose-700 underline"
                 >
-                  <h3 className="font-semibold text-gray-900">
-                    Evaluación del lenguaje infantil
-                  </h3>
-                  <p className="mt-2 text-sm text-gray-600">
-                    Vocabulario, comprensión, frases y uso del lenguaje.
-                  </p>
+                  informe fonoaudiológico para PIE en Chillán
                 </Link>
-              </li>
-              <li>
-                <Link
-                  href="/servicios/evaluacion-del-habla-infantil-chillan"
-                  className="block rounded-xl border border-rose-100 bg-rose-50/50 p-5 transition hover:border-rose-300"
-                >
-                  <h3 className="font-semibold text-gray-900">
-                    Evaluación del habla infantil
-                  </h3>
-                  <p className="mt-2 text-sm text-gray-600">
-                    Pronunciación, articulación y claridad del habla.
-                  </p>
-                </Link>
-              </li>
-            </ul>
+                .
+              </p>
+            </div>
+
             <p className="mt-6 text-center text-sm text-gray-600">
               <Link
                 href="/recursos/primera-evaluacion-fonoaudiologica-infantil"
@@ -533,6 +626,52 @@ export default function EvaluacionFonoaudiologicaPage() {
                   alerta. No existe una edad mínima estricta: si la familia o el
                   pediatra tienen dudas sobre el desarrollo comunicativo,
                   conviene consultar sin esperar.
+                </p>
+              </details>
+
+              <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
+                  <span>¿Qué test de lenguaje se aplican en Chillán?</span>
+                  <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
+                    ▼
+                  </span>
+                </summary>
+                <p className="mt-4 text-gray-600">
+                  Según edad y motivo de consulta: TEPROSIF-R (fonología), TECAL
+                  (comprensión y vocabulario) y STSG (gramática). Los puntajes se
+                  comparan con rangos etarios chilenos y el informe es válido
+                  para PIE y escuelas de lenguaje.
+                </p>
+              </details>
+
+              <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
+                  <span>¿Cómo sé si mi hijo necesita evaluación de lenguaje o de habla?</span>
+                  <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
+                    ▼
+                  </span>
+                </summary>
+                <p className="mt-4 text-gray-600">
+                  El lenguaje abarca vocabulario, frases, comprensión y relato;
+                  el habla se enfoca en cómo suena y se entiende la
+                  pronunciación (sonidos, patrones fonológicos, praxias
+                  orofaciales y fluidez). En la evaluación presencial en Chillán
+                  revisamos el foco que tu hijo necesita, o ambos si corresponde.
+                </p>
+              </details>
+
+              <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
+                  <span>¿Sirve para sospecha de TEL, dislalia o retraso del lenguaje?</span>
+                  <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
+                    ▼
+                  </span>
+                </summary>
+                <p className="mt-4 text-gray-600">
+                  Sí. La evaluación aclara si se trata de un retraso del lenguaje,
+                  un trastorno específico del lenguaje (TEL/TDL), dislalia,
+                  trastorno fonológico u otro perfil, y define si conviene iniciar
+                  terapia.
                 </p>
               </details>
             </div>

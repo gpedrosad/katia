@@ -13,8 +13,12 @@ export const metadata = guiaMetadata({
   description: DESCRIPTION,
   keywords: [
     "habla en casa y no en el jardín",
+    "no habla en el jardín",
+    "habla en casa y no en el colegio",
     "niño callado en el colegio",
+    "niño callado en la sala",
     "no habla en la sala",
+    "evita hablar",
   ],
 });
 
@@ -31,9 +35,10 @@ export default function HablaEnCasaCallaPage() {
       whatsappMessage="Hola, mi hijo habla en casa y en el jardín casi no habla. Quiero una orientación en Chillán"
       ctaLabel="Consultar el contraste"
       related={[
-        { href: "/tartamudez/no-quiere-hablar-en-el-jardin", label: "No quiere hablar en el jardín" },
         { href: "/preguntas/el-jardin-me-derivo-a-fonoaudiologia", label: "Si el jardín te derivó" },
         { href: "/guias-padres/que-contarle-a-la-educadora", label: "Qué contarle a la educadora" },
+        { href: "/sintomas/nino-tartamudea-chillan", label: "Si además se traba" },
+        { href: "/tartamudez", label: "Guías de tartamudez" },
         { href: "/fonoaudiologa-ninos-chillan", label: "Fonoaudióloga en Chillán" },
       ]}
       tambien={[
@@ -52,6 +57,21 @@ export default function HablaEnCasaCallaPage() {
           answer:
             "Exhibirlo suele cerrarlo más. Mejor baja la audiencia y observa si aparece el habla cuando el grupo es chico. No es un entrenamiento.",
         },
+        {
+          question: "¿Si habla en casa, el jardín está exagerando?",
+          answer:
+            "No necesariamente. Hay niños que hablan con la familia y se quedan en silencio con el grupo. Eso merece una conversación con la educadora y, si se mantiene o viene con trabas, una evaluación. No es un diagnóstico por sí solo.",
+        },
+        {
+          question: "¿Le exijo que salude al llegar?",
+          answer:
+            "Forzar el saludo delante de todos suele cerrarlo más. Puedes saludar tú, quedarte un minuto y dejar que entre al juego. El habla puede aparecer cuando baja la audiencia.",
+        },
+        {
+          question: "¿Esto es tartamudez?",
+          answer:
+            "Callarse no es lo mismo que trabarse. Si además hay repeticiones o bloqueos, revisa la guía de tartamudez en Chillán. Si solo hay silencio en el jardín y un habla suelta en casa, cuéntalo así en la evaluación, sin adelantar el nombre.",
+        },
       ]}
     >
       <h2>Dos columnas, no una etiqueta</h2>
@@ -61,17 +81,32 @@ export default function HablaEnCasaCallaPage() {
         usa gestos, desde cuándo. Esa tabla casera vale más que buscar el
         nombre del cuadro en internet.
       </p>
+      <h2>Qué preguntarle a la educadora</h2>
+      <ul>
+        <li>¿Habla con algún compañero o con ningún adulto?</li>
+        <li>¿Pide con gestos, o no pide?</li>
+        <li>¿Se traba cuando intenta, o directamente no intenta?</li>
+        <li>¿Desde cuándo lo observa?</li>
+      </ul>
       <p>
-        La guía{" "}
-        <Link href="/tartamudez/no-quiere-hablar-en-el-jardin">
-          no quiere hablar en el jardín
-        </Link>{" "}
-        baja esto a lo que puedes preguntarle a la educadora. Si vas a
-        escribirle, usa{" "}
+        Si vas a escribirle o pedir reunión, usa{" "}
         <Link href="/guias-padres/que-contarle-a-la-educadora">
           qué contarle a la educadora
         </Link>
-        : ejemplos, no una etiqueta.
+        : ejemplos concretos, no una etiqueta.
+      </p>
+      <h2>Si además se traba</h2>
+      <p>
+        Si junto con el silencio en el jardín aparecen repeticiones o bloqueos,
+        ahí sí cruza con fluidez. No lo obligues a «practicar» delante del
+        grupo. Lee{" "}
+        <Link href="/tartamudez/que-hacer-cuando-se-traba">
+          qué hacer cuando se traba
+        </Link>{" "}
+        y, para la hora en Chillán,{" "}
+        <Link href="/sintomas/nino-tartamudea-chillan">niño tartamudea</Link>.
+        Llega con lo que dijo la educadora y con un ejemplo de cómo habla en
+        la cocina.
       </p>
       <h2>Cuándo no lo dejes solo en «es tímido»</h2>
       <p>

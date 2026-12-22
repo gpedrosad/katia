@@ -188,10 +188,6 @@ export default function LectoescrituraPage() {
                       Definición de dislexia
                     </Link>
                     {" · "}
-                    <Link href="/chillan/lectoescritura" className="font-semibold text-rose-700 underline">
-                      Base en el lenguaje oral
-                    </Link>
-                    {" · "}
                     <Link href="/lectoescritura" className="font-semibold text-rose-700 underline">
                       Guías de lectoescritura para padres
                     </Link>
@@ -447,13 +443,13 @@ export default function LectoescrituraPage() {
                   Terapia de lenguaje infantil
                 </p>
               </a>
-              <a
-                href="/servicios/tel-trastorno-especifico-lenguaje"
+              <Link
+                href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan"
                 className="rounded-xl border border-gray-200 p-4 text-center transition-colors hover:border-rose-300 hover:bg-rose-50"
               >
                 <span className="text-2xl">💬</span>
                 <p className="mt-2 font-medium text-gray-900">TEL</p>
-              </a>
+              </Link>
               <a
                 href="/servicios/evaluacion-fonoaudiologica"
                 className="rounded-xl border border-gray-200 p-4 text-center transition-colors hover:border-rose-300 hover:bg-rose-50"

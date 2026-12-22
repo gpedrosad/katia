@@ -484,13 +484,13 @@ export default function TEAPage() {
                   TEA y comunicación en Chillán
                 </p>
               </Link>
-              <a
-                href="/servicios/tel-trastorno-especifico-lenguaje"
+              <Link
+                href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan"
                 className="rounded-xl border border-gray-200 bg-white p-4 text-center transition-colors hover:border-rose-300"
               >
                 <span className="text-2xl">💬</span>
                 <p className="mt-2 font-medium text-gray-900">TEL</p>
-              </a>
+              </Link>
               <a
                 href="/servicios/terapia-lenguaje-infantil"
                 className="rounded-xl border border-gray-200 bg-white p-4 text-center transition-colors hover:border-rose-300"

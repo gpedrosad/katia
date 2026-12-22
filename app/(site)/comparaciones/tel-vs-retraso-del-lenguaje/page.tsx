@@ -74,7 +74,7 @@ const faqs: TelFaq[] = [
     question: "¿Qué es el TDL?",
     acceptedAnswer:
       "El TDL (trastorno del desarrollo del lenguaje) es un trastorno del neurodesarrollo con dificultades persistentes para comprender y/o expresarse con el lenguaje, sin una causa evidente como pérdida auditiva o discapacidad intelectual. Es el nombre actual de lo que muchos informes en Chile llaman TEL.",
-    link: { href: "/glosario/tdl", label: "Qué es el TDL" },
+    link: { href: "/glosario/tel", label: "Qué es el TEL (TDL)" },
   },
   {
     question: "¿Cuál es la diferencia entre retraso y trastorno del lenguaje?",
@@ -226,15 +226,11 @@ export default function TelVsRetrasoLenguajePage() {
                 es un desarrollo más lento, que a veces avanza con estimulación.
                 El{" "}
                 <Link href="/glosario/tel" className="font-semibold text-rose-600">
-                  TEL
-                </Link>
-                , también llamado{" "}
-                <Link href="/glosario/tdl" className="font-semibold text-rose-600">
-                  TDL
+                  TEL (TDL)
                 </Link>
                 , es un perfil que persiste al comprender o armar frases. La{" "}
                 <Link
-                  href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
+                  href="/servicios/evaluacion-fonoaudiologica"
                   className="font-semibold text-rose-600"
                 >
                   evaluación en Chillán
@@ -260,11 +256,7 @@ export default function TelVsRetrasoLenguajePage() {
                 buscó unificar la terminología entre países. El detalle de cada término
                 está en{" "}
                 <Link href="/glosario/tel" className="font-semibold text-rose-600">
-                  qué es el TEL
-                </Link>{" "}
-                y{" "}
-                <Link href="/glosario/tdl" className="font-semibold text-rose-600">
-                  qué es el TDL
+                  qué es el TEL (TDL)
                 </Link>
                 .
               </p>
@@ -397,10 +389,10 @@ export default function TelVsRetrasoLenguajePage() {
                 <li>
                   La{" "}
                   <Link
-                    href="/servicios/test-de-lenguaje-infantil-chillan"
+                    href="/servicios/evaluacion-fonoaudiologica"
                     className="font-semibold text-rose-600"
                   >
-                    evaluación de lenguaje infantil
+                    evaluación fonoaudiológica infantil
                   </Link>{" "}
                   y la{" "}
                   <Link
@@ -438,7 +430,6 @@ export default function TelVsRetrasoLenguajePage() {
               <h2>Enlaces útiles</h2>
               <p>
                 Más información en{" "}
-                <Link href="/chillan/tel">TEL en Chillán</Link>,{" "}
                 <Link href="/chillan/retraso-del-lenguaje">
                   retraso del lenguaje en Chillán
                 </Link>
@@ -452,14 +443,14 @@ export default function TelVsRetrasoLenguajePage() {
                 </Link>{" "}
                 y tratamientos{" "}
                 <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
-                  TEL
+                  TEL en Chillán
                 </Link>{" "}
                 y{" "}
                 <Link href="/tratamientos/retraso-del-lenguaje-chillan">
                   retraso del lenguaje
                 </Link>
-                . El nombre actual del TEL está en{" "}
-                <Link href="/glosario/tdl">qué es el TDL</Link> y el nombre
+                . La definición del TEL/TDL está en{" "}
+                <Link href="/glosario/tel">qué es el TEL (TDL)</Link> y el nombre
                 antiguo en <Link href="/glosario/disfasia">qué es la disfasia</Link>
                 . Las edades están en las{" "}
                 <Link href="/recursos/senales-de-alerta-del-lenguaje-y-habla">

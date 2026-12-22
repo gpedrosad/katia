@@ -38,12 +38,8 @@ export default function ElTelSeCuraPage() {
       ctaLabel="Agendar la evaluación por WhatsApp"
       related={[
         {
-          href: "/servicios/tel-trastorno-especifico-lenguaje",
-          label: "TEL: diagnóstico y tratamiento",
-        },
-        {
           href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
-          label: "Tratamiento TEL en Chillán",
+          label: "Tratamiento del TEL en Chillán",
         },
         {
           href: "/comparaciones/tel-vs-retraso-del-lenguaje",
@@ -119,8 +115,8 @@ export default function ElTelSeCuraPage() {
           TEL y retraso del lenguaje
         </Link>
         . El marco del tratamiento, en{" "}
-        <Link href="/servicios/tel-trastorno-especifico-lenguaje">
-          diagnóstico y tratamiento del TEL
+        <Link href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan">
+          diagnóstico y tratamiento del TEL en Chillán
         </Link>
         .
       </p>
@@ -185,10 +181,9 @@ export default function ElTelSeCuraPage() {
       <p>
         TEL y TDL nombran la misma condición. TEL es el nombre que muchos
         colegios y familias todavía usan. TDL (trastorno del desarrollo del
-        lenguaje) es el término más usado ahora. La definición breve de cada
-        uno está en el glosario:{" "}
-        <Link href="/glosario/tel">qué es el TEL</Link> y{" "}
-        <Link href="/glosario/tdl">qué es el TDL</Link>.
+        lenguaje) es el término más usado ahora. La definición breve está en el
+        glosario:{" "}
+        <Link href="/glosario/tel">qué es el TEL (TDL)</Link>.
       </p>
 
       <h2>Cuánto dura la terapia</h2>

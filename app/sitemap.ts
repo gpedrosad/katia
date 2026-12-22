@@ -22,6 +22,16 @@ const REDIRECT_PATHS = new Set([
   "/servicios/informe-fonoaudiol%C3%B3gico-pie-chillan",
   "/voz-online",
   "/tratamientos",
+  "/chillan/dislalia",
+  "/glosario/tdl",
+  "/chillan/tel",
+  "/servicios/tel-trastorno-especifico-lenguaje",
+  "/servicios/evaluacion-del-lenguaje-infantil-chillan",
+  "/servicios/evaluacion-del-habla-infantil-chillan",
+  "/servicios/test-de-lenguaje-infantil-chillan",
+  "/chillan/lectoescritura",
+  "/sintomas/mi-hijo-no-comprende-chillan",
+  "/tartamudez/no-quiere-hablar-en-el-jardin",
 ]);
 
 /** Prefijos que no se indexan aunque falte el noindex en el archivo. */

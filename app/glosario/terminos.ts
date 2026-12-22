@@ -34,7 +34,6 @@ export const STATIC_GLOSSARY_SLUGS = [
   "tel",
   "retraso-del-habla",
   "logopeda",
-  "tdl",
 ] as const;
 
 export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
@@ -89,8 +88,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
       },
     ],
     relatedSlugs: ["trastorno-fonologico", "praxias-orofaciales"],
-    chillanSlug: "dislalia",
-    servicioHref: "/servicios/trastornos-del-habla",
+    servicioHref: "/tratamientos/dislalia-infantil-chillan",
     whatsappText: "Hola, quiero consultar por dislalia",
     sourceUrl:
       "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/",
@@ -147,8 +145,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
       },
     ],
     relatedSlugs: ["disfasia", "retraso-del-lenguaje"],
-    chillanSlug: "tel",
-    servicioHref: "/servicios/tel-trastorno-especifico-lenguaje",
+    servicioHref: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
     whatsappText: "Hola, quiero consultar por TEL",
     sourceUrl:
       "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
@@ -270,8 +267,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
         label: "la diferencia entre dislalia y trastorno fonológico",
       },
       {
-        href: "/servicios/evaluacion-del-habla-infantil-chillan",
-        label: "la evaluación del habla infantil",
+        href: "/servicios/evaluacion-fonoaudiologica",
+        label: "la evaluación fonoaudiológica infantil",
       },
       {
         href: "/recursos/senales-de-alerta-del-lenguaje-y-habla",
@@ -337,7 +334,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
           "Evalúa comprensión y expresión, identifica áreas afectadas y diseña un plan de intervención con objetivos claros para la familia y, si corresponde, el colegio.",
       },
     ],
-    relatedSlugs: ["tel", "tdl"],
+    relatedSlugs: ["tel"],
     seeAlso: [
       {
         href: "/comparaciones/tel-vs-retraso-del-lenguaje",
@@ -426,7 +423,6 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
         label: "el contacto de la fonoaudióloga en Chillán",
       },
     ],
-    chillanSlug: "lectoescritura",
     servicioHref: "/servicios/dificultades-lectoescritura",
     whatsappText: "Hola, quiero consultar por conciencia fonológica",
     sourceUrl:
@@ -485,7 +481,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
           "Sí. El tratamiento es fonoaudiológico, prolongado e individualizado, con coordinación familiar y escolar.",
       },
     ],
-    relatedSlugs: ["tel", "tdl", "retraso-del-lenguaje"],
+    relatedSlugs: ["tel", "retraso-del-lenguaje"],
     seeAlso: [
       {
         href: "/comparaciones/tel-vs-retraso-del-lenguaje",
@@ -496,8 +492,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
         label: "el contacto de la fonoaudióloga en Chillán",
       },
     ],
-    chillanSlug: "tel",
-    servicioHref: "/servicios/tel-trastorno-especifico-lenguaje",
+    servicioHref: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan",
     whatsappText: "Hola, quiero consultar por disfasia o TEL",
     sourceUrl:
       "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
@@ -558,8 +553,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     relatedSlugs: ["apraxia-del-habla", "praxias-orofaciales"],
     seeAlso: [
       {
-        href: "/servicios/evaluacion-del-habla-infantil-chillan",
-        label: "la evaluación del habla infantil",
+        href: "/servicios/evaluacion-fonoaudiologica",
+        label: "la evaluación fonoaudiológica infantil",
       },
       {
         href: "/contacto-fonoaudiologa-chillan",
@@ -826,8 +821,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     relatedSlugs: ["dislalia", "apraxia-del-habla", "disartria"],
     seeAlso: [
       {
-        href: "/servicios/evaluacion-del-habla-infantil-chillan",
-        label: "la evaluación del habla infantil",
+        href: "/servicios/evaluacion-fonoaudiologica",
+        label: "la evaluación fonoaudiológica infantil",
       },
       {
         href: "/contacto-fonoaudiologa-chillan",
@@ -836,47 +831,6 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     ],
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por terapia del habla",
-  },
-  {
-    slug: "tdl",
-    term: "TDL (trastorno del desarrollo del lenguaje)",
-    shortDescription:
-      "Nombre actual del TEL: dificultades persistentes del lenguaje.",
-    category: "Trastornos del lenguaje",
-    metaTitle: "¿Qué es el TDL? | Trastorno del desarrollo del lenguaje",
-    metaDescription:
-      "Qué es el TDL (trastorno del desarrollo del lenguaje): el nombre actual del TEL. Señales y diferencia con el retraso del lenguaje.",
-    keywords: [
-      "qué es TDL",
-      "trastorno del desarrollo del lenguaje",
-      "TDL niños",
-      "TEL y TDL",
-    ],
-    headline: "¿Qué es el TDL (trastorno del desarrollo del lenguaje)?",
-    subtitle:
-      "El nombre actual del TEL: dificultades persistentes para comprender o usar el lenguaje.",
-    definitionParagraphs: [
-      "El TDL (trastorno del desarrollo del lenguaje) es la denominación actual de lo que antes se llamaba TEL. Describe dificultades persistentes para comprender o usar el lenguaje oral que no se explican por pérdida auditiva, discapacidad intelectual u otro daño neurológico.",
-    ],
-    commonSigns: [
-      "A los 3 años dice muy pocas palabras y no arma frases",
-      "Vocabulario muy limitado para la edad",
-      "Le cuesta seguir instrucciones simples",
-    ],
-    whenToConsult: [
-      "Si a los 3 años no arma frases",
-      "Si el colegio reporta dificultades de comprensión o expresión",
-    ],
-    faqs: [
-      {
-        question: "¿Qué significa TDL?",
-        answer:
-          "TDL es el trastorno del desarrollo del lenguaje. Es el término actual para lo que antes se llamaba TEL.",
-      },
-    ],
-    relatedSlugs: ["tel", "disfasia", "retraso-del-lenguaje"],
-    whatsappText:
-      "Hola, quiero consultar por TDL (trastorno del desarrollo del lenguaje) en mi hijo",
   },
   {
     slug: "logopeda",

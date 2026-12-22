@@ -85,8 +85,8 @@ export default function SeTrabaAlLeerPage() {
           label: "Qué hacer cuando se traba",
         },
         {
-          href: "/tartamudez/no-quiere-hablar-en-el-jardin",
-          label: "No quiere hablar en el jardín",
+          href: "/preguntas/habla-en-casa-y-calla-en-el-jardin",
+          label: "Habla en casa y calla en el jardín",
         },
         {
           href: "/tartamudez/empezo-a-tartamudear-de-repente",
@@ -107,8 +107,8 @@ export default function SeTrabaAlLeerPage() {
     >
       <h2>No es la guía del jardín</h2>
       <p>
-        <Link href="/tartamudez/no-quiere-hablar-en-el-jardin">
-          No quiere hablar en el jardín
+        <Link href="/preguntas/habla-en-casa-y-calla-en-el-jardin">
+          Habla en casa y en el jardín se calla
         </Link>{" "}
         es otra escena: en la sala casi no habla, y la duda es timidez,
         cansancio o evitación. Aquí el niño sí habla. El tropiezo sale cuando

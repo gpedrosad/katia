@@ -251,22 +251,9 @@ export default function RetrasoHablaVsRetrasoLenguajePage() {
                 >
                   evaluación fonoaudiológica completa
                 </Link>{" "}
-                orienta el diagnóstico diferencial. Según el perfil,
-                conviene profundizar con la{" "}
-                <Link
-                  href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
-                  className="font-semibold text-rose-600"
-                >
-                  evaluación del lenguaje infantil
-                </Link>{" "}
-                o la{" "}
-                <Link
-                  href="/servicios/evaluacion-del-habla-infantil-chillan"
-                  className="font-semibold text-rose-600"
-                >
-                  evaluación del habla infantil
-                </Link>
-                . Las señales locales están en{" "}
+                orienta el diagnóstico diferencial, revisando tanto el lenguaje
+                (vocabulario, comprensión y frases) como el habla (sonidos,
+                fonología e inteligibilidad). Las señales locales están en{" "}
                 <Link
                   href="/chillan/retraso-del-habla"
                   className="font-semibold text-rose-600"

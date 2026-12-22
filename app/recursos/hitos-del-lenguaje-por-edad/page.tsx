@@ -216,10 +216,10 @@ export default function HitosDelLenguajePorEdadPage() {
                 </li>
                 <li>
                   <Link
-                    href="/servicios/evaluacion-del-lenguaje-infantil-chillan"
+                    href="/servicios/evaluacion-fonoaudiologica"
                     className="font-medium text-rose-600 underline"
                   >
-                    Evaluación del lenguaje
+                    Evaluación fonoaudiológica
                   </Link>
                 </li>
                 <li>

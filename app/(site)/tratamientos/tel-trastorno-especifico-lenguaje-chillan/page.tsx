@@ -17,13 +17,80 @@ export const metadata = buildPageMetadata({
   keywords: [
     "tratamiento del TEL en Chillán",
     "tratamiento TEL Chillán",
+    "TEL y TDL Chillán",
+    "trastorno específico del lenguaje",
+    "trastorno del desarrollo del lenguaje",
+    "TDL",
     "tel diagnostico",
+    "evaluación TEL",
     "TEL niños Chillán",
     "terapia de lenguaje TEL",
     "escuela de lenguaje",
     "fonoaudióloga TEL Chillán",
   ],
 });
+
+const telTypes = [
+  {
+    type: "TEL Expresivo",
+    description: "Dificultad principalmente para expresarse",
+    signs: [
+      "Vocabulario limitado para su edad",
+      "Oraciones cortas o mal estructuradas",
+      "Dificultad para contar experiencias",
+      "Comprensión relativamente mejor que expresión",
+    ],
+  },
+  {
+    type: "TEL Mixto",
+    description: "Dificultad tanto para expresarse como para comprender",
+    signs: [
+      "Problemas de vocabulario y comprensión",
+      "Dificultad para seguir instrucciones complejas",
+      "Respuestas inapropiadas a preguntas",
+      "Mayor impacto en el aprendizaje escolar",
+    ],
+  },
+];
+
+const workAreas = [
+  {
+    icon: "🔍",
+    title: "Evaluación exhaustiva",
+    description:
+      "Identificamos el perfil específico del niño: qué áreas están más afectadas y cuáles son sus fortalezas.",
+  },
+  {
+    icon: "📚",
+    title: "Trabajo en vocabulario",
+    description:
+      "Ampliamos su vocabulario con estrategias específicas y múltiples exposiciones a nuevas palabras.",
+  },
+  {
+    icon: "🗣️",
+    title: "Estructura del lenguaje",
+    description:
+      "Enseñamos a construir oraciones más complejas y a organizar ideas para expresarse mejor.",
+  },
+  {
+    icon: "👂",
+    title: "Comprensión",
+    description:
+      "Trabajamos la comprensión de instrucciones, textos y conceptos abstractos.",
+  },
+  {
+    icon: "🏫",
+    title: "Apoyo escolar",
+    description:
+      "Coordinamos con el colegio y damos orientaciones para que los profesores apoyen al niño.",
+  },
+  {
+    icon: "👨‍👩‍👧",
+    title: "Trabajo familiar",
+    description:
+      "Te enseñamos estrategias para estimular el lenguaje en la vida diaria de tu hijo.",
+  },
+];
 
 const signalsByAge = [
   { age: "2-3 años", concern: "Pocas palabras y dificultad para unir dos términos con sentido." },
@@ -60,6 +127,14 @@ const faqs = [
   {
     q: "¿Sirve el informe para el colegio?",
     a: "Sí. Elaboramos informes fonoaudiológicos que pueden aportar al proceso PIE o a las adaptaciones curriculares que requiera el niño.",
+  },
+  {
+    q: "¿El TEL afecta la inteligencia?",
+    a: "No. El TEL afecta específicamente el lenguaje, no la inteligencia general. De hecho, para diagnosticar TEL se requiere que el niño tenga inteligencia normal. Sin embargo, las dificultades de lenguaje pueden impactar el rendimiento académico.",
+  },
+  {
+    q: "¿Cómo se diferencia el TEL del retraso del lenguaje?",
+    a: "El retraso del lenguaje es temporal: el niño va más lento pero eventualmente alcanza a sus pares. El TEL (hoy también llamado TDL) es un trastorno persistente que requiere intervención especializada. Una evaluación profesional puede diferenciar entre ambos.",
   },
 ];
 
@@ -98,7 +173,7 @@ export default function TratamientoTELPage() {
               </p>
             </div>
             <p data-speakable className="mb-6 text-xl text-gray-600">
-              En consulta presencial armamos el plan según cómo tu hijo comprende y se expresa, y según la realidad escolar chilena. La definición breve del TEL está en el glosario; si la pregunta es si se cura, esa respuesta está en la página de servicio.
+              En consulta presencial en Chillán evaluamos, diagnosticamos y armamos el plan de terapia del TEL (también llamado TDL, trastorno del desarrollo del lenguaje) según cómo tu hijo comprende y se expresa, y según la realidad escolar chilena.
             </p>
             <WhatsAppCTA href={WHATSAPP_LINK} className="bg-purple-600 hover:bg-purple-700 ring-purple-300">Agendar evaluación TEL</WhatsAppCTA>
           </div>
@@ -125,10 +200,31 @@ export default function TratamientoTELPage() {
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
-            <h2 className="mb-6 text-3xl font-bold text-gray-900">Cómo es la terapia del TEL</h2>
+            <h2 className="mb-6 text-3xl font-bold text-gray-900">Cómo es la terapia del TEL (TDL)</h2>
             <p className="mb-6 text-lg text-gray-600">
-              Esto es lo que puedes esperar en la consulta de Chillán. Las frecuencias y plazos son los mismos que ya publicamos en el servicio de TEL: no son una promesa para un niño en particular.
+              En consulta presencial en Chillán partimos por una evaluación completa (~60 minutos) para identificar el perfil expresivo o mixto del niño y definir objetivos claros junto a la familia y el colegio.
             </p>
+            <div className="mb-8 space-y-4">
+              {telTypes.map((type) => (
+                <div
+                  key={type.type}
+                  className="rounded-2xl border border-purple-100 bg-purple-50/40 p-6"
+                >
+                  <h3 className="mb-1 text-xl font-semibold text-gray-900">
+                    {type.type}
+                  </h3>
+                  <p className="mb-3 text-gray-600">{type.description}</p>
+                  <ul className="grid gap-2 sm:grid-cols-2">
+                    {type.signs.map((sign) => (
+                      <li key={sign} className="flex items-start gap-2 text-sm text-gray-700">
+                        <span className="mt-0.5 text-purple-600">•</span>
+                        <span>{sign}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
             <ul className="space-y-4 text-gray-700">
               <li className="rounded-xl border border-purple-100 p-4">
                 <strong>Evaluación.</strong> Entrevista, observación y pruebas según la edad (TEPROSIF-R, TECAL o STSG).
@@ -164,7 +260,7 @@ export default function TratamientoTELPage() {
               . La definición breve está en el{" "}
               <Link href="/glosario/tel" className="font-semibold text-purple-700 underline">glosario de TEL</Link>
               . Si preguntas si el TEL se cura, la respuesta está en{" "}
-              <Link href="/servicios/tel-trastorno-especifico-lenguaje" className="font-semibold text-purple-700 underline">
+              <Link href="/preguntas/el-tel-se-cura" className="font-semibold text-purple-700 underline">
                 ¿el TEL se cura?
               </Link>
               . La diferencia con un retraso simple está en{" "}
@@ -179,8 +275,8 @@ export default function TratamientoTELPage() {
         <section className="bg-purple-50 px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center text-gray-600">
             <p>
-              Lee más en el <Link href="/glosario/tel" className="font-semibold text-purple-600 underline">glosario: qué es el TEL</Link>, revisa{" "}
-              <Link href="/chillan/tel" className="font-semibold text-purple-600 underline">TEL en Chillán</Link> y conoce la{" "}
+              Lee más en el <Link href="/glosario/tel" className="font-semibold text-purple-600 underline">glosario: qué es el TEL (TDL)</Link>, revisa{" "}
+              <Link href="/preguntas/como-se-diagnostica-el-tel" className="font-semibold text-purple-600 underline">cómo se diagnostica el TEL</Link> y conoce la{" "}
               <Link href="/servicios/terapia-lenguaje-infantil" className="font-semibold text-purple-600 underline">terapia de lenguaje infantil</Link>. La{" "}
               <Link href="/servicios/evaluacion-fonoaudiologica" className="font-semibold text-purple-600 underline">evaluación fonoaudiológica</Link> es el primer paso.
             </p>
@@ -189,7 +285,17 @@ export default function TratamientoTELPage() {
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
-            <h2 className="mb-10 text-center text-3xl font-bold">Beneficios del tratamiento</h2>
+            <h2 className="mb-10 text-center text-3xl font-bold">Cómo ayudamos a niños con TEL</h2>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {workAreas.map((area) => (
+                <div key={area.title} className="rounded-2xl bg-purple-50/40 p-6">
+                  <div className="mb-3 text-3xl">{area.icon}</div>
+                  <h3 className="mb-2 font-semibold text-gray-900">{area.title}</h3>
+                  <p className="text-sm text-gray-600">{area.description}</p>
+                </div>
+              ))}
+            </div>
+            <h2 className="mb-10 mt-16 text-center text-3xl font-bold">Beneficios del tratamiento</h2>
             <div className="grid gap-6 sm:grid-cols-2">
               {benefits.map((b) => (
                 <div key={b.title} className="flex gap-4 rounded-xl bg-gray-50 p-6">

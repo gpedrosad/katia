@@ -166,7 +166,7 @@ export default function EstimulacionTempranaPage() {
                 qué es el retraso del lenguaje
               </Link>
               . El nombre actual de ese trastorno persistente está en{" "}
-              <Link href="/glosario/tdl">qué es el TDL</Link>.
+              <Link href="/glosario/tel">qué es el TEL (TDL)</Link>.
             </p>
             <p>
               Para pedir hora, puedes{" "}
@@ -178,8 +178,8 @@ export default function EstimulacionTempranaPage() {
                 contacto en Chillán
               </Link>
               . Si además cuesta entenderle al pronunciar, la ruta es la{" "}
-              <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-                evaluación del habla infantil
+              <Link href="/servicios/evaluacion-fonoaudiologica">
+                evaluación fonoaudiológica infantil
               </Link>
               , no esta estimulación de 0 a 3 años.
             </p>

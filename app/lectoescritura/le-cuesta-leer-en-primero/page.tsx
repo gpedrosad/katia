@@ -51,8 +51,8 @@ export default function LeCuestaLeerPrimeroPage() {
       related={[
         { href: "/lectoescritura", label: "Guías de lectoescritura" },
         { href: "/preguntas/es-tarde-consultar-en-basica", label: "¿Es tarde consultar en básica?" },
-        { href: "/servicios/dificultades-lectoescritura", label: "Dificultades de lectoescritura" },
-        { href: "/chillan/lectoescritura", label: "Lectoescritura en Chillán" },
+        { href: "/servicios/dificultades-lectoescritura", label: "Dificultades de lectoescritura en Chillán" },
+        { href: "/chillan/dislexia", label: "Dislexia en Chillán" },
       ]}
       jsonLd={[
         articleJsonLd({

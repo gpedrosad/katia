@@ -145,16 +145,7 @@ export default function DislaliaPage() {
                   >
                     Tratamiento especializado de dislalia infantil en Chillán
                   </Link>{" "}
-                  <span className="text-gray-700">(página principal de tratamiento)</span>
-                </li>
-                <li className="text-base">
-                  <Link
-                    href="/chillan/dislalia"
-                    className="font-medium text-rose-600 underline hover:text-rose-700"
-                  >
-                    Señales de dislalia en Chillán
-                  </Link>{" "}
-                  <span className="text-sm text-gray-600">(cuándo llevar al fonoaudiólogo)</span>
+                  <span className="text-gray-700">(señales por edad, evaluación y terapia)</span>
                 </li>
                 <li className="text-base">
                   <Link
@@ -272,8 +263,7 @@ export default function DislaliaPage() {
                 <Link href="/tratamientos/dislalia-infantil-chillan">
                   tratamiento de dislalia infantil en Chillán
                 </Link>
-                . Las señales por edad en la comuna están en{" "}
-                <Link href="/chillan/dislalia">dislalia en Chillán</Link>.
+                , junto con las señales por edad y cuándo consultar.
               </p>
 
               <h2>Preguntas frecuentes</h2>
@@ -343,11 +333,11 @@ export default function DislaliaPage() {
                   </p>
                 </Link>
                 <Link
-                  href="/chillan/dislalia"
+                  href="/tratamientos/dislalia-infantil-chillan"
                   className="rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-rose-300"
                 >
                   <h3 className="font-semibold text-gray-900">
-                    Dislalia en Chillán
+                    Tratamiento de dislalia en Chillán
                   </h3>
                   <p className="text-sm text-gray-600">
                     Señales, evaluación y terapia presencial en Ñuble.

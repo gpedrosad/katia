@@ -161,8 +161,8 @@ export default function ErreALosCuatroPage() {
       </p>
       <p>
         Una{" "}
-        <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-          evaluación del habla en Chillán
+        <Link href="/servicios/evaluacion-fonoaudiologica">
+          evaluación fonoaudiológica en Chillán
         </Link>{" "}
         ordena si se trata de una{" "}
         <Link href="/dislalia">dislalia</Link> o de otra cosa. Si tu duda es

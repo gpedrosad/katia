@@ -165,10 +165,10 @@ export default function DislaliaVsTrastornoFonologicoPage() {
                 </Link>{" "}
                 es una regla que simplifica muchos sonidos a la vez, y la{" "}
                 <Link
-                  href="/servicios/evaluacion-del-habla-infantil-chillan"
+                  href="/servicios/evaluacion-fonoaudiologica"
                   className="font-semibold text-rose-600"
                 >
-                  evaluación del habla en Chillán
+                  evaluación fonoaudiológica en Chillán
                 </Link>{" "}
                 los separa.
               </p>
@@ -291,7 +291,6 @@ export default function DislaliaVsTrastornoFonologicoPage() {
               <h2>Enlaces útiles</h2>
               <p>
                 Profundiza en{" "}
-                <Link href="/chillan/dislalia">dislalia en Chillán</Link>,{" "}
                 <Link href="/chillan/trastorno-fonologico">
                   trastorno fonológico en Chillán
                 </Link>
@@ -301,15 +300,15 @@ export default function DislaliaVsTrastornoFonologicoPage() {
                 </Link>{" "}
                 y los tratamientos{" "}
                 <Link href="/tratamientos/dislalia-infantil-chillan">
-                  dislalia infantil
+                  dislalia infantil en Chillán
                 </Link>{" "}
                 y{" "}
                 <Link href="/tratamientos/trastorno-fonologico-chillan">
                   trastorno fonológico
                 </Link>
-                . Si quieres la evaluación de la pronunciación, está en la{" "}
-                <Link href="/servicios/evaluacion-del-habla-infantil-chillan">
-                  evaluación del habla infantil
+                . Si quieres evaluar la pronunciación, revisa la{" "}
+                <Link href="/servicios/evaluacion-fonoaudiologica">
+                  evaluación fonoaudiológica infantil
                 </Link>
                 . Si el habla suena débil o con esfuerzo y no es un sonido suelto,
                 mira{" "}

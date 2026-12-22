@@ -36,9 +36,9 @@ export const metadata = buildPageMetadata({
 const areas = [
   { title: "Retraso del lenguaje", desc: "Niños que hablan poco o arman frases cortas para su edad", href: "/tratamientos/retraso-del-lenguaje-chillan" },
   { title: "Retraso del habla", desc: "Dificultad para pronunciar o hacerse entender", href: "/tratamientos/retraso-del-habla-chillan" },
-  { title: "TEL / TDL", desc: "Trastorno específico del lenguaje sin causa aparente", href: "/chillan/tel" },
-  { title: "Dislalia y trastorno fonológico", desc: "Sonidos alterados o patrones fonológicos", href: "/chillan/dislalia" },
-  { title: "Lectoescritura", desc: "Dificultades para leer y escribir en edad escolar", href: "/chillan/lectoescritura" },
+  { title: "TEL / TDL", desc: "Trastorno específico del lenguaje sin causa aparente", href: "/tratamientos/tel-trastorno-especifico-lenguaje-chillan" },
+  { title: "Dislalia y trastorno fonológico", desc: "Sonidos alterados o patrones fonológicos", href: "/tratamientos/dislalia-infantil-chillan" },
+  { title: "Lectoescritura", desc: "Dificultades para leer y escribir en edad escolar", href: "/servicios/dificultades-lectoescritura" },
   { title: "Comunicación en TEA", desc: "Apoyo en comunicación funcional y habilidades sociales", href: "/chillan/tea-comunicacion" },
 ];
 
