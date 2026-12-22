@@ -91,7 +91,7 @@ const faqJsonLd = {
       name: "¿Todos los niños con TEA necesitan fonoaudióloga?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No todos, pero la mayoría se beneficia. Aproximadamente el 40% de los niños con TEA tiene retraso significativo del lenguaje, y muchos otros tienen dificultades en el uso social del lenguaje (pragmática) aunque hablen correctamente.",
+        text: "No todos, pero muchos se benefician. Algunos niños con TEA hablan poco o tienen un retraso del lenguaje, y otros tienen dificultades en el uso social del lenguaje (pragmática) aunque hablen correctamente.",
       },
     },
     {
@@ -182,8 +182,7 @@ export default function TEAPage() {
                     TEA en Chillán trabaja la comunicación de niños con
                     autismo: lenguaje funcional y uso social del lenguaje. Esta
                     página es el servicio. Las señales locales están en la guía
-                    de TEA y comunicación. Cerca del 40% tiene un retraso
-                    significativo del lenguaje.
+                    de TEA y comunicación.
                   </p>
                   <p className="mt-3 text-sm">
                     <Link
@@ -350,10 +349,10 @@ export default function TEAPage() {
                   </span>
                 </summary>
                 <p className="mt-4 text-gray-600">
-                  No todos, pero la mayoría se beneficia. Aproximadamente el 40%
-                  de los niños con TEA tiene retraso significativo del lenguaje,
-                  y muchos otros tienen dificultades en el uso social del
-                  lenguaje (pragmática) aunque hablen correctamente.
+                  No todos, pero muchos se benefician. Algunos niños con TEA
+                  hablan poco o tienen un retraso del lenguaje, y otros tienen
+                  dificultades en el uso social del lenguaje (pragmática)
+                  aunque hablen correctamente.
                 </p>
               </details>
 

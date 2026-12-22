@@ -1,13 +1,12 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
   path: "/voz-online/tratamiento-disfonia-online",
-  title: "Tratamiento Disfonía Online Chile | ¿Ronquera persistente?",
+  title: "Tratamiento disfonía online Chile | ¿Ronquera persistente?",
   description:
     "Tratamiento de disfonía online para todo Chile: voz ronca, áspera o tensa que persiste. Rehabilitación vocal 100% por videollamada. Agenda evaluación hoy.",
   keywords: [
@@ -137,22 +136,6 @@ export default function TratamientoDisfoniaPage() {
                 <strong>Disfonía por tensión muscular extrema (DTM):</strong> Cargas con un nivel de estrés y sobrecarga al hablar que provoca que tus cuerdas y la musculatura del cuello intenten suplir el trabajo. Produce un claro dolor y sensación de &quot;acogotamiento&quot;.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-rose-900 text-center mb-8">
-              Recuperaciones Vocales de Nuestros Pacientes
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Camila S., Abogada"
-                text="Llegué a un punto donde en las audiencias a los 10 minutos se me apagaba la voz por completo, una afonía que me daba pánico. Katia me evaluó por Zoom y me diagnosticó. Han pasado 3 meses y tras los ejercicios diarios hoy expongo con seguridad y proyección."
-              />
-              <TestimonialCard
-                name="Javier O., Locutor Radio"
-                text="Tenía una ronquera persistente que afectaba el sonido limpio que me exigen en cabina. Me enteré del plan de teleterapia. Fue increíblemente directo y profesional. Me entregó herramientas que hoy aplico instintivamente."
-              />
-            </div>
           </section>
 
           <section>

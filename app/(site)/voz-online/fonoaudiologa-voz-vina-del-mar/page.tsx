@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { buildVoiceCityServiceJsonLd } from "@/lib/local-business-schema";
@@ -21,7 +20,7 @@ const faqItems = [
 
 export const metadata = buildPageMetadata({
   path: "/voz-online/fonoaudiologa-voz-vina-del-mar",
-  title: "Fonoaudióloga experta en Voz en Viña del Mar | Vía Online",
+  title: "Fonoaudióloga experta en voz en Viña del Mar | Vía online",
   description:
     "El mejor tratamiento fonoaudiológico para problemas de voz ahora sin salir de Viña del Mar o Valparaíso. Nódulos y fatiga vocal rehabilitada remotamente.",
 });
@@ -110,22 +109,6 @@ export default function FonoaudiologaVozVinaDelMarPage() {
                 <strong>Apoyo a diagnósticos Otorrino:</strong> Tienes <Link href="/voz-online/nodulos-vocales-tratamiento-online" className="text-teal-600 font-bold border-b border-teal-300">nódulos vocales</Link> identificados. Aplicamos terapia para evitarlos conservadoramente sin quirófano.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-teal-900 text-center mb-8">
-              Tu voz recuperará su estabilidad original
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Karina V., Comerciante y Vendedora"
-                text="Con la humedad porteña y hablando todo el día, me dio un pólipo horrible. No me daban los tiempos. Mi doctor me aprobó usar a Katia como teleterapia y los ejercicios fueron salvadores de mi propia carrera de ventas."
-              />
-              <TestimonialCard
-                name="Julián E., Docente"
-                text="Mis alumnos de media me volvían loco y terminaba a puros chillidos. Katia me acomodó el plan de manejo desde Viña, sin necesidad de viajar a Santiago jamás."
-              />
-            </div>
           </section>
 
           <GeoFAQ

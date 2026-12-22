@@ -4,6 +4,10 @@ Formato: `YYYY-MM-DD | tema | hecho | acción/implicación`
 
 ---
 
+## 2026-12-21
+
+- SEO confianza | Se quitaron 22 testimonios de voz online sin origen en GBP y las promesas («cupos limitados», «diagnosticamos remotamente», «evitar pabellón», «garantizado»), junto con el «40 %» de TEA. La evaluación queda en «unos 60 min» en todo el sitio. `/interno/gsc` falla cerrado sin secreto. | No reintroducir testimonios sin fuente verificable. La meta del home del 01-12 es ganadora (CTR 2,03 %): no tocarla sin una medición nueva.
+
 ## 2026-12-04
 
 - Rendimiento | El baseline móvil desde el apex estimó ~790 ms por el 308 a www en home, pilar y Ads voz. Las tres canónicas responden 200 directo. | [Matriz de redirecciones](../../REPORTE-PERF-A11Y.md).

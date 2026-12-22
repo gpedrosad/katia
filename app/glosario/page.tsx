@@ -10,7 +10,7 @@ import { TrackedWhatsAppLink } from "@/app/_components/TrackedWhatsAppLink";
 
 export const metadata = buildPageMetadata({
   path: "/glosario",
-  title: "Glosario Fonoaudiológico | Términos de Lenguaje y Habla",
+  title: "Glosario fonoaudiológico | Términos de lenguaje y habla",
   description:
     "Glosario fonoaudiológico en español (Chile): dislalia, TEL/TDL, TEA y más. Definiciones claras para padres en Chillán, Ñuble.",
   keywords: [

@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { buildVoiceCityServiceJsonLd } from "@/lib/local-business-schema";
@@ -114,22 +113,6 @@ export default function FonoaudiologaVozAntofagastaPage() {
                 <strong>Flexibilidad frente a turnos y guardias:</strong> Coordinaremos horas funcionales desde Antofagasta para asegurar tu resguardo vital sin mover el auto de tu residencia.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-orange-900 text-center mb-8">
-              Respaldados por avances médicos sólidos
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Valentina R., Minera de turno"
-                text="Mis cuerdas no aguantaban un ciclo entero gritando por radio. Me pasaron del policlínico para allá. Encontré servicio fonoaudiológico desde la Tablet en mi pausa y me solucionó técnicas preciosas para no destruirme cada noche. Tremenda inversión en mí."
-              />
-              <TestimonialCard
-                name="Pascual Y., Coordinador"
-                text="Súper preciso. Antofagasta es un caos bajar al centro o a las clínicas. Hacer ejercicios de vibración labio y resonancia monitoreado frente al celular por Katia ahorra literalmente dinero, tensión y te sella ese desgaste."
-              />
-            </div>
           </section>
 
           <GeoFAQ

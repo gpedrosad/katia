@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
@@ -139,7 +138,7 @@ export default function RehabilitacionVocalProfesionalesPage() {
                 Recuperar Mi Voz Profesional
               </WhatsAppCTA>
               <p className="text-xs mt-3 text-indigo-700 font-bold opacity-80">
-                Garantizada total de anonimato y confidencialidad en profesionales expuestos.
+                Atención confidencial, como en toda consulta de salud.
               </p>
             </div>
           </section>
@@ -159,22 +158,6 @@ export default function RehabilitacionVocalProfesionalesPage() {
                 <strong>Cansancio Falso por Monotonía:</strong> Locutores que están forzando sus cuerdas por &quot;impostar&quot; tonos bajos artificiales dañinos.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-indigo-900 text-center mb-8">
-              Artistas que hoy brillan sin temor
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Ignacio C., Cantante de Eventos"
-                text="Los matrimonios y las trasnoches terminaron cobrando peaje. Mi quiebre de paso era un desastre, la voz se me hundía. Me daban pánico los coros altos. Con Katia empecé la re-educación. ¡Qué alivio! Las sesiones por videollamada son oro puro porque mi itinerario es caótico. Hoy canto libre de tensiones."
-              />
-              <TestimonialCard
-                name="Sonia T., Actriz de Teatro"
-                text="Hacer obras musicales y no tener aire en la tercera función me asustó. Llegué por recomendación. Sentir que retomas el control total de cada matiz no tiene precio. Jamás pensé que una fonoaudióloga online pudiera diagnosticar con semejante bisturí mis errores."
-              />
-            </div>
           </section>
 
           <p>

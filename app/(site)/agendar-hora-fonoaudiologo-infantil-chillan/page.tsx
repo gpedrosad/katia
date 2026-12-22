@@ -19,7 +19,7 @@ const faqItems = [
   {
     question: "¿Qué incluye la primera hora de fonoaudiología infantil?",
     answer:
-      "La primera cita es una evaluación: entrevista contigo, observación, pruebas adaptadas a la edad y una devolución preliminar. Suele durar entre 60 y 90 minutos. Después se elabora un informe fonoaudiológico con resultados y recomendaciones.",
+      "La primera cita es una evaluación: entrevista contigo, observación, pruebas adaptadas a la edad y una devolución preliminar. Dura unos 60 minutos. Después se elabora un informe fonoaudiológico con resultados y recomendaciones.",
   },
   {
     question: "¿Qué debo llevar a la primera consulta?",
@@ -102,8 +102,7 @@ export default function AgendarHoraPage() {
               fonoaudióloga infantil en Chillán, escríbeme por WhatsApp con la
               edad de tu hijo y el motivo. La primera cita es una evaluación:
               entrevista contigo, observación, pruebas adaptadas a la edad y
-              una devolución preliminar. Suele durar entre 60 y 90 minutos y
-              después se elabora un informe.
+              una devolución preliminar. Dura unos 60 minutos y después se elabora un informe.
             </p>
             <p className="mt-3 text-sm text-rose-800">
               <Link

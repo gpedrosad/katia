@@ -60,7 +60,7 @@ const faqs = [
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "¿Qué es el Retraso del Habla? | Signos y Tratamiento",
+  title: "¿Qué es el retraso del habla? | Signos y tratamiento",
   description:
     "Qué es el retraso del habla en niños, señales de alerta, diferencias con retraso del lenguaje y cuándo consultar a fonoaudióloga en Chillán.",
   keywords: [

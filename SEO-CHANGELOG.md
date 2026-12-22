@@ -2,6 +2,28 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-21 — Quick wins pendientes del informe `REPORTE-SEO-2026-12-09.md` (confianza, datos y limpieza)
+
+Contexto: QW1, QW2, QW4, QW5, QW6, QW8 y QW9 ya estaban en `main` (`eadfb21`, 2026-12-10) y verificados en producción el 2026-12-21. Esta pasada cierra lo que faltaba. No se tocó ningún H1, URL, canonical ni redirect.
+
+- **QW3 · Testimonios sin origen documentado:** se quitaron las 11 secciones con 22 `TestimonialCard` de `app/(site)/voz-online/*`. Ninguno aparecía en `lib/google-reviews.ts`. Se restauran desde git si Katia confirma que son reales y autorizados.
+- **QW3 · Promesas:**
+  - Fuera «Cupos limitados / mensuales» del hub, de nódulos y de Santiago.
+  - Santiago: «diagnosticamos remotamente» → «se trabajan por videollamada»; fuera «evitar pabellón».
+  - Nódulos: fuera «inmensa mayoría… sin pabellón»; ahora dice que la terapia vocal es la primera opción antes de la cirugía.
+  - Concepción: fuera «Monitoreo visual garantizado».
+  - Profesionales de la voz: fuera «Garantizada total de anonimato».
+  - FAQ de fatiga vocal: fuera «suele evitar cirugía».
+- **QW10 · «40 %» de TEA sin fuente:** eliminado de `app/chillan/[slug]/patologias.ts`, del override de la meta de `tea-comunicacion` y de `/servicios/tea-trastorno-espectro-autista` (FAQ visible y JSON-LD).
+- **QW10 · Duración de la evaluación:** en `/agendar-hora-fonoaudiologo-infantil-chillan`, «60 y 90 minutos» → «unos 60 minutos», como el resto del sitio (≈20 menciones y el schema). `pendiente:` que Katia confirme la duración real.
+- **QW10 · `public/llms.txt`:** la voz online deja de decir «todo Chile»; ahora dice «adultos, en español, desde Chile», como el hub.
+- **QW10 · Sentence case** en 10 titles: retraso del habla y apraxia (tratamientos), Temuco, Viña, disfonía online, el hub del glosario, glosario del retraso del habla, y los glosarios de dislalia, TEA y disartria. Solo cambian mayúsculas.
+- **QW10 · `/interno/gsc`:** `isGscDashboardAuthorized` (`lib/gsc.ts`) falla cerrado en producción si no hay `GSC_DASHBOARD_SECRET`. Antes respondía 200 a cualquiera.
+- **QW7 · Home no se tocó, a propósito:** la medición del 2026-12-15 dejó la meta del 01-12 como ganadora (0/411 → 6/295, CTR 2,03 %, «se mantiene»). El pilar ya se diferencia con su title del 2026-12-10.
+
+Validación: los 21 `.ts`/`.tsx` editados parsean con esbuild. No hay `node_modules` en el worktree, así que no se corrieron `tsc`, lint ni build.
+Post-deploy: URL Inspection de `/voz-online/fonoaudiologa-de-voz-online`, `/voz-online/nodulos-vocales-tratamiento-online`, `/servicios/tea-trastorno-espectro-autista` y `/chillan/tea-comunicacion`; comprobar que `/interno/gsc` muestre «Acceso restringido».
+
 ## 2026-12-21 — Lote CTR 2026-12-21: snippet de /preguntas/el-tel-se-cura
 
 ### `/preguntas/el-tel-se-cura`

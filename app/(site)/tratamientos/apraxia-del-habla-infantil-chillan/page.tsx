@@ -11,7 +11,7 @@ const WHATSAPP_LINK = whatsappUrl("Hola, sospecho apraxia del habla en mi hijo. 
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Tratamiento de Apraxia del Habla en Chillán",
+  title: "Tratamiento de apraxia del habla en Chillán",
   description:
     "Cómo es el tratamiento de la apraxia del habla infantil en Chillán: aprendizaje motor y práctica en casa. Las señales locales están en otra página.",
   keywords: [

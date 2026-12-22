@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { buildVoiceCityServiceJsonLd } from "@/lib/local-business-schema";
@@ -21,7 +20,7 @@ const faqItems = [
 
 export const metadata = buildPageMetadata({
   path: "/voz-online/fonoaudiologa-voz-temuco",
-  title: "Fonoaudióloga de Voz Online en Temuco | Disfonía y Nódulos",
+  title: "Fonoaudióloga de voz online en Temuco | Disfonía y nódulos",
   description:
     "¿Eres de Temuco y sientes molestia prolongada al hablar? Rehabilitación fonoaudiológica experta 100% online sin largos traslados médicos. Reserva tu cupo.",
 });
@@ -107,22 +106,6 @@ export default function FonoaudiologaVozTemucoPage() {
                 <strong>Terapia Vocal Remota Integral:</strong> Se te proporcionarán módulos precisos y evaluables sin excusas climáticas ni barreras para <Link href="/voz-online/fatiga-vocal-tratamiento-online" className="text-green-600 font-bold border-b border-green-300">quitar la fatiga vocal</Link>.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-green-900 text-center mb-8">
-              Agradecemos a pacientes locales
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Mónica S., Docente"
-                text="Entre el humo excesivo de la leña y gritarle a los octavos básicos desarrollé patologías en mis cuerdas que la Otorrino mandó a rehabilitar. Katia mediante su pc me observó mis vicios vocales. Jamás supe que se podía atender con este profesionalismo sin ir al centro."
-              />
-              <TestimonialCard
-                name="Bernardo L., Relacionador Público"
-                text="Mis cuerdas siempre al límite y mi disfonía era mensual. Fonoaudióloga recomendada en Temuco virtual. Hoy respiro en apoyo diafragmático por default. Increíblemente eficiente y amigable."
-              />
-            </div>
           </section>
 
           <GeoFAQ

@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { MEDICAL_BUSINESS_ID } from "@/lib/local-business-schema";
@@ -154,7 +153,6 @@ export default function FonoaudiologaVozOnlinePage() {
               <WhatsAppCTA message="Hola, siento que mi voz falla y necesito ayuda. Quiero agendar una evaluación online.">
                 Salvar mi Voz Hoy
               </WhatsAppCTA>
-              <p className="text-sm font-medium text-sky-700">🗓️ Agenda abierta. Cupos limitados para pacientes nuevos este mes.</p>
             </div>
           </header>
 
@@ -377,22 +375,6 @@ export default function FonoaudiologaVozOnlinePage() {
                 </Link>{" "}
                 también es online.
               </p>
-            </div>
-          </section>
-
-          <section className="my-16">
-            <h2 className="text-3xl font-bold text-center text-sky-900 mb-8">
-              Historias de pacientes reales
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="María José E., Docente"
-                text="Llegaba a mi casa llorando de dolor de garganta después de hacer clases. Creí que tendría que cambiar de profesión. Con un par de meses de terapia online aprendí a usar mi voz sin lastimarme. La teleterapia me salvó porque no tenía tiempo para ir a consultas."
-              />
-              <TestimonialCard
-                name="Roberto V., Jefe de Ventas"
-                text="Me diagnosticaron nódulos y me aterraba la cirugía pues vivo de mi voz. Gracias al tratamiento online pude rehabilitar mis cuerdas sin tener que operarme. Katia te guía en los ejercicios con muchísima claridad y cercanía."
-              />
             </div>
           </section>
 

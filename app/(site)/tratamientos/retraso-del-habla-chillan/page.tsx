@@ -14,7 +14,7 @@ const WHATSAPP_LINK = whatsappUrl(
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "Retraso del Habla Chillán | Niño no se le entiende al hablar",
+  title: "Retraso del habla Chillán | Niño no se le entiende al hablar",
   description:
     "Tratamiento del retraso del habla en Chillán: habla poco, se le entiende mal o articula con dificultad. Evaluación y terapia presencial.",
   keywords: [

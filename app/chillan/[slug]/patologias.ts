@@ -138,7 +138,7 @@ export const PATOLOGIAS = [
     titulo: "TEA y Comunicación en Chillán",
     subtitulo: "Apoyo fonoaudiológico para niños con autismo",
     descripcion:
-      "Aproximadamente el 40% de los niños con TEA tiene retraso significativo del lenguaje. Trabajamos comunicación funcional, pragmática y desarrollo del lenguaje. Evaluación y terapia en Chillán adaptada a cada niño.",
+      "Muchos niños con TEA necesitan apoyo en el lenguaje y en su uso social. Trabajamos comunicación funcional, pragmática y desarrollo del lenguaje. Evaluación y terapia en Chillán adaptada a cada niño.",
     senales: [
       "Poco o ningún lenguaje verbal",
       "Dificultad para usar el lenguaje en contexto social",

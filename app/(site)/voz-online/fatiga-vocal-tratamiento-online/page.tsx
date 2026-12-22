@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
@@ -33,7 +32,7 @@ const faqItems = [
   {
     question: "¿La fatiga vocal siempre termina en nódulos?",
     answer:
-      "No siempre, pero el mal uso crónico aumenta el riesgo de edema, disfonía y nódulos. Intervenir a tiempo suele evitar cirugía.",
+      "No siempre, pero el mal uso crónico aumenta el riesgo de edema, disfonía y nódulos. Consultar a tiempo permite trabajar la voz antes de que aparezca una lesión.",
   },
   {
     question: "¿Por qué se me cansa la voz al final del día?",
@@ -149,22 +148,6 @@ export default function FatigaVocalPage() {
                 <strong>Pérdida de volumen:</strong> Tu voz se &quot;esconde&quot; y ya nadie te logra escuchar en lugares con algo de ruido.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-orange-900 text-center mb-8">
-              Profesionales que recuperaron su vida vocal
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Sebastián F., Gerente Comercial"
-                text="Pasó de ser un problema del trabajo a afectar mi vida social. Llegaba mudo a mi casa porque no quería ni responderle a los niños por el cansancio en la garganta. La terapia con Katia por Zoom fue muy práctica. Me dio ejercicios cortos que podía hacer antes de entrar a mis reuniones."
-              />
-              <TestimonialCard
-                name="Lucía R., Emprendedora"
-                text="No entendía por qué me dolía tanto hablar hasta que Katia por la videollamada vio mi postura y patrón de respiración. Empezamos la rehabilitación y fue un cambio del cielo a la tierra. Ahora hablo horas y horas y mi voz ni se entera."
-              />
-            </div>
           </section>
 
           <section>

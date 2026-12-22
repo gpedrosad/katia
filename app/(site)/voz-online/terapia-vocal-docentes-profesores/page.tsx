@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
@@ -179,22 +178,6 @@ export default function TerapiaVocalDocentesPage() {
                 <strong>Dolor como agujas:</strong> Las últimas horas de la jornada las das apretando los dientes del dolor en la garganta al pronunciar vocales.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-emerald-900 text-center mb-8">
-              Profesores que se atienden por videollamada
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Teresa J., Profe Ed. Básica"
-                text="Mis niños absorben todo mi tiempo. Llegaba sin una gota de voz a casa. Me asusté mucho cuando me pasé todo el verano ronca. La Katia me atendió online por zoom los miércoles en la tarde. Me enseñó a proyectar mi voz desde el estómago. Fue mi salvación profesional total."
-              />
-              <TestimonialCard
-                name="Fabián H., Profe de Edu. Física"
-                text="Gritar en un gimnasio cerrado es la muerte para las cuerdas. Desarrollé nódulos, y tras operarme debía hacer la rehabilitación online obligatoria. Katia logró sacar mi voz como nunca antes en mi vida. Es un lujo atenderse desde la casa cansado."
-              />
-            </div>
           </section>
 
           <GeoFAQ

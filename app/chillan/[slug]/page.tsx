@@ -18,7 +18,7 @@ const DESCRIPTION_SUFFIX =
 const DESCRIPTION_OVERRIDES: Record<string, string> = {
   tel: "TEL en Chillán: señales, evaluación presencial y hacia dónde seguir (definición y tratamiento). Hub local. Agenda por WhatsApp.",
   "tea-comunicacion":
-    "Comunicación y lenguaje en niños con TEA en Chillán. Apoyo presencial. El 40% tiene retraso significativo del lenguaje. Agenda por WhatsApp.",
+    "Comunicación y lenguaje en niños con TEA en Chillán: comunicación funcional y uso social del lenguaje. Apoyo presencial. Agenda por WhatsApp.",
   "apraxia-del-habla":
     "Errores inconsistentes al hablar y esfuerzo visible: puede ser apraxia. Evaluación especializada en Chillán con plan claro. Agenda por WhatsApp.",
   dislalia:

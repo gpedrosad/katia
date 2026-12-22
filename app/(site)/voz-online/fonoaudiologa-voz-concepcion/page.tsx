@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { buildVoiceCityServiceJsonLd } from "@/lib/local-business-schema";
@@ -107,25 +106,9 @@ export default function FonoaudiologaVozConcepcionPage() {
                 <strong>Sin interrupción climática:</strong> Llueve a cántaros o hace viento intenso; tu rehabilitación vocal para los dolorosos nódulos no se detiene nunca.
               </li>
               <li>
-                <strong>Monitoreo visual garantizado:</strong> Uso mi especialización para enseñarte paso-a-paso la resonancia adecuada frente al lente de la cámara, sin margen de error.
+                <strong>Observación por video:</strong> frente a la cámara te enseño paso a paso la resonancia adecuada y corrijo en el momento.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-blue-900 text-center mb-8">
-              Tu voz volverá a vibrar sin dolor
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Eduardo M., Docente en UdeC"
-                text="Mis clases magistrales me estaban destrozando por completo la laringe. Pensé que online no iba a servir igual que ir al hospital regional. Katia me demostró lo contario en la primera cita evaluándome con un ojo clínico brutal. Rehabilitación total comprobada."
-              />
-              <TestimonialCard
-                name="Francisca P., Call Center"
-                text="Pasaba 8 horas enchufada respondiendo en San Pedro de la Paz y amanecía absolutamente afónica. El tratamiento virtual de Katia es sumamente profesional. Mi voz recuperó toda la energía."
-              />
-            </div>
           </section>
 
           <GeoFAQ

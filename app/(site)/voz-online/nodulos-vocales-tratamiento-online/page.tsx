@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { GeoFAQ } from "@/app/_components/GeoFAQ";
 import { buildPageMetadata } from "@/lib/seo";
@@ -98,7 +97,7 @@ export default function NodulosVocalesPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Recibir este diagnóstico asusta, especialmente si tu trabajo depende de tu voz. La excelente noticia es que en la inmensa mayoría de los casos, los nódulos se pueden reabsorber y tratar <strong>sin necesidad de entrar a pabellón</strong> mediante terapia vocal especializada.
+              Recibir este diagnóstico asusta, especialmente si tu trabajo depende de tu voz. La buena noticia es que la terapia vocal es la <strong>primera opción de tratamiento</strong> en los nódulos, antes de pensar en cirugía. Tu otorrino confirma el diagnóstico y controla la evolución.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-amber-800">
               <strong>Dato:</strong> Las guías clínicas recomiendan terapia vocal como primera línea antes de cirugía en nódulos vocales funcionales.
@@ -130,9 +129,6 @@ export default function NodulosVocalesPage() {
             >
               Consultar por Rehabilitación
             </WhatsAppCTA>
-            <p className="text-xs mt-3 text-amber-700 font-bold opacity-80">
-              *Cupos mensuales limitados para iniciar tratamiento intensivo.
-            </p>
           </div>
 
           <section>
@@ -156,22 +152,6 @@ export default function NodulosVocalesPage() {
                 <span className="text-xl inline-block mb-2">😮‍💨</span>
                 <p className="font-medium text-gray-800">Necesitas raspar y carraspear la garganta todo el día.</p>
               </div>
-            </div>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-amber-900 text-center mb-8">
-              Resultados de la rehabilitación conservadora
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Carmen L., Profesora de Básica"
-                text="Me diagnosticaron nódulos bilaterales. Mi otorrino me dijo que intentara fonoaudiología antes de pensar en pabellón. La terapia online con Katia fue intensa pero muy llevadera. A los 3 meses me hice otra nasofibroscopía y los nódulos casi habían desaparecido. Sigo haciendo mis ejercicios sagradamente."
-              />
-              <TestimonialCard
-                name="Andrés M., Vendedor"
-                text="Vivía ronco. Empecé el tratamiento sin mucha fe, creyendo que sólo el bisturí servía. La teleterapia me enseñó a respirar de otra forma. Hoy vendo y hablo por celular todo el día y la ronquera desapareció. No tuve que operarme."
-              />
             </div>
           </section>
 

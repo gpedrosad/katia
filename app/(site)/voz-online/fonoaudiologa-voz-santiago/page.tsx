@@ -1,6 +1,5 @@
 import { Breadcrumbs } from "@/app/_components/Breadcrumbs";
 import { WhatsAppCTA } from "@/app/_components/WhatsAppCTA";
-import { TestimonialCard } from "@/app/_components/TestimonialCard";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { buildVoiceCityServiceJsonLd } from "@/lib/local-business-schema";
@@ -84,7 +83,7 @@ export default function FonoaudiologaVozSantiagoPage() {
                 La tele-rehabilitación es la nueva norma en salud vocal
               </h3>
               <p className="text-sky-800 mb-6 text-left">
-                Pacientes en el Barrio El Golf, Providencia o Maipú están optando por tratar sus disfonías, fatigas vocales y nódulos desde su pantalla. ¿Por qué? Porque la rehabilitación vocal en adultos depende del trabajo sonoro y respiratorio, <strong>no requiere que vayas a una clínica a tocarte la garganta</strong>.
+                Desde Providencia, Maipú o cualquier comuna de la RM puedes trabajar disfonía, fatiga vocal o nódulos ya diagnosticados por videollamada. La terapia vocal en adultos se basa en ejercicios de voz y respiración, así que <strong>no necesitas ir a una consulta presencial</strong>.
               </p>
               <WhatsAppCTA
                 message="Hola, vivo en Santiago y necesito evaluación vocal online."
@@ -93,14 +92,14 @@ export default function FonoaudiologaVozSantiagoPage() {
                 Agendar Mi Hora en Santiago
               </WhatsAppCTA>
               <p className="text-xs mt-3 text-sky-700 font-bold opacity-80">
-                Ahorra horas de traslado. Cupos mensuales limitados.
+                Ahorra horas de traslado.
               </p>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-sky-900 border-b pb-2">
-              ¿Qué problemas de voz diagnosticamos remotamente en la RM?
+              ¿Qué problemas de voz se trabajan por videollamada desde la RM?
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
@@ -110,25 +109,9 @@ export default function FonoaudiologaVozSantiagoPage() {
                 <strong>Daño en Profesores y Docentes:</strong> Si el ruido de los colegios te está dejando ronco todos los días. Tratamiento especializado para <Link href="/voz-online/terapia-vocal-docentes-profesores" className="text-sky-600 font-bold border-b border-sky-300">profesionales de la educación</Link>.
               </li>
               <li>
-                <strong>Nódulos y Problemas de Resonancia:</strong> Evaluaciones profundas y guiadas para evitar pabellón si ya tu Otorrino te dio un ultimátum.
+                <strong>Nódulos y problemas de resonancia:</strong> Terapia vocal conservadora cuando tu otorrino ya hizo el diagnóstico y la indicó.
               </li>
             </ul>
-          </section>
-
-          <section className="my-12">
-            <h2 className="text-2xl font-bold text-sky-900 text-center mb-8">
-              Los pacientes santiaguinos nos prefieren
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6 not-prose">
-              <TestimonialCard
-                name="Fernando A., Abogado en Santiago Centro"
-                text="Imposible salir de la oficina a las 6pm a buscar una fonoaudióloga presencial. Katia me acomodó mis horarios y rehabilité mis cuerdas vocales desde la propia sala de reuniones por Zoom. Mis alegatos volvieron a tener la intensidad necesaria."
-              />
-              <TestimonialCard
-                name="Sofía M., Profesora en Ñuñoa"
-                text="Sufría de fatiga vocal constante. Pensaba suspender el semestre. Encontré a Katia, pedí su servicio online y me entregó protocolos de calentamiento que uso allí mismo en el colegio. Mi voz revivió rotundamente."
-              />
-            </div>
           </section>
 
           <GeoFAQ

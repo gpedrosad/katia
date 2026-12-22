@@ -44,7 +44,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     shortDescription:
       "Dificultad para pronunciar ciertos sonidos correctamente.",
     category: "Trastornos del habla",
-    metaTitle: "¿Qué es la Dislalia? | Causas, Síntomas y Tratamiento",
+    metaTitle: "¿Qué es la dislalia? | Causas, síntomas y tratamiento",
     metaDescription:
       "Qué es la dislalia: dificultad para pronunciar sonidos correctamente. Conoce tipos, causas, síntomas y tratamiento fonoaudiológico.",
     keywords: [
@@ -160,7 +160,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     shortDescription:
       "Condición del neurodesarrollo que puede afectar la comunicación.",
     category: "Desarrollo",
-    metaTitle: "¿Qué es el TEA? | Comunicación y Lenguaje Explicado",
+    metaTitle: "¿Qué es el TEA? | Comunicación y lenguaje explicado",
     metaDescription:
       "Qué es el TEA (Trastorno del Espectro Autista) y cómo puede afectar la comunicación y el lenguaje en niños. Guía para padres.",
     keywords: [
@@ -508,7 +508,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     shortDescription:
       "Dificultad para hablar por debilidad de los músculos del habla.",
     category: "Trastornos del habla",
-    metaTitle: "¿Qué es la Disartria? | Alteración neuromuscular del habla",
+    metaTitle: "¿Qué es la disartria? | Alteración neuromuscular del habla",
     metaDescription:
       "Definición de disartria: habla poco clara por alteración de músculos (labios, lengua, mandíbula). Diferencia con dislalia, señales y tratamiento.",
     keywords: [

@@ -728,6 +728,8 @@ export const getGscDashboardData = async (
 
 export const isGscDashboardAuthorized = (key: string | null | undefined) => {
   const secret = process.env.GSC_DASHBOARD_SECRET;
-  if (!secret) return true;
+  // Sin secreto: abierto solo en desarrollo. En producción falla cerrado
+  // (noindex no es control de acceso).
+  if (!secret) return process.env.NODE_ENV !== "production";
   return key === secret;
 };
