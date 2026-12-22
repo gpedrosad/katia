@@ -1,5 +1,9 @@
 # SEO CHANGELOG — katialafono.cl
 
+## 2026-12-22 — SEO contenido nuevo (refuerzo /voz-online/proyeccion-de-voz)
+- **Página nueva**: ninguna (sin huecos reales sin canibalización).
+- **Refuerzo**: `/voz-online/proyeccion-de-voz` (28d: 28 impr, 1 clic, pos 8,5, x4,77). Se agregaron 3 secciones (proyección vocal vs. proyección de voz, pilares sin forzar y errores frecuentes, recorrido en terapia online con enlaces a `/voz-online/evaluacion-vocal-online`, `/voz-online/como-es-la-sesion-de-voz-online` y `/voz-online/cuanto-dura-la-terapia-de-voz`) y 3 FAQs nuevas con `FAQPage` JSON-LD automático. `dateModified` actualizado a `2026-12-22`. Sin cambios en title/meta/H1.
+
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
 ## 2026-12-22 — Hallazgos prioritarios de la auditoría `docs/seo/auditoria-seo-2026-12-21.md`
