@@ -7,9 +7,9 @@ export const PATOLOGIAS = [
   {
     slug: "dislalia",
     titulo: "Dislalia en Chillán",
-    subtitulo: "Señales locales y cuándo consultar",
+    subtitulo: "Señales por edad y cuándo consultar",
     descripcion:
-      "¿Tu hijo omite sonidos o dice «tasa» por casa? Esta página reúne las señales de dislalia en Chillán. La definición breve está en el glosario y el tratamiento de la dislalia infantil está en su página.",
+      "La dislalia es la dificultad para pronunciar algunos sonidos: el niño los omite, los cambia (dice «tasa» por casa) o los distorsiona. Si a los 5 o 6 años persiste, conviene una evaluación presencial en Chillán.",
     senales: [
       "Omite sonidos (dice 'ato' en vez de 'gato')",
       "Sustituye sonidos (dice 'tasa' en vez de 'casa')",
@@ -41,7 +41,7 @@ export const PATOLOGIAS = [
     titulo: "Retraso del habla en Chillán",
     subtitulo: "Señales y cuándo consultar en Chillán",
     descripcion:
-      "Señales de retraso del habla en Chillán: habla poco o cuesta entenderle, aunque tenga palabras. Esta página dice cuándo consultar. El tratamiento está en su página.",
+      "Hay retraso del habla cuando al niño cuesta entenderle para su edad, aunque sepa lo que quiere decir: omite sílabas, cambia sonidos o simplifica palabras. La evaluación presencial en Chillán muestra qué sonidos necesita trabajar.",
     senales: [
       "Habla poco para su edad",
       "Se le entiende menos del 75% a los 3 años",
@@ -57,7 +57,7 @@ export const PATOLOGIAS = [
     titulo: "Trastorno fonológico en Chillán",
     subtitulo: "Señales y cuándo consultar en Chillán",
     descripcion:
-      "Señales de trastorno fonológico en Chillán: omite, sustituye o simplifica varios sonidos a la vez. Esta página dice cuándo consultar. El tratamiento está en su página.",
+      "En el trastorno fonológico el niño omite, cambia o simplifica varios sonidos siguiendo un mismo patrón, aunque pueda decirlos por separado. Por eso cuesta entenderle. La evaluación en Chillán identifica esos patrones.",
     senales: [
       "Múltiples sustituciones de sonidos",
       "Elimina sílabas ('pato' por 'zapato')",
@@ -72,9 +72,9 @@ export const PATOLOGIAS = [
     slug: "tel",
     titulo: "TEL en Chillán",
     subtitulo:
-      "Hub local: señales, evaluación presencial y enlace al tratamiento",
+      "Cuando a tu hijo le cuesta comprender o armar frases, y no se pasa solo",
     descripcion:
-      "Punto de partida si buscas TEL en Chillán. El TEL (o TDL) afecta aproximadamente al 7% de los niños: dificultades persistentes de lenguaje sin causa aparente. Aquí ves señales y cómo pedir la evaluación presencial; la definición breve y el tratamiento están en sus páginas.",
+      "El TEL (trastorno específico del lenguaje), también llamado TDL, es una dificultad persistente para comprender o expresarse que no se explica por sordera, discapacidad intelectual u otra causa evidente. Se confirma con una evaluación, que en Chillán es presencial.",
     senales: [
       "Vocabulario muy limitado para su edad",
       "Oraciones cortas cuando los pares hablan con frases largas",
@@ -106,7 +106,7 @@ export const PATOLOGIAS = [
     titulo: "Fonoaudiología y Dislexia en Chillán",
     subtitulo: "Evaluación de las bases del lenguaje oral para la lectura",
     descripcion:
-      "Fonoaudiología y dislexia en Chillán: se evalúan conciencia fonológica, vocabulario y comprensión oral. El diagnóstico formal de dislexia se hace con evaluaciones especializadas. La definición está en el glosario.",
+      "La dislexia es una dificultad persistente para leer con fluidez y precisión. La fonoaudióloga evalúa las bases orales de la lectura: conciencia fonológica, vocabulario y comprensión. El diagnóstico formal se hace con evaluaciones especializadas.",
     senales: [
       "Dificultad persistente para aprender a leer",
       "Confunde letras (b/d, p/q)",
@@ -154,7 +154,7 @@ export const PATOLOGIAS = [
     titulo: "Lectoescritura en Chillán",
     subtitulo: "La base suele estar en el lenguaje oral",
     descripcion:
-      "Muchas dificultades para leer o escribir parten del lenguaje oral: conciencia fonológica, vocabulario y comprensión. Esta es la página local. El servicio general y la fonoaudiología y dislexia están en otras páginas.",
+      "Muchas dificultades para leer o escribir parten del lenguaje oral: conciencia fonológica, vocabulario y comprensión. En Chillán la evaluación es presencial y revisa esas bases para saber qué apoyo necesita tu hijo.",
     senales: [
       "Dificultad para aprender letras y sus sonidos",
       "Lee lento o con muchos errores",

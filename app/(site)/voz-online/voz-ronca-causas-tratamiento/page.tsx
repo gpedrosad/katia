@@ -27,7 +27,7 @@ const faqItems = [
   {
     question: "¿Cuándo debo preocuparme por la voz ronca?",
     answer:
-      "Si dura más de 2–3 semanas sin resfriado, empeora, duele al hablar o se repite la afonía. La ASHA recomienda no postergar la consulta.",
+      "Si dura más de dos semanas sin resfriado, empeora, duele al hablar o se repite la afonía, consulta a un médico u otorrinolaringólogo. Si aparece dificultad para respirar o para tragar, no esperes.",
   },
   {
     question: "¿Se puede tratar la voz ronca online?",
@@ -50,7 +50,7 @@ export default function VozRoncaPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-22",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -93,19 +93,19 @@ export default function VozRoncaPage() {
             y tratamos la voz ronca online para todo Chile.
           </p>
           <p className="not-prose my-4 rounded-xl border border-pink-200 bg-pink-50/80 p-4 text-sm text-pink-900">
-            <strong>Dato:</strong> La ASHA señala que la ronquera persistente
-            (&gt;2 semanas) debe evaluarse para descartar patología laríngea.
+            <strong>Dato:</strong> La ASHA indica que toda persona con un
+            trastorno de la voz debe ser examinada por un médico.
             <cite className="mt-1 block text-xs text-pink-700 not-italic">
               Fuente:{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/Hoarseness/"
+                href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline hover:text-pink-900"
               >
                 American Speech-Language-Hearing Association (ASHA)
               </a>
-              , ronquera persistente.
+              , Voice Disorders (en inglés).
             </cite>
           </p>
 
@@ -165,8 +165,8 @@ export default function VozRoncaPage() {
             </h2>
             <ul className="text-pink-800 space-y-3">
               <li>
-                <strong>Más de 2-3 semanas:</strong> Ronquera que no mejora sin
-                causa obvia.
+                <strong>Más de dos semanas:</strong> Ronquera que no mejora sin
+                causa obvia. Corresponde una evaluación médica.
               </li>
               <li>
                 <strong>Empeoramiento progresivo:</strong> La voz se va
@@ -188,16 +188,17 @@ export default function VozRoncaPage() {
               Tratamiento online de la voz ronca
             </h2>
             <p>
-              El primer paso es una{" "}
+              Si la ronquera lleva más de dos semanas, el primer paso es que un
+              médico u otorrinolaringólogo examine la laringe: solo así se sabe
+              si hay una lesión. La{" "}
               <Link
                 href="/voz-online/evaluacion-vocal-online"
                 className="font-semibold text-pink-600"
               >
                 evaluación vocal online
               </Link>{" "}
-              para identificar si la ronquera es funcional (por mal uso) u
-              orgánica (por lesión). En la mayoría de los casos funcionales, la
-              terapia de{" "}
+              revisa cómo usas la voz. Cuando la ronquera es funcional (por la
+              forma de usarla), la terapia de{" "}
               <Link
                 href="/voz-online/tratamiento-disfonia-online"
                 className="font-semibold text-pink-600"
@@ -211,9 +212,9 @@ export default function VozRoncaPage() {
               >
                 higiene vocal
               </Link>{" "}
-              resuelve la ronquera en pocas semanas. Si sospechamos una lesión
-              orgánica, te derivaremos a otorrinolaringología para una
-              nasofibroscopía antes de continuar.
+              trabaja los hábitos que la mantienen. Si sospechamos una lesión,
+              te derivamos a otorrinolaringología para una nasofibroscopía
+              antes de continuar.
             </p>
             <p>
               Si el cansancio llega antes que la ronquera, revisa{" "}

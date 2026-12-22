@@ -22,7 +22,7 @@ export const metadata = buildPageMetadata({
   path: "/voz-online/fonoaudiologa-voz-santiago",
   title: "Fonoaudióloga de voz online en Santiago",
   description:
-    "¿Buscas expertos en voz en Santiago? Terapia vocal online sin los tacos de la ciudad. Fonoaudióloga experta en nódulos, disfonía y fatiga. Agenda hoy.",
+    "Terapia de voz por videollamada para Santiago y la RM: disfonía, fatiga vocal y nódulos con diagnóstico médico. Agenda por WhatsApp.",
 });
 
 export default function FonoaudiologaVozSantiagoPage() {
@@ -52,38 +52,38 @@ export default function FonoaudiologaVozSantiagoPage() {
         <article className="prose prose-sky lg:prose-lg max-w-none">
           <header className="mb-10 text-center">
             <h1 className="text-4xl font-extrabold text-sky-950 mb-6">
-              Fonoaudióloga de Voz en Santiago: Recupera tu voz sin sumarte al taco
+              Fonoaudióloga de Voz en Santiago: terapia online sin sumarte al taco
             </h1>
             <p
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Si vives en <strong>Santiago</strong> y el estrés de la capital está apretando tu garganta y quebrando tu voz, buscar ayuda no debería tomarte dos horas en Transantiago o el Metro. Tu terapia fonoaudiológica experta, ahora 100% online y desde tu hogar o departamento.
+              Si vives en <strong>Santiago</strong> y sientes la garganta apretada o la voz se te quiebra al hablar, puedes hacer la terapia de voz por videollamada, desde tu casa u oficina. Si la ronquera lleva más de dos semanas, consulta primero a un médico u otorrinolaringólogo.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-sky-800">
-              <strong>Dato:</strong> La ASHA respalda la tele-práctica fonoaudiológica cuando se usan protocolos validados y equipamiento adecuado.
+              <strong>Dato:</strong> La ASHA exige que la atención fonoaudiológica a distancia sea segura, efectiva y de calidad equivalente a la presencial.
               <cite className="mt-1 block text-xs text-sky-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/practice/telepractice/"
+                  href="https://www.asha.org/practice-portal/professional-issues/telepractice/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-sky-900"
                 >
                   American Speech-Language-Hearing Association (ASHA)
                 </a>
-                , telepractice.
+                , Telepractice (en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-sky-50 p-8 rounded-2xl border border-sky-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-sky-900 mt-0 mb-4">
-                La tele-rehabilitación es la nueva norma en salud vocal
-              </h3>
+              <h2 className="text-2xl font-bold text-sky-900 mt-0 mb-4">
+                Terapia de voz por videollamada para toda la RM
+              </h2>
               <p className="text-sky-800 mb-6 text-left">
-                Desde Providencia, Maipú o cualquier comuna de la RM puedes trabajar disfonía, fatiga vocal o nódulos ya diagnosticados por videollamada. La terapia vocal en adultos se basa en ejercicios de voz y respiración, así que <strong>no necesitas ir a una consulta presencial</strong>.
+                Desde Providencia, Maipú o cualquier comuna de la RM puedes trabajar disfonía, fatiga vocal o nódulos ya diagnosticados por videollamada. Los ejercicios de voz y respiración se guían a distancia. <strong>El examen de la laringe sí es presencial</strong> y lo hace el otorrinolaringólogo.
               </p>
               <WhatsAppCTA
                 message="Hola, vivo en Santiago y necesito evaluación vocal online."
@@ -106,7 +106,7 @@ export default function FonoaudiologaVozSantiagoPage() {
                 <strong>Pérdida de voz por Estrés Laboral (Disfonía Funcional):</strong> Habitual en ejecutivos de Santiago Centro y Las Condes.
               </li>
               <li>
-                <strong>Daño en Profesores y Docentes:</strong> Si el ruido de los colegios te está dejando ronco todos los días. Tratamiento especializado para <Link href="/voz-online/terapia-vocal-docentes-profesores" className="text-sky-600 font-bold border-b border-sky-300">profesionales de la educación</Link>.
+                <strong>Sobrecarga vocal en docentes:</strong> Si hablar sobre el ruido de la sala te deja la voz ronca al final del día, revisa la terapia para <Link href="/voz-online/terapia-vocal-docentes-profesores" className="text-sky-600 font-bold border-b border-sky-300">profesionales de la educación</Link>.
               </li>
               <li>
                 <strong>Nódulos y problemas de resonancia:</strong> Terapia vocal conservadora cuando tu otorrino ya hizo el diagnóstico y la indicó.

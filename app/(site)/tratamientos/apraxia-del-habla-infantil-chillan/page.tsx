@@ -13,7 +13,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "Tratamiento de apraxia del habla en Chillán",
   description:
-    "Cómo es el tratamiento de la apraxia del habla infantil en Chillán: aprendizaje motor y práctica en casa. Las señales locales están en otra página.",
+    "Cómo es el tratamiento de la apraxia del habla infantil en Chillán: aprendizaje motor y práctica en casa. Agenda por WhatsApp.",
   keywords: [
     "apraxia del habla infantil Chillán",
     "tratamiento apraxia habla Chillán",
@@ -39,7 +39,7 @@ const benefits = [
 ];
 
 const faqs = [
-  { q: "¿Esta página es el tratamiento o las señales?", a: "Es el tratamiento: aprendizaje motor, práctica frecuente y rutinas en casa. Las señales locales (errores inconsistentes y esfuerzo al hablar) están en la página de apraxia del habla en Chillán." },
+  { q: "¿Cómo es el tratamiento de la apraxia del habla infantil?", a: "Se basa en el aprendizaje motor: práctica frecuente de palabras elegidas para el niño, con apoyos visuales y táctiles, y rutinas breves en casa. Parte con una evaluación presencial en Chillán." },
   { q: "¿Qué es la apraxia del habla infantil?", a: "Es un trastorno neurológico de programación motora del habla: el niño sabe lo que quiere decir, pero el cerebro no coordina bien los movimientos para producir sonidos y palabras. No es falta de inteligencia ni «flojera»." },
   { q: "¿Cómo se diferencia de la dislalia?", a: "En dislalia hay errores más estables en sonidos concretos. En apraxia los intentos son inconsistentes, la imitación falla y suele haber búsqueda articulatoria. La evaluación especializada lo define." },
   { q: "¿Cuántas sesiones por semana necesita?", a: "Suele recomendarse alta frecuencia (a menudo 2-3 veces por semana al inicio) más práctica diaria breve. Ajustamos según edad, severidad y disponibilidad familiar." },
@@ -103,8 +103,7 @@ export default function ApraxiaHablaPage() {
                 <strong>Respuesta rápida:</strong> El tratamiento es de
                 aprendizaje motor: repeticiones variadas, sesiones consistentes
                 y práctica breve en casa. Tu hijo sabe lo que quiere decir, pero
-                le cuesta coordinar labios, lengua y mandíbula. Las señales
-                locales están en otra página.
+                le cuesta coordinar labios, lengua y mandíbula.
               </p>
             </div>
             <ul className="mb-8 space-y-3 text-gray-700">
@@ -140,7 +139,7 @@ export default function ApraxiaHablaPage() {
               >
                 ASHA
               </a>{" "}
-              recomienda intervención intensiva y temprana con enfoque de aprendizaje motor.
+              señala que a menudo necesita un tratamiento intensivo e individualizado, basado en principios de aprendizaje motor.
             </p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad

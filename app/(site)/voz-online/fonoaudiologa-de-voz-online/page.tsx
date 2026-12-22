@@ -48,7 +48,7 @@ const faqItems = [
   {
     question: "¿La terapia vocal por videollamada es tan efectiva como la presencial?",
     answer:
-      "La evidencia en adultos muestra resultados comparables en parámetros acústicos y perceptivos cuando se usan protocolos estandarizados. La tele-rehabilitación permite mayor adherencia al tratamiento al eliminar traslados.",
+      "Depende del caso. La ASHA exige que la atención a distancia sea segura, efectiva y de calidad equivalente a la presencial, así que en la evaluación se revisa si tu cuadro se puede trabajar por videollamada. El examen de la laringe es siempre presencial, con el otorrino.",
   },
   {
     question: "¿Atienden pacientes fuera de Chillán?",
@@ -132,26 +132,26 @@ export default function FonoaudiologaVozOnlinePage() {
               ¿Sientes que tu voz te abandona cuando más la necesitas?
             </p>
             <p className="mx-auto max-w-3xl text-xl leading-relaxed text-sky-800/80">
-              Vivir con ronquera constante, ardor en la garganta o sentir que debes esforzarte para que te escuchen <strong>no es normal</strong>. Detén el desgaste antes de que sea irreversible con terapia vocal online especializada.
+              Vivir con ronquera constante, ardor en la garganta o sentir que debes esforzarte para que te escuchen <strong>no es normal</strong>. Si dura más de dos semanas sin que estés resfriado, consulta a un médico u otorrinolaringólogo. La terapia de voz trabaja la técnica y los hábitos a partir de ese diagnóstico.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-sky-800/90">
-              <strong>Dato:</strong> Estudios de la ASHA estiman que entre el 6% y el 10% de los adultos experimentará un trastorno de la voz en algún momento de su vida.
+              <strong>Dato:</strong> Cerca de 1 de cada 13 adultos en Estados Unidos tiene un problema de voz cada año.
               <cite className="mt-1 block text-xs text-sky-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice-Disorders/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-sky-900"
                 >
                   American Speech-Language-Hearing Association (ASHA)
                 </a>
-                , datos epidemiológicos sobre trastornos de la voz.
+                , Voice Disorders (en inglés).
               </cite>
             </p>
             <div className="mt-8 flex flex-col items-center justify-center space-y-4">
               <WhatsAppCTA message="Hola, siento que mi voz falla y necesito ayuda. Quiero agendar una evaluación online.">
-                Salvar mi Voz Hoy
+                Agendar evaluación de voz
               </WhatsAppCTA>
             </div>
           </header>
@@ -171,27 +171,27 @@ export default function FonoaudiologaVozOnlinePage() {
             <p className="text-gray-700 leading-relaxed mt-4">
               Si buscas fonoaudiología de voz con una especialista, el trabajo
               es por videollamada: evaluación vocal, ejercicios guiados e
-              higiene vocal para docentes y profesionales de la voz. La
-              tele-rehabilitación en adultos tiene resultados comparables a la
-              presencial cuando se usan protocolos estandarizados.
+              higiene vocal para docentes y profesionales de la voz. Si hace
+              falta examinar la laringe, ese paso es presencial, con el
+              otorrinolaringólogo.
             </p>
           </section>
 
           <section className="my-12">
             <h2 className="text-3xl font-bold text-sky-900 border-b pb-4">
-              El dolor silencioso de perder tu herramienta vital
+              Cuando la voz falla en el día a día
             </h2>
             <div className="grid md:grid-cols-2 gap-8 items-center mt-6">
               <div>
                 <p className="text-gray-700 leading-relaxed">
-                  Ya sea que uses tu voz para hacer clases, liderar reuniones, vender o cantar, cuando tu voz falla, tu confianza también lo hace. Empiezas a evitar hablar, cancelas panoramas y vives con el miedo de quedarte mudo en medio de una frase importante.
+                  Ya sea que uses tu voz para hacer clases, liderar reuniones, vender o cantar, una voz que falla complica el trabajo y también la vida diaria. Es común empezar a hablar menos, evitar llamadas o cuidarse de no alzar la voz.
                 </p>
                 <p className="text-gray-700 leading-relaxed mt-4">
-                  Ignorar síntomas como la <strong>fatiga vocal</strong> o la <strong>disfonía crónicas</strong> suele llevar a lesiones orgánicas como nódulos o pólipos que podrían requerir cirugía. La buena noticia es que la gran mayoría de estos problemas se resuelven con <strong>terapia de rehabilitación adecuada</strong>.
+                  La <strong>fatiga vocal</strong> y la <strong>disfonía</strong> pueden tener causas distintas, desde la forma de usar la voz hasta una lesión en las cuerdas. Por eso el orden importa: primero el examen médico si el síntoma persiste, y después la <strong>terapia de voz</strong> ajustada a ese diagnóstico.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-sky-100">
-                <h3 className="text-xl font-bold text-rose-800 mt-0 mb-4">Señales de que necesitas ayuda urgente:</h3>
+                <h3 className="text-xl font-bold text-rose-800 mt-0 mb-4">Señales para consultar:</h3>
                 <ul className="space-y-2 m-0 p-0 list-none">
                   <li className="flex items-start gap-2">
                     <span className="text-rose-500">⚠️</span>
@@ -203,7 +203,7 @@ export default function FonoaudiologaVozOnlinePage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-rose-500">⚠️</span>
-                    <span>Llevas más de 2 semanas con ronquera sin estar resfriado.</span>
+                    <span>Llevas más de 2 semanas con ronquera sin estar resfriado: pide hora con un médico u otorrino.</span>
                   </li>
                 </ul>
               </div>
@@ -213,7 +213,7 @@ export default function FonoaudiologaVozOnlinePage() {
           <section className="my-16 bg-sky-50 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-12">
             <div className="max-w-5xl mx-auto">
               <h2 className="text-3xl font-bold text-sky-900 text-center mb-10">
-                Transformamos voces fatigadas en voces fuertes y sanas
+                Qué se trabaja en la terapia de voz
               </h2>
               <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 not-prose mb-12">
                 {[
@@ -380,15 +380,15 @@ export default function FonoaudiologaVozOnlinePage() {
 
           <section className="my-12 rounded-3xl border border-sky-100 bg-white p-8 shadow-sm text-center">
             <h2 className="mb-4 text-3xl font-bold text-sky-900">
-              ¿Por qué la terapia online es la mejor opción?
+              ¿Qué facilita la terapia online?
             </h2>
             <p className="text-gray-700 max-w-2xl mx-auto mb-8">
-              La evidencia científica actual ha demostrado que la tele-rehabilitación vocal en adultos tiene <strong>la misma efectividad clínica</strong> que la presencial, sumando inmensas ventajas para tu día a día:
+              La sesión es en directo, por videollamada. No todos los casos se pueden trabajar a distancia: eso se revisa en la evaluación. Cuando sí se puede, estas son las ventajas prácticas:
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left not-prose">
               <div className="bg-sky-50 rounded-xl p-5">
                 <span className="text-2xl mb-2 block">🌎</span>
-                <h4 className="font-bold text-sky-900 text-sm mb-1">Sin limites de ciudad</h4>
+                <h4 className="font-bold text-sky-900 text-sm mb-1">Sin límites de ciudad</h4>
                 <p className="text-xs text-gray-600">Accede a una fonoaudióloga por videollamada, en español, estés en Chile o en otro país de habla hispana.</p>
               </div>
               <div className="bg-sky-50 rounded-xl p-5">
@@ -403,8 +403,8 @@ export default function FonoaudiologaVozOnlinePage() {
               </div>
               <div className="bg-sky-50 rounded-xl p-5">
                 <span className="text-2xl mb-2 block">🚀</span>
-                <h4 className="font-bold text-sky-900 text-sm mb-1">Constancia asegurada</h4>
-                <p className="text-xs text-gray-600">No interrumpas tu tratamiento por viajes o mal tiempo. Al ser online, tu avance no se pausa.</p>
+                <h4 className="font-bold text-sky-900 text-sm mb-1">Más fácil de sostener</h4>
+                <p className="text-xs text-gray-600">Puedes mantener tus sesiones aunque viajes o haya mal tiempo.</p>
               </div>
             </div>
           </section>

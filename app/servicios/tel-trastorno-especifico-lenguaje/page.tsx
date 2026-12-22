@@ -73,7 +73,7 @@ const telFaqs = [
   {
     question: "¿Qué es el TEL o Trastorno Específico del Lenguaje?",
     answer:
-      "El TEL es un trastorno del neurodesarrollo que afecta la adquisición y desarrollo del lenguaje sin que exista una causa evidente como pérdida auditiva, discapacidad intelectual o daño neurológico. También se llama TDL (Trastorno del Desarrollo del Lenguaje). Afecta aproximadamente al 7% de los niños.",
+      "El TEL es un trastorno del neurodesarrollo que afecta la adquisición y desarrollo del lenguaje sin que exista una causa evidente como pérdida auditiva, discapacidad intelectual o daño neurológico. También se llama TDL (Trastorno del Desarrollo del Lenguaje). Los estudios que reúne la ASHA lo sitúan entre 6,4% y 8,5% de los niños, según el país y la edad.",
   },
   {
     question: "¿Cuánto tiempo de tratamiento necesita un niño con TEL?",
@@ -228,9 +228,18 @@ export default function TELPage() {
                 auditiva, discapacidad intelectual o daño neurológico.
               </p>
               <p className="mt-4 text-gray-600">
-                Afecta aproximadamente al 7% de los niños y puede impactar
-                significativamente el rendimiento escolar y las relaciones
-                sociales si no se trata a tiempo.
+                Los estudios que reúne la{" "}
+                <a
+                  href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-rose-600 underline hover:text-rose-700"
+                >
+                  ASHA
+                </a>{" "}
+                lo sitúan entre 6,4% y 8,5% de los niños, según el país y la
+                edad. Puede afectar el aprendizaje escolar, sobre todo la
+                lectura y la escritura.
               </p>
             </div>
 

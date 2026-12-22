@@ -27,7 +27,7 @@ const faqItems = [
   {
     question: "¿Cuánta agua debo tomar para cuidar mi voz?",
     answer:
-      "Aproximadamente 2 litros diarios a temperatura ambiente. La hidratación sistémica mantiene las mucosas laríngeas lubricadas.",
+      "No hay una cantidad única para todas las personas: depende de tu cuerpo, la actividad y el clima. Lo práctico es tomar agua a sorbos durante el día, sobre todo cuando hablas mucho. Si tienes una enfermedad renal o cardíaca, sigue la indicación de tu médico.",
   },
   {
     question: "¿Carraspear daña la voz?",
@@ -66,7 +66,7 @@ export default function HigieneVocalPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    dateModified: "2026-12-20",
+    dateModified: "2026-12-22",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -108,20 +108,20 @@ export default function HigieneVocalPage() {
             comparto las recomendaciones esenciales.
           </p>
           <p className="not-prose my-4 rounded-xl border border-teal-200 bg-teal-50/80 p-4 text-sm text-teal-900">
-            <strong>Dato:</strong> La deshidratación reduce la lubricación de
-            las cuerdas vocales y empeora la calidad vocal; la ASHA recomienda
-            hidratación sistemática como pilar de higiene vocal.
+            <strong>Dato:</strong> Entre las medidas de higiene vocal, la ASHA
+            incluye tomar suficiente agua, hablar a un volumen moderado y evitar
+            gritar o hablar por encima del ruido.
             <cite className="mt-1 block text-xs text-teal-700 not-italic">
               Fuente:{" "}
               <a
-                href="https://www.asha.org/public/speech/development/taking-care-of-your-voice/"
+                href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline hover:text-teal-900"
               >
                 American Speech-Language-Hearing Association (ASHA)
               </a>
-              , higiene vocal.
+              , Voice Disorders (en inglés).
             </cite>
           </p>
 
@@ -134,7 +134,7 @@ export default function HigieneVocalPage() {
                 {
                   num: "1",
                   title: "Hidrátate",
-                  desc: "Mínimo 2 litros de agua al día a temperatura ambiente. La hidratación sistémica es clave.",
+                  desc: "Toma agua a sorbos durante el día, más seguido cuando hablas mucho.",
                 },
                 {
                   num: "2",
@@ -179,7 +179,7 @@ export default function HigieneVocalPage() {
                 {
                   num: "10",
                   title: "Consulta a tiempo",
-                  desc: "Si la ronquera dura más de 2 semanas, no esperes. Una disfonía temprana se trata mejor.",
+                  desc: "Si la ronquera dura más de 2 semanas, pide hora con un médico u otorrinolaringólogo.",
                 },
               ].map((r) => (
                 <div

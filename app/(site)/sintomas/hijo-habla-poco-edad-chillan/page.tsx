@@ -131,11 +131,11 @@ export default function HablaPocoPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">
-              El lenguaje expresivo limitado puede asociarse a retraso del lenguaje;
-              la{" "}
-              <a href="https://www.asha.org/public/speech/disorders/language-disorders/" target="_blank" rel="noopener noreferrer" className="font-medium text-indigo-600 underline">ASHA</a>{" "}
-              estima que los trastornos del lenguaje afectan alrededor del{" "}
-              <strong>7% de los niños en edad escolar</strong>.
+              Hablar poco para la edad puede ser señal de un inicio tardío del
+              lenguaje. La{" "}
+              <a href="https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/" target="_blank" rel="noopener noreferrer" className="font-medium text-indigo-600 underline">ASHA</a>{" "}
+              usa como referencia que a los <strong>2 años</strong> el niño diga
+              menos de 50 palabras y todavía no junte dos.
             </p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad

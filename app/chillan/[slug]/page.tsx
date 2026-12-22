@@ -16,21 +16,21 @@ const DESCRIPTION_MAX_LENGTH = 155;
 const DESCRIPTION_SUFFIX =
   " Evaluación y terapia en Chillán. Agenda por WhatsApp.";
 const DESCRIPTION_OVERRIDES: Record<string, string> = {
-  tel: "TEL en Chillán: señales, evaluación presencial y hacia dónde seguir (definición y tratamiento). Hub local. Agenda por WhatsApp.",
+  tel: "¿A tu hijo le cuesta comprender o armar frases? Señales de TEL (TDL) y evaluación presencial en Chillán, con informe. Agenda por WhatsApp.",
   "tea-comunicacion":
     "Comunicación y lenguaje en niños con TEA en Chillán: comunicación funcional y uso social del lenguaje. Apoyo presencial. Agenda por WhatsApp.",
   "apraxia-del-habla":
     "Errores inconsistentes al hablar y esfuerzo visible: puede ser apraxia. Evaluación especializada en Chillán con plan claro. Agenda por WhatsApp.",
   dislalia:
-    "Señales de dislalia en Chillán: omite sonidos o dice «tasa» por casa. El tratamiento está en su página. Cuándo consultar. Agenda por WhatsApp.",
+    "¿Tu hijo omite sonidos o dice «tasa» por casa? Señales de dislalia por edad y cuándo pedir una evaluación en Chillán. Agenda por WhatsApp.",
   dislexia:
     "Fonoaudiología y dislexia en Chillán: evaluación de la conciencia fonológica y del lenguaje oral. El diagnóstico formal usa evaluaciones especializadas.",
   lectoescritura:
-    "Si leer o escribir cuesta, muchas veces la base está en el lenguaje oral. Página local en Chillán. El servicio y la dislexia están en otras páginas.",
+    "Si a tu hijo le cuesta leer o escribir, muchas veces la base está en el lenguaje oral. Evaluación presencial en Chillán. Agenda por WhatsApp.",
   "retraso-del-habla":
-    "Señales de retraso del habla en Chillán y cuándo consultar. El tratamiento está en su página. Distinto del retraso del lenguaje.",
+    "¿Cuesta entenderle a tu hijo para su edad? Señales de retraso del habla y cuándo pedir una evaluación en Chillán. Agenda por WhatsApp.",
   "trastorno-fonologico":
-    "Señales de trastorno fonológico en Chillán y cuándo consultar. El tratamiento está en su página. Distinto de la dislalia.",
+    "¿Tu hijo cambia u omite varios sonidos a la vez? Señales de trastorno fonológico y cuándo evaluar en Chillán. Agenda por WhatsApp.",
   "retraso-del-lenguaje":
     "Retraso del lenguaje en Chillán: pocas palabras a los 2 años o no junta dos. Evaluación presencial con informe y terapia. Agenda por WhatsApp.",
 };
@@ -103,51 +103,51 @@ const KEYWORD_OVERRIDES: Record<string, string[]> = {
 };
 
 const SCHEMA_DATE_MODIFIED: Record<string, string> = {
-  tel: "2026-10-15",
-  dislalia: "2026-10-16",
-  dislexia: "2026-10-30",
-  lectoescritura: "2026-10-16",
-  "apraxia-del-habla": "2026-10-16",
+  tel: "2026-12-22",
+  dislalia: "2026-12-22",
+  dislexia: "2026-12-22",
+  lectoescritura: "2026-12-22",
+  "apraxia-del-habla": "2026-12-22",
   disfemia: "2026-10-16",
-  "retraso-del-habla": "2026-10-18",
-  "trastorno-fonologico": "2026-10-18",
+  "retraso-del-habla": "2026-12-22",
+  "trastorno-fonologico": "2026-12-22",
 };
 
 const EXTRA_FAQS: Record<string, { q: string; a: string }[]> = {
   dislalia: [
     {
-      q: "¿Esta página explica el tratamiento de la dislalia?",
-      a: "No. Aquí están las señales locales en Chillán: omite sonidos, dice «tasa» por casa, o la r y la s no salen a la edad esperada. La definición breve está en el glosario y el tratamiento de la dislalia infantil está en la página de tratamiento.",
+      q: "¿Cómo se trata la dislalia?",
+      a: "Primero se evalúa qué sonidos fallan. Después se enseña cada sonido con espejo, praxias y juego, y se practica en palabras, frases y conversación, con ejercicios breves para la casa.",
     },
   ],
   dislexia: [
     {
-      q: "¿Qué cubre la fonoaudiología y la dislexia en esta página?",
-      a: "Se evalúan y trabajan las bases del lenguaje oral de la lectura, sobre todo la conciencia fonológica. El diagnóstico formal de dislexia se hace con evaluaciones especializadas. La definición breve está en el glosario y el apoyo general de lectura y escritura está en la página de servicio.",
+      q: "¿Qué hace la fonoaudióloga cuando hay dislexia?",
+      a: "Evalúa y trabaja las bases del lenguaje oral que sostienen la lectura, sobre todo la conciencia fonológica, además del vocabulario y la comprensión. El diagnóstico formal de dislexia se hace con evaluaciones especializadas.",
     },
   ],
   lectoescritura: [
     {
-      q: "¿Esta página es el servicio de lectoescritura o la de dislexia?",
-      a: "Es la página local sobre la base en el lenguaje oral. El servicio general de dificultades de lectoescritura y la página de fonoaudiología y dislexia en Chillán están aparte.",
+      q: "¿Por qué una fonoaudióloga ve problemas de lectura y escritura?",
+      a: "Porque leer y escribir se apoyan en el lenguaje oral. Si a un niño le cuesta separar los sonidos de las palabras, tiene poco vocabulario o no comprende bien lo que escucha, también puede costarle leer. La evaluación revisa esas bases.",
     },
   ],
   "apraxia-del-habla": [
     {
-      q: "¿Dónde está el tratamiento de la apraxia?",
-      a: "Las señales (errores inconsistentes y esfuerzo al hablar) están en esta página. Cómo es la terapia de aprendizaje motor está en la página de tratamiento de la apraxia del habla infantil en Chillán.",
+      q: "¿Cómo es la terapia de la apraxia del habla?",
+      a: "Se basa en el aprendizaje motor: practicar muchas veces los movimientos del habla, con palabras elegidas para el niño y apoyos visuales y táctiles. La frecuencia se define en la evaluación.",
     },
   ],
   "retraso-del-habla": [
     {
-      q: "¿Esta página explica el tratamiento del retraso del habla?",
-      a: "No. Aquí están las señales en Chillán y cuándo consultar. Cómo es la terapia está en la página de tratamiento del retraso del habla en Chillán.",
+      q: "¿Cómo es la terapia del retraso del habla?",
+      a: "Con juegos, espejo y repetición guiada se trabajan los sonidos y las sílabas que faltan, primero en palabras y después en la conversación. La familia recibe rutinas breves para practicar en casa.",
     },
   ],
   "trastorno-fonologico": [
     {
-      q: "¿Esta página explica el tratamiento del trastorno fonológico?",
-      a: "No. Aquí están las señales en Chillán y cuándo consultar. Cómo es la terapia está en la página de tratamiento del trastorno fonológico en Chillán.",
+      q: "¿Cómo se trata el trastorno fonológico?",
+      a: "Se trabaja el patrón completo y no un solo sonido: discriminación auditiva, pares mínimos (palabras que cambian en un sonido), rimas y práctica en la conversación. El plan sale de la evaluación fonológica.",
     },
   ],
 };
@@ -314,18 +314,18 @@ export default async function PatologiaChillanPage({
       ? [
           {
             "@type": "Question" as const,
-            name: "¿Esta página explica el tratamiento del TEL?",
+            name: "¿Cómo es la terapia del TEL?",
             acceptedAnswer: {
               "@type": "Answer" as const,
-              text: "No. Esta es la página local: señales y cómo pedir la evaluación presencial. Cómo es la terapia está en tratamiento del TEL en Chillán. La definición breve está en el glosario.",
+              text: "Es presencial. Empieza con una evaluación y sigue con un plan para trabajar sonidos, frases y uso del lenguaje, con guía para la familia e informe para el colegio si lo necesitas. Revisa cómo es el tratamiento del TEL en Chillán.",
             },
           },
           {
             "@type": "Question" as const,
-            name: "¿Dónde sigo si quiero la definición o la terapia?",
+            name: "¿El TEL se cura?",
             acceptedAnswer: {
               "@type": "Answer" as const,
-              text: "Definición breve: glosario de TEL. Tratamiento: página de tratamiento del TEL en Chillán. Si la pregunta es si el TEL se cura, esa respuesta está en la página de servicio.",
+              text: "El TEL acompaña a la persona, pero con terapia los niños pueden avanzar en cómo comprenden y se expresan, y aprender estrategias para comunicarse mejor. Lo explicamos en ¿el TEL se cura?",
             },
           },
         ]
@@ -390,11 +390,11 @@ export default async function PatologiaChillanPage({
                 {slug === "tel" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Esta página es el hub
-                      local de TEL en Chillán. La definición breve está en el
-                      glosario y el tratamiento (cómo es la terapia) está en la
-                      página de tratamiento. La atención es presencial:
-                      evaluación de unos 60 minutos con informe.
+                      <strong>Respuesta rápida:</strong> Si tu hijo usa frases
+                      muy cortas para su edad, tiene poco vocabulario o le cuesta
+                      seguir instrucciones, conviene evaluar. En Chillán la
+                      evaluación es presencial, dura unos 60 minutos e incluye
+                      informe con diagnóstico y plan.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link href="/glosario/tel" className="font-semibold underline">
@@ -409,7 +409,7 @@ export default async function PatologiaChillanPage({
                       </Link>
                       {" · "}
                       <Link
-                        href="/servicios/tel-trastorno-especifico-lenguaje"
+                        href="/preguntas/el-tel-se-cura"
                         className="font-semibold underline"
                       >
                         ¿El TEL se cura?
@@ -420,10 +420,10 @@ export default async function PatologiaChillanPage({
                 {slug === "dislalia" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Esta página muestra
-                      señales de dislalia en Chillán y cuándo consultar. La
-                      definición breve está en el glosario y el tratamiento de
-                      la dislalia infantil está en su página.
+                      <strong>Respuesta rápida:</strong> Consulta si a los 5 o 6
+                      años tu hijo sigue omitiendo o cambiando sonidos, o antes
+                      si cuesta entenderle. La evaluación en Chillán muestra qué
+                      sonidos fallan y qué conviene trabajar.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link href="/glosario/dislalia" className="font-semibold underline">
@@ -449,12 +449,11 @@ export default async function PatologiaChillanPage({
                 {slug === "dislexia" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Fonoaudiología y
-                      dislexia en Chillán significa evaluar las bases del
-                      lenguaje oral (conciencia fonológica, vocabulario y
-                      comprensión). El diagnóstico formal se hace con
-                      evaluaciones especializadas. La definición y el apoyo
-                      general de lectura están en otras páginas.
+                      <strong>Respuesta rápida:</strong> Si a tu hijo le cuesta
+                      leer de forma persistente, la fonoaudióloga puede evaluar
+                      las bases del lenguaje oral: conciencia fonológica,
+                      vocabulario y comprensión. El diagnóstico formal de
+                      dislexia se hace con evaluaciones especializadas.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link href="/glosario/dislexia" className="font-semibold underline">
@@ -487,11 +486,11 @@ export default async function PatologiaChillanPage({
                 {slug === "lectoescritura" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Esta página local
-                      explica la base en el lenguaje oral. Si buscas el apoyo
-                      cuando tu hijo no aprende a leer o escribir, está en el
-                      servicio. Si buscas fonoaudiología y dislexia, está en su
-                      página.
+                      <strong>Respuesta rápida:</strong> Cuando a un niño le
+                      cuesta leer o escribir, conviene revisar también cómo
+                      reconoce los sonidos de las palabras, cuánto vocabulario
+                      tiene y cómo comprende lo que escucha. Eso es lo que se
+                      evalúa en Chillán.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link
@@ -524,10 +523,11 @@ export default async function PatologiaChillanPage({
                 {slug === "apraxia-del-habla" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Aquí están las señales
-                      locales: errores que cambian de un intento a otro y
-                      esfuerzo visible al hablar. Cómo es la terapia de
-                      aprendizaje motor está en la página de tratamiento.
+                      <strong>Respuesta rápida:</strong> Consulta si tu hijo dice
+                      una misma palabra de forma distinta cada vez y se nota
+                      que le cuesta mover la boca para hablar. La evaluación
+                      permite distinguir la apraxia de otras dificultades del
+                      habla.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link
@@ -579,10 +579,10 @@ export default async function PatologiaChillanPage({
                 {slug === "retraso-del-habla" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Esta página reúne
-                      señales de retraso del habla en Chillán y cuándo
-                      consultar. Cómo es la terapia está en la página de
-                      tratamiento.
+                      <strong>Respuesta rápida:</strong> Consulta si a los 3 años
+                      cuesta entenderle a tu hijo, si omite sílabas o si se
+                      frustra porque no le entienden. La evaluación en Chillán
+                      define si necesita terapia.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link
@@ -611,10 +611,10 @@ export default async function PatologiaChillanPage({
                 {slug === "trastorno-fonologico" ? (
                   <div className="mb-8 rounded-2xl border-2 border-rose-200 bg-white p-5 text-left">
                     <p className="text-lg font-semibold text-gray-900">
-                      <strong>Respuesta rápida:</strong> Esta página reúne
-                      señales de trastorno fonológico en Chillán y cuándo
-                      consultar. Cómo es la terapia está en la página de
-                      tratamiento.
+                      <strong>Respuesta rápida:</strong> Consulta si después de los
+                      4 años tu hijo sigue cambiando u omitiendo varios sonidos,
+                      o si fuera de la familia cuesta entenderle. La evaluación
+                      en Chillán identifica el patrón.
                     </p>
                     <p className="mt-3 text-sm text-rose-800">
                       <Link
@@ -822,45 +822,42 @@ export default async function PatologiaChillanPage({
                 <>
                   <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                     <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
-                      <span>¿Esta página explica el tratamiento del TEL?</span>
+                      <span>¿Cómo es la terapia del TEL?</span>
                       <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
                         ▼
                       </span>
                     </summary>
                     <p className="mt-4 text-gray-600">
-                      No. Esta es la página local: señales y cómo pedir la
-                      evaluación presencial. Cómo es la terapia está en{" "}
+                      Es presencial. Empieza con una evaluación y sigue con un
+                      plan para trabajar sonidos, frases y uso del lenguaje, con
+                      guía para la familia e informe para el colegio si lo
+                      necesitas. Revisa cómo es el{" "}
                       <Link
                         href="/tratamientos/tel-trastorno-especifico-lenguaje-chillan"
                         className="font-medium text-rose-600 underline"
                       >
                         tratamiento del TEL en Chillán
                       </Link>
-                      . La definición breve está en el{" "}
-                      <Link href="/glosario/tel" className="font-medium text-rose-600 underline">
-                        glosario
-                      </Link>
                       .
                     </p>
                   </details>
                   <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                     <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
-                      <span>¿Dónde sigo si quiero la definición o la terapia?</span>
+                      <span>¿El TEL se cura?</span>
                       <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
                         ▼
                       </span>
                     </summary>
                     <p className="mt-4 text-gray-600">
-                      Definición breve: glosario de TEL. Tratamiento: página de
-                      tratamiento del TEL en Chillán. Si la pregunta es si el TEL
-                      se cura, esa respuesta está en la{" "}
+                      El TEL acompaña a la persona, pero con terapia los niños
+                      pueden avanzar en cómo comprenden y se expresan, y aprender
+                      estrategias para comunicarse mejor. Lo explicamos en{" "}
                       <Link
-                        href="/servicios/tel-trastorno-especifico-lenguaje"
+                        href="/preguntas/el-tel-se-cura"
                         className="font-medium text-rose-600 underline"
                       >
-                        página de servicio
+                        ¿el TEL se cura?
                       </Link>
-                      .
                     </p>
                   </details>
                 </>
@@ -905,7 +902,7 @@ export default async function PatologiaChillanPage({
             </h2>
             <div className="grid gap-4 sm:grid-cols-2">
               <Link
-                href={p.servicioHref}
+                href={slug === "tel" ? "/preguntas/el-tel-se-cura" : p.servicioHref}
                 className="rounded-xl border border-gray-200 bg-white p-6 transition-colors hover:border-rose-300 hover:bg-rose-50/50"
               >
                 <span className="mb-2 block text-2xl">🏥</span>
@@ -924,11 +921,11 @@ export default async function PatologiaChillanPage({
                 </h3>
                 <p className="mt-1 text-sm text-gray-600">
                   {slug === "tel"
-                    ? "La respuesta está en la página de servicio"
+                    ? "Qué se puede esperar con la terapia"
                     : slug === "dislalia" ||
                         slug === "retraso-del-habla" ||
                         slug === "trastorno-fonologico"
-                      ? "Página principal del tratamiento en Chillán"
+                      ? "Cómo es la terapia y qué se trabaja"
                       : slug === "apraxia-del-habla"
                         ? "Cómo es la terapia de aprendizaje motor"
                         : "Conoce el tratamiento detallado y el proceso"}

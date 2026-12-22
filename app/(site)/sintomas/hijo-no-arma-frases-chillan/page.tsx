@@ -135,7 +135,7 @@ export default function HijoNoArmaFrasesPage() {
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
-            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">La <strong>OMS</strong> enfatiza la detección temprana de retrasos del desarrollo, incluido el lenguaje, para mejorar resultados. (<a href="https://www.who.int/news-room/fact-sheets/detail/developmental-disabilities-in-children" target="_blank" rel="noopener noreferrer" className="font-medium text-sky-600 underline">OMS</a>).</p>
+            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">La <a href="https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/" target="_blank" rel="noopener noreferrer" className="font-medium text-sky-600 underline">ASHA</a> usa como referencia de inicio tardío del lenguaje que a los 2 años el niño diga menos de 50 palabras y todavía no junte dos.</p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad
             </h2>

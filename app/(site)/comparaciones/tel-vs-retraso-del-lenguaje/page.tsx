@@ -141,12 +141,10 @@ const comparisonRows = [
   {
     aspect: "Prevalencia",
     retraso: "Variable según contexto y estimulación del entorno.",
-    tel: "Aproximadamente 7–8 % de los niños en edad escolar.",
+    tel: "Entre 6,4 % y 8,5 % de los niños, según el país y la edad estudiada.",
     telSource:
-      "https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/",
-    telSourceLabel: "ASHA — Developmental Language Disorder",
-    omsSource: "https://www.who.int/teams/noncommunicable-diseases/mental-health",
-    omsSourceLabel: "OMS — Salud mental y neurodesarrollo",
+      "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+    telSourceLabel: "ASHA — Spoken Language Disorders (en inglés)",
   },
   {
     aspect: "Evaluación",
@@ -351,7 +349,7 @@ export default function TelVsRetrasoLenguajePage() {
                           {row.tel}
                           {row.aspect === "Prevalencia" && row.telSource && (
                             <cite className="mt-2 block text-xs text-gray-500 not-italic">
-                              Fuentes:{" "}
+                              Fuente:{" "}
                               <a
                                 href={row.telSource}
                                 target="_blank"
@@ -360,20 +358,6 @@ export default function TelVsRetrasoLenguajePage() {
                               >
                                 {row.telSourceLabel}
                               </a>
-                              {row.omsSource && (
-                                <>
-                                  {" "}
-                                  ·{" "}
-                                  <a
-                                    href={row.omsSource}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="text-rose-700 underline hover:text-rose-800"
-                                  >
-                                    {row.omsSourceLabel}
-                                  </a>
-                                </>
-                              )}
                             </cite>
                           )}
                         </td>
@@ -384,20 +368,18 @@ export default function TelVsRetrasoLenguajePage() {
               </div>
 
               <p className="text-sm text-gray-600">
-                <strong>Dato:</strong> La ASHA estima que el trastorno del
-                desarrollo del lenguaje (TDL/TEL) afecta aproximadamente al 7 %
-                de los niños en edad preescolar y escolar. La{" "}
+                <strong>Dato:</strong> Los estudios que reúne la{" "}
                 <a
-                  href="https://www.who.int/teams/noncommunicable-diseases/mental-health"
+                  href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold text-rose-600 underline hover:text-rose-800"
                 >
-                  OMS
+                  ASHA
                 </a>{" "}
-                incluye los trastornos del neurodesarrollo —entre ellos las
-                dificultades persistentes del lenguaje— dentro de las prioridades
-                de salud infantil.
+                encuentran el trastorno del desarrollo del lenguaje (TDL/TEL)
+                en un 7,6 % a 8,5 % de los niños de 4 a 6 años y en un 6,4 % a
+                los 10 años. La cifra cambia según el país y la edad.
               </p>
 
               <h2>Diferencia entre retraso y trastorno del lenguaje</h2>

@@ -19,7 +19,7 @@ const faqItems = [
   {
     question: "¿Los resultados sirven para el sistema educativo?",
     answer:
-      "Sí. El informe posterior es válido para PIE y escuelas de lenguaje. La ASHA estima que los trastornos del lenguaje afectan ~7% de escolares; detectarlos a tiempo facilita apoyos escolares. Fuente: https://www.asha.org/public/speech/disorders/language-disorders/",
+      "Sí. El informe posterior es válido para PIE y escuelas de lenguaje. Describe los resultados de las pruebas y los apoyos que conviene considerar en el colegio.",
   },
 ];
 

@@ -10,49 +10,39 @@ import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 const PAGE_PATH = "/glosario/dislalia";
 const WHATSAPP_LINK = whatsappUrl("Hola, quiero consultar por dislalia");
 const ASHA_URL =
-  "https://www.asha.org/public/speech/disorders/articulation/";
-const ASHA_LABEL = "ASHA — Articulation";
+  "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/";
+const ASHA_LABEL = "ASHA — Articulation and Phonology (en inglés)";
 
 const faqs = [
   {
     question: "¿Qué es la dislalia?",
     answer:
       "La dislalia es un trastorno del habla caracterizado por la dificultad para pronunciar ciertos sonidos correctamente. El niño puede omitir, sustituir o distorsionar sonidos al hablar.",
-    acceptedAnswer:
-      "La dislalia es un trastorno del habla caracterizado por la dificultad para pronunciar ciertos sonidos correctamente. El niño puede omitir, sustituir o distorsionar sonidos al hablar. Según ASHA, los trastornos de articulación implican dificultades para producir sonidos del habla de forma inteligible (https://www.asha.org/public/speech/disorders/articulation/).",
     cite: true,
   },
   {
     question: "¿A qué edad se corrige la dislalia?",
     answer:
       "La mayoría de los sonidos deben estar adquiridos a los 4-5 años. Si después de esa edad persisten errores de pronunciación, es recomendable consultar a un fonoaudiólogo.",
-    acceptedAnswer:
-      "La mayoría de los sonidos deben estar adquiridos a los 4-5 años. Si después de esa edad persisten errores de pronunciación, es recomendable consultar a un fonoaudiólogo. Según ASHA, los errores articulatorios fuera del rango evolutivo esperado pueden requerir evaluación profesional (https://www.asha.org/public/speech/disorders/articulation/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿La dislalia se cura con tratamiento?",
     answer:
-      "Sí, la mayoría de los casos de dislalia se corrigen completamente con tratamiento fonoaudiológico. El tiempo de tratamiento depende de la cantidad y tipo de sonidos afectados.",
-    acceptedAnswer:
-      "Sí, la mayoría de los casos de dislalia se corrigen completamente con tratamiento fonoaudiológico. El tiempo de tratamiento depende de la cantidad y tipo de sonidos afectados. Según ASHA, la terapia del habla puede mejorar significativamente la articulación en niños con trastornos del habla (https://www.asha.org/public/speech/disorders/articulation/).",
-    cite: true,
+      "En la mayoría de los casos la pronunciación mejora con tratamiento fonoaudiológico y práctica en casa. El tiempo depende de la cantidad y tipo de sonidos afectados.",
+    cite: false,
   },
   {
     question: "¿Qué significa dislalia?",
     answer:
       "Dislalia significa dificultad para articular fonemas del habla (omitir, sustituir o distorsionar sonidos). Es un trastorno del habla frecuente en la infancia, con buen pronóstico con terapia fonoaudiológica.",
-    acceptedAnswer:
-      "Dislalia significa dificultad para articular fonemas del habla (omitir, sustituir o distorsionar sonidos). Es un trastorno del habla frecuente en la infancia, con buen pronóstico con terapia fonoaudiológica. Según ASHA, las dificultades articulatorias afectan la producción de sonidos individuales del habla (https://www.asha.org/public/speech/disorders/articulation/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿Cuándo llevar al fonoaudiólogo por dislalia en Chillán?",
     answer:
       "Si después de los 5-6 años persisten errores de pronunciación, o si el colegio o la familia tienen dificultad para entender al niño. Una evaluación en Chillán identifica sonidos afectados y plan de tratamiento.",
-    acceptedAnswer:
-      "Si después de los 5-6 años persisten errores de pronunciación, o si el colegio o la familia tienen dificultad para entender al niño. Según ASHA, conviene evaluar cuando los errores persisten más allá de los hitos evolutivos (https://www.asha.org/public/speech/disorders/articulation/). En Chillán puedes agendar una evaluación fonoaudiológica presencial.",
-    cite: true,
+    cite: false,
   },
 ];
 
@@ -60,7 +50,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "¿Qué es la dislalia? | Definición breve",
   description:
-    "Definición breve de dislalia: omitir, sustituir o distorsionar sonidos. El tratamiento de la dislalia infantil en Chillán está en su página.",
+    "La dislalia es la dificultad para pronunciar algunos sonidos: el niño los omite, los cambia o los distorsiona. Tipos, señales y cuándo consultar.",
   keywords: [
     "qué es dislalia",
     "dislalia definición",
@@ -79,7 +69,7 @@ const jsonLd = {
   image: `${SITE_URL}/opengraph-image`,
   headline: "¿Qué es la dislalia?",
   description:
-    "Definición breve de dislalia: dificultad para articular fonemas. El tratamiento en Chillán está en otra página.",
+    "Definición breve de dislalia: dificultad para articular fonemas.",
   author: PERSON_REF,
   publisher: BUSINESS_REF,
   mainEntityOfPage: {

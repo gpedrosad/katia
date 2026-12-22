@@ -91,9 +91,7 @@ export default function RetrasoHablaPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg text-gray-600">
-              Según orientaciones de la{" "}
-              <a href="https://www.who.int/news-room/fact-sheets/detail/developmental-disabilities-in-children" target="_blank" rel="noopener noreferrer" className="font-medium text-sky-600 underline">OMS</a>
-              , la detección temprana de dificultades del desarrollo —incluido el habla— mejora los resultados de intervención en la infancia.
+              Si a tu hijo le entienden poco fuera de la casa, vale la pena consultar. En la evaluación se revisa qué sonidos usa, cuáles cambia u omite y cuánto se le entiende al conversar.
             </p>
             <h2 className="mb-10 text-center text-3xl font-bold text-gray-900">Señales por edad</h2>
             <div className="space-y-4">
@@ -153,7 +151,7 @@ export default function RetrasoHablaPage() {
         <section className="bg-white px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl">
             <RelatedGuides
-              intro="Esta página es el tratamiento del retraso del habla en Chillán: se le entiende poco. Si se traba o repite, es otra guía."
+              intro="Si a tu hijo se le entiende poco, o si se traba o repite al hablar, estas guías te ayudan a decidir cuándo consultar."
               items={[
                 { href: "/dislalia", title: "Dislalia: guías para padres" },
                 {

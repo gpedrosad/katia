@@ -22,7 +22,7 @@ const faqItems = [
   {
     question: "¿Los nódulos vocales siempre requieren cirugía?",
     answer:
-      "No. En muchos casos la terapia vocal conservadora reduce el tamaño de los nódulos y mejora la calidad vocal. La cirugía se reserva cuando no hay respuesta o hay indicación otorrinolaringológica.",
+      "No siempre. En muchos casos se parte con terapia vocal, que puede ayudar a reducir los nódulos y a usar la voz con menos esfuerzo. La decisión de operar es del otorrinolaringólogo.",
   },
   {
     question: "¿Se pueden tratar nódulos vocales online?",
@@ -32,17 +32,17 @@ const faqItems = [
   {
     question: "¿Por qué reaparecen los nódulos después de operarse?",
     answer:
-      "Porque la causa suele ser el mal uso vocal. Sin cambiar el patrón de habla, la fricción en las cuerdas vuelve a generar lesión.",
+      "Pueden reaparecer si se mantiene la forma de usar la voz que los produjo. Por eso, después de una cirugía, el otorrino puede indicar terapia vocal.",
   },
   {
     question: "¿Cuánto tiempo tarda en mejorar un nódulo vocal con terapia?",
     answer:
-      "Depende del tamaño y cronicidad. Los nódulos pequeños y recientes responden más rápido. El plan de tratamiento se ajusta según la evolución individual.",
+      "Depende del tamaño y cronicidad. No hay un plazo igual para todos: el plan se ajusta según cómo evoluciona la voz y los controles con el otorrino.",
   },
   {
     question: "¿Qué es mejor: operar o hacer terapia vocal?",
     answer:
-      "Las guías clínicas recomiendan terapia vocal como primera línea. La cirugía se indica cuando no hay respuesta tras un período adecuado de terapia, o cuando hay lesión muy grande que impide funcionamiento vocal.",
+      "Lo define tu otorrino después de examinar la laringe. En muchos casos se comienza con terapia vocal y se controla la evolución; la cirugía se evalúa si no hay respuesta o si el tipo de lesión lo requiere.",
   },
 ];
 
@@ -87,8 +87,8 @@ export default function NodulosVocalesPage() {
             <div className="not-prose mx-auto mb-6 max-w-3xl rounded-2xl border-2 border-amber-200 bg-amber-50 p-5 text-left">
               <p className="text-lg font-semibold text-amber-950">
                 <strong>Respuesta rápida:</strong> No siempre hay que operar.
-                En muchos casos la terapia vocal es la primera línea: busca
-                reducir el tamaño del nódulo y mejorar la calidad de la voz. La
+                En muchos casos se parte con terapia vocal: busca reducir el
+                golpe entre las cuerdas y mejorar la calidad de la voz. La
                 cirugía queda para cuando no hay respuesta o el otorrino la
                 indica.
               </p>
@@ -97,34 +97,34 @@ export default function NodulosVocalesPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Recibir este diagnóstico asusta, especialmente si tu trabajo depende de tu voz. La buena noticia es que la terapia vocal es la <strong>primera opción de tratamiento</strong> en los nódulos, antes de pensar en cirugía. Tu otorrino confirma el diagnóstico y controla la evolución.
+              Recibir este diagnóstico asusta, especialmente si tu trabajo depende de tu voz. En muchos casos se comienza con <strong>terapia vocal</strong> antes de pensar en cirugía. Tu otorrino confirma el diagnóstico, decide el tratamiento y controla la evolución.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-amber-800">
-              <strong>Dato:</strong> Las guías clínicas recomiendan terapia vocal como primera línea antes de cirugía en nódulos vocales funcionales.
+              <strong>Dato:</strong> Los nódulos pueden aparecer por el golpe repetido de las cuerdas al usar la voz con esfuerzo. Su diagnóstico corresponde al otorrinolaringólogo.
               <cite className="mt-1 block text-xs text-amber-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Vocal-Nodules/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-amber-900"
                 >
-                  ASHA — Vocal Nodules
+                  ASHA — Voice Disorders
                 </a>{" "}
-                y consenso otorrinolaringológico.
+                (en inglés).
               </cite>
             </p>
           </header>
 
           <div className="bg-amber-50 p-8 rounded-2xl my-10 border border-amber-200 shadow-sm text-center">
-            <h3 className="text-2xl font-bold text-amber-900 mt-0 mb-4">
-              La cirugía NO es tu única opción (ni debería ser la primera)
-            </h3>
+            <h2 className="text-2xl font-bold text-amber-900 mt-0 mb-4">
+              Qué aporta la terapia vocal cuando hay nódulos
+            </h2>
             <p className="text-amber-800 mb-6 text-left">
-              Los nódulos son callosidades que se forman por el choque constante al usar mal la voz. Si te operas pero no cambias la forma en que hablas, <strong>volverán a aparecer</strong>. La evidencia médica mundial aconseja la <strong>terapia fonoaudiológica online como primera línea de defensa</strong>.
+              Los nódulos son callosidades que se forman por el choque repetido de las cuerdas vocales. Si la forma de usar la voz no cambia, <strong>pueden reaparecer</strong>, incluso después de una cirugía. La terapia trabaja ese patrón: respiración, resonancia, volumen y hábitos. Se hace con el diagnóstico y los controles de tu otorrino.
             </p>
             <WhatsAppCTA
-              message="Hola, tengo nódulos vocales y quiero evitar la cirugía. Busco tratamiento online."
+              message="Hola, tengo diagnóstico de nódulos vocales y quiero consultar por terapia online."
               className="bg-amber-600 hover:bg-amber-700 ring-amber-300 w-full sm:w-auto"
             >
               Consultar por Rehabilitación
@@ -133,7 +133,7 @@ export default function NodulosVocalesPage() {
 
           <section>
             <h2 className="text-2xl font-bold mt-8 text-amber-900 border-b pb-2">
-              Síntomas con los que probablemente estás lidiando
+              Síntomas frecuentes
             </h2>
             <div className="grid sm:grid-cols-2 gap-4 not-prose mt-6 mb-8">
               <div className="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
@@ -146,7 +146,7 @@ export default function NodulosVocalesPage() {
               </div>
               <div className="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
                 <span className="text-xl inline-block mb-2">🔇</span>
-                <p className="font-medium text-gray-800">Perdiste tus notas agudas (si eres cantante es dolorosamente obvio).</p>
+                <p className="font-medium text-gray-800">Perdiste tus notas agudas (si cantas, se nota más).</p>
               </div>
               <div className="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
                 <span className="text-xl inline-block mb-2">😮‍💨</span>
@@ -157,20 +157,20 @@ export default function NodulosVocalesPage() {
 
           <section>
             <h2 className="text-2xl font-bold mt-12 text-amber-900">
-              ¿Cómo borrar los nódulos a través de una pantalla?
+              ¿Cómo es la terapia de nódulos por videollamada?
             </h2>
             <p>
-              La terapia online es la modalidad preferida actualmente para este cuadro porque entrenamos tu voz respirando y fonando. <strong>No requerimos contacto físico</strong>. En nuestras videollamadas reprogramaremos tu patrón muscular desde tu propia casa, asegurándonos de que aprendas a usar la técnica de resonancia y apoyo diafragmático donde realmente pasas tus días trabajando, reduciendo el peligroso choque de tus cuerdas vocales.
+              En la sesión practicas respiración, apoyo y resonancia, y recibes corrección en el momento. El objetivo es que hables con menos esfuerzo y que las cuerdas se golpeen menos, tanto en la sesión como en tu día de trabajo.
             </p>
             <p className="mt-4">
-              Si las excusas para cuidarte han sido la falta de tiempo, la tele-rehabilitación es exactamente lo que necesitas para recuperar la salud de tus cuerdas.
+              La evolución se revisa en cada sesión y con los controles del otorrino, que es quien vuelve a mirar las cuerdas.
             </p>
             <p className="mt-4">
               La ronquera que no se va está en{" "}
               <Link href="/voz-online/voz-ronca-causas-tratamiento" className="font-semibold text-amber-700">
                 voz ronca
               </Link>
-              . Los hábitos que evitan que vuelvan están en{" "}
+              . Los hábitos para cuidar la voz están en{" "}
               <Link href="/voz-online/higiene-vocal-cuidado-voz" className="font-semibold text-amber-700">
                 higiene vocal
               </Link>

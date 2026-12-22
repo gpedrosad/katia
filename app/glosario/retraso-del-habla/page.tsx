@@ -12,48 +12,38 @@ const WHATSAPP_LINK = whatsappUrl(
   "Hola, quiero consultar por retraso del habla en mi hijo"
 );
 const ASHA_URL =
-  "https://www.asha.org/public/speech/disorders/articulation/";
-const ASHA_LABEL = "ASHA — Articulation";
+  "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/";
+const ASHA_LABEL = "ASHA — Articulation and Phonology (en inglés)";
 
 const faqs = [
   {
     question: "¿Qué significa retraso del habla?",
     answer:
       "Significa que el niño produce el habla con menos claridad o menos sonidos de los esperados para su edad: omite sílabas, sustituye fonemas o le cuesta hacerse entender al hablar.",
-    acceptedAnswer:
-      "Significa que el niño produce el habla con menos claridad o menos sonidos de los esperados para su edad: omite sílabas, sustituye fonemas o le cuesta hacerse entender al hablar. Según ASHA, los trastornos de articulación afectan la producción inteligible de sonidos del habla (https://www.asha.org/public/speech/disorders/articulation/).",
     cite: true,
   },
   {
     question: "¿Es lo mismo que retraso del lenguaje?",
     answer:
       "No. El retraso del habla se centra en cómo suena la pronunciación; el retraso del lenguaje en vocabulario, frases y comprensión. Pueden aparecer juntos.",
-    acceptedAnswer:
-      "No. El retraso del habla se centra en cómo suena la pronunciación; el retraso del lenguaje en vocabulario, frases y comprensión. Pueden aparecer juntos. La comparación clínica ayuda a diferenciarlos en la práctica.",
     cite: false,
   },
   {
     question: "¿Se puede mejorar con terapia?",
     answer:
       "Sí. Con evaluación, objetivos claros y terapia del habla la mayoría de los niños ganan claridad y confianza al comunicarse.",
-    acceptedAnswer:
-      "Sí. Con evaluación, objetivos claros y terapia del habla la mayoría de los niños ganan claridad y confianza al comunicarse. Según ASHA, la intervención del habla puede mejorar la articulación y la inteligibilidad (https://www.asha.org/public/speech/disorders/articulation/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿Cuándo llevar al fonoaudiólogo?",
     answer:
       "Si el habla no progresa, si fuera de la familia le cuesta entenderlo o si los errores persisten más allá de lo esperado para su edad.",
-    acceptedAnswer:
-      "Si el habla no progresa, si fuera de la familia le cuesta entenderlo o si los errores persisten más allá de lo esperado para su edad. Según ASHA, conviene evaluar cuando la producción de sonidos queda fuera del desarrollo típico (https://www.asha.org/public/speech/disorders/articulation/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿Cómo saber si mi hijo necesita evaluación?",
     answer:
       "Si a los 3–4 años varios sonidos fallan, si el jardín reporta dificultad para entenderlo o si se frustra al hablar. Una evaluación del habla infantil define el siguiente paso.",
-    acceptedAnswer:
-      "Si a los 3–4 años varios sonidos fallan, si el jardín reporta dificultad para entenderlo o si se frustra al hablar. Una evaluación fonoaudiológica identifica si el foco es articulación, fonología u otros factores.",
     cite: false,
   },
 ];

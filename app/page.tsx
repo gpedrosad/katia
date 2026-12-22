@@ -33,7 +33,7 @@ const homeFaqItems = [
   {
     question: "¿A qué edad conviene evaluar el lenguaje de mi hijo?",
     answer:
-      "Si tu hijo de 2 años no forma frases, habla poco para su edad, no se le entiende al hablar o el colegio recomienda evaluación, es momento de consultar. La ASHA señala que los trastornos del lenguaje afectan alrededor del 7% de los escolares; la intervención temprana mejora resultados. Fuente: https://www.asha.org/public/speech/disorders/language-disorders/",
+      "Si tu hijo de 2 años no forma frases, habla poco para su edad, no se le entiende al hablar o el colegio recomienda evaluación, es momento de consultar. No hace falta esperar a que entre al colegio: la evaluación permite saber si necesita apoyo o si basta con observar y estimular en casa.",
   },
 ];
 
@@ -308,7 +308,7 @@ export default function Home() {
           <div className="mx-auto max-w-6xl">
             <GoogleReviewsSection
               heading="Lo que dicen las familias"
-              subheading={`Más de ${GOOGLE_REVIEWS_AGGREGATE.reviewCount} familias han dejado su valoración en Google`}
+              subheading={`${GOOGLE_REVIEWS_AGGREGATE.reviewCount} familias han dejado su valoración en Google`}
             />
           </div>
         </section>

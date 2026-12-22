@@ -19,7 +19,7 @@ const faqItems = [
   {
     question: "¿Es obligatorio un diagnóstico formal?",
     answer:
-      "Para PIE y escuelas de lenguaje se requiere evaluación con test y diagnóstico fonoaudiológico. La ASHA estima que ~7% de niños en edad escolar presentan trastornos del lenguaje; documentarlo facilita acceso a apoyos. Fuente: https://www.asha.org/public/speech/disorders/language-disorders/",
+      "Para PIE y escuelas de lenguaje se requiere evaluación con test y diagnóstico fonoaudiológico. El informe deja por escrito qué apoyos necesita el niño en el colegio.",
   },
   {
     question: "¿El informe es válido para cualquier colegio en Chillán?",

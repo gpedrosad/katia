@@ -47,7 +47,7 @@ const faqs = [
   { q: "¿Qué es la conciencia fonológica?", a: "Es la capacidad de manipular sonidos: rimar, segmentar sílabas, identificar el sonido inicial. Es clave en terapia fonológica y en aprendizaje lector." },
   { q: "¿Se usa TEPROSIF-R?", a: "Sí, según edad y motivo de consulta podemos aplicar TEPROSIF-R u otras pruebas para perfilar el trastorno y documentar avances." },
   { q: "¿Puede estar ligado al TEL?", a: "Sí. A veces el trastorno fonológico forma parte de un TEL mixto o expresivo. Por eso evaluamos lenguaje global, no solo sonidos." },
-  { q: "¿Cómo es el tratamiento en Chillán?", a: "Es presencial. La evaluación fonológica revisa cómo organiza los sonidos y, según la edad, puede incluir pruebas clínicas como el TEPROSIF-R. En las sesiones trabajamos discriminación auditiva, pares mínimos, rimas y automatización en la conversación. Las señales y cuándo consultar están en otra página." },
+  { q: "¿Cómo es el tratamiento en Chillán?", a: "Es presencial. La evaluación fonológica revisa cómo organiza los sonidos y, según la edad, puede incluir pruebas clínicas como el TEPROSIF-R. En las sesiones trabajamos discriminación auditiva, pares mínimos, rimas y automatización en la conversación." },
 ];
 
 const serviceJsonLd = {
@@ -119,16 +119,16 @@ export default function TrastornoFonologicoPage() {
               data-speakable
               className="mb-6 text-xl leading-relaxed text-gray-600"
             >
-              Esta página es el tratamiento del trastorno fonológico en Chillán,
-              para niños a quienes no se les entiende, cambian sonidos o
-              simplifican palabras, por ejemplo a los 3 o 4 años. La evaluación
+              Tratamiento del trastorno fonológico en Chillán para niños a
+              quienes no se les entiende, cambian sonidos o simplifican
+              palabras, por ejemplo a los 3 o 4 años. La evaluación
               fonológica revisa cómo organiza los sonidos y, según la edad, puede
               incluir pruebas clínicas. Las sesiones son presenciales: conciencia
-              fonológica, pares mínimos y automatización en la conversación. Las{" "}
+              fonológica, pares mínimos y automatización en la conversación. Si aún tienes dudas, revisa las{" "}
               <Link href="/chillan/trastorno-fonologico" className="font-medium text-orange-700 underline">
                 señales y cuándo consultar
-              </Link>{" "}
-              están en otra página.
+              </Link>
+              .
             </p>
             <ul className="mb-8 space-y-3 text-gray-700">
               <li className="flex items-start gap-3">
@@ -153,11 +153,11 @@ export default function TrastornoFonologicoPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">
-              Los trastornos de los sonidos del habla requieren intervención
-              oportuna para mejorar la inteligibilidad y el aprendizaje lector,
-              según orientaciones de la{" "}
+              Las dificultades con los sonidos del habla en kínder se han
+              asociado a un menor rendimiento en lectura y escritura, según los
+              estudios que reúne la{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/speech-sound-disorders/"
+                href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-orange-600 underline hover:text-orange-700"

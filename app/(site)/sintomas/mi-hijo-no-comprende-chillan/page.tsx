@@ -114,7 +114,7 @@ export default function MiHijoNoComprendePage() {
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
-            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">La ASHA indica que los trastornos del lenguaje afectan alrededor del <strong>7% de los niños en edad escolar</strong>. (<a href="https://www.asha.org/public/speech/disorders/language-disorders/" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-600 underline">ASHA</a>).</p>
+            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">Si a tu hijo le cuesta comprender lo que le dicen de forma persistente, puede haber un trastorno del desarrollo del lenguaje (TDL o TEL). Los estudios que reúne la <a href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-600 underline">ASHA</a> lo sitúan entre 6,4% y 8,5% de los niños, según el país y la edad. También conviene revisar la audición.</p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad
             </h2>

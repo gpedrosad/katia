@@ -246,26 +246,19 @@ export default function TerapiaLenguajeInfantilPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">
-              Los trastornos del lenguaje en la infancia afectan aproximadamente al{" "}
-              <strong>7% de los niños en edad escolar</strong>, según la{" "}
+              Los estudios que reúne la{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/language-disorders/"
+                href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-rose-600 underline hover:text-rose-700"
               >
                 ASHA
               </a>{" "}
-              y referencias de la{" "}
-              <a
-                href="https://www.who.int/news-room/fact-sheets/detail/developmental-disabilities-in-children"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-rose-600 underline hover:text-rose-700"
-              >
-                OMS
-              </a>
-              . Detectar señales a tiempo facilita una intervención más efectiva.
+              sitúan el trastorno del desarrollo del lenguaje (TDL o TEL) entre{" "}
+              <strong>6,4% y 8,5% de los niños</strong>, según el país y la
+              edad. Reconocer las señales a tiempo ayuda a decidir cuándo
+              consultar.
             </p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales de alerta según la edad

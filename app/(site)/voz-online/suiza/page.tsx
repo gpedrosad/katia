@@ -33,7 +33,7 @@ const faqItems = [
       "En español. En Suiza la profesión se busca como Logopädie, logopédie o logopedia, según la región. Esta hora es terapia de voz en español, por videollamada desde Chile, para adultos.",
   },
   {
-    question: "¿Puedo atenderne desde Zúrich, Ginebra o Basilea?",
+    question: "¿Puedo atenderme desde Zúrich, Ginebra o Basilea?",
     answer:
       "Sí. Zúrich, Ginebra, Basilea y el resto de Suiza usan esta misma videollamada desde Chile. El horario se coordina según tu zona horaria.",
   },

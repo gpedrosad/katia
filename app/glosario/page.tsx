@@ -32,7 +32,7 @@ const faqItems = [
   {
     question: "¿Qué es el TEL?",
     answer:
-      "El TEL o TDL (Trastorno del Desarrollo del Lenguaje) es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual. Afecta aproximadamente al 7% de los niños y mejora con intervención temprana.",
+      "El TEL o TDL (Trastorno del Desarrollo del Lenguaje) es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual. Persiste en el tiempo, y la terapia fonoaudiológica ayuda al niño a comprender y expresarse mejor.",
   },
   {
     question: "¿Cuándo llevar a mi hijo al fonoaudiólogo en Chillán?",

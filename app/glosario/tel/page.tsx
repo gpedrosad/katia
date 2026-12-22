@@ -10,49 +10,39 @@ import { BUSINESS_REF, PERSON_REF } from "@/lib/local-business-schema";
 const PAGE_PATH = "/glosario/tel";
 const WHATSAPP_LINK = whatsappUrl("Hola, quiero consultar por TEL");
 const ASHA_URL =
-  "https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/";
-const ASHA_LABEL = "ASHA — Developmental Language Disorder";
+  "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/";
+const ASHA_LABEL = "ASHA — Spoken Language Disorders (en inglés)";
 
 const faqs = [
   {
     question: "¿Qué significa TEL?",
     answer:
       "TEL significa Trastorno Específico del Lenguaje. Es un trastorno del neurodesarrollo que afecta la adquisición y desarrollo del lenguaje sin causa aparente como pérdida auditiva, discapacidad intelectual o daño neurológico.",
-    acceptedAnswer:
-      "TEL significa Trastorno Específico del Lenguaje. Es un trastorno del neurodesarrollo que afecta la adquisición y desarrollo del lenguaje sin causa aparente como pérdida auditiva, discapacidad intelectual o daño neurológico. Según ASHA, el Trastorno del Desarrollo del Lenguaje (DLD/TDL) afecta la adquisición del lenguaje sin otra causa subyacente (https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/).",
     cite: true,
   },
   {
     question: "¿El TEL es lo mismo que TDL?",
     answer:
       "Sí, actualmente se usa más el término TDL (Trastorno del Desarrollo del Lenguaje) en lugar de TEL. Ambos nombres se refieren a la misma condición.",
-    acceptedAnswer:
-      "Sí, actualmente se usa más el término TDL (Trastorno del Desarrollo del Lenguaje) en lugar de TEL. Ambos nombres se refieren a la misma condición. Según ASHA, el término internacional preferido es Developmental Language Disorder (DLD), equivalente al TDL (https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿El TEL se cura?",
     answer:
       "El TEL es una condición que acompaña a la persona, pero con tratamiento adecuado los niños mejoran significativamente y desarrollan estrategias para comunicarse efectivamente.",
-    acceptedAnswer:
-      "El TEL es una condición que acompaña a la persona, pero con tratamiento adecuado los niños mejoran significativamente y desarrollan estrategias para comunicarse efectivamente. Según ASHA, la intervención temprana e intensiva mejora de forma importante las habilidades lingüísticas (https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿Cuál es la definición de TEL?",
     answer:
       "El TEL (Trastorno Específico del Lenguaje), hoy también llamado TDL, es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual.",
-    acceptedAnswer:
-      "El TEL (Trastorno Específico del Lenguaje), hoy también llamado TDL, es un trastorno del neurodesarrollo que afecta la adquisición del lenguaje sin causa aparente como sordera o discapacidad intelectual. Según ASHA, el DLD afecta aproximadamente al 7% de los niños en edad escolar (https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/).",
     cite: true,
   },
   {
     question: "¿Cuál es la diferencia entre TEL y TDL?",
     answer:
       "TEL y TDL son el mismo diagnóstico con distinto nombre. TDL (Trastorno del Desarrollo del Lenguaje) es el término más usado actualmente en guías clínicas.",
-    acceptedAnswer:
-      "TEL y TDL son el mismo diagnóstico con distinto nombre. TDL (Trastorno del Desarrollo del Lenguaje) es el término más usado actualmente en guías clínicas. Según ASHA, DLD es el nombre internacional unificado para esta condición (https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/).",
-    cite: true,
+    cite: false,
   },
 ];
 
@@ -60,7 +50,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "¿Qué es el TEL? No es solo hablar tarde",
   description:
-    "El TEL (TDL) es un trastorno del lenguaje sin causa aparente. No es solo hablar tarde. Afecta cerca del 7% de los niños. Pide la evaluación en Chillán.",
+    "El TEL (TDL) es un trastorno del lenguaje sin causa aparente. No es solo hablar tarde: persiste al comprender o armar frases. Pide la evaluación en Chillán.",
   keywords: [
     "qué es TEL",
     "definición TEL",
@@ -130,9 +120,7 @@ export default function TELGlosarioPage() {
               </h1>
               <p className="text-xl text-gray-600" data-speakable>
                 <strong>Definición breve:</strong> El <strong>TEL</strong> (también llamado <strong>TDL</strong>) es un trastorno 
-                del neurodesarrollo que afecta el desarrollo del lenguaje sin causa aparente como sordera o discapacidad intelectual.
-                Si buscas el tratamiento en Chillán, está en otra página: esta es solo la definición.
-              </p>
+                del neurodesarrollo que afecta el desarrollo del lenguaje sin causa aparente como sordera o discapacidad intelectual.              </p>
             </header>
 
             <nav
@@ -194,8 +182,12 @@ export default function TELGlosarioPage() {
                 <li>Las dificultades no se explican por falta de estimulación</li>
               </ul>
               <p>
-                Afecta aproximadamente al <strong>7% de los niños</strong> y es
-                más frecuente en varones.
+                Los estudios que reúne la{" "}
+                <a href={ASHA_URL} target="_blank" rel="noopener noreferrer">
+                  ASHA
+                </a>{" "}
+                lo sitúan entre <strong>6,4% y 8,5% de los niños</strong>, según
+                el país y la edad.
               </p>
 
               <h2>Tipos de TEL</h2>

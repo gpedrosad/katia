@@ -32,7 +32,7 @@ const faqItems = [
   {
     question: "¿La evaluación online es válida clínicamente?",
     answer:
-      "Sí para adultos con trastornos funcionales de la voz. La literatura de telefonoaudiología respalda evaluación perceptiva y acústica remota; si se sospecha lesión orgánica, se deriva a nasofibrolaringoscopía.",
+      "Sirve para revisar cómo suena y cómo usas la voz, con las limitaciones propias del audio a distancia. No reemplaza el examen de la laringe: si se sospecha una lesión o la ronquera lleva más de dos semanas, se deriva al otorrinolaringólogo.",
   },
   {
     question: "¿Cuánto dura una evaluación vocal?",
@@ -42,7 +42,7 @@ const faqItems = [
   {
     question: "¿Necesito tener diagnóstico otorrino antes de la evaluación?",
     answer:
-      "No es obligatorio. La evaluación fonoaudiológica identifica patrones de uso vocal. Si se sospecha lesión estructural, se sugiere nasofibrolaringoscopía con otorrinolaringólogo.",
+      "No es obligatorio para pedir la evaluación, que revisa cómo usas la voz. Pero si la ronquera lleva más de dos semanas, hay dolor o se sospecha una lesión, corresponde el examen de la laringe con un otorrinolaringólogo antes de iniciar la terapia.",
   },
 ];
 
@@ -63,7 +63,7 @@ export default function EvaluacionVocalOnlinePage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Evaluación vocal online para adultos: qué incluye",
-    dateModified: "2026-10-30",
+    dateModified: "2026-12-22",
     description:
       "Qué incluye la evaluación vocal online: historia de tu voz, cómo suena, pruebas e informe con plan. Adultos, por videollamada en todo Chile.",
   };
@@ -105,21 +105,20 @@ export default function EvaluacionVocalOnlinePage() {
             clínicos, sin que tengas que trasladarte.
           </p>
           <p className="not-prose my-4 rounded-xl border border-violet-200 bg-violet-50/80 p-4 text-sm text-violet-900">
-            <strong>Dato:</strong> Revisiones sistemáticas reportan concordancia
-            aceptable entre evaluación vocal presencial y por teleconsulta en
-            adultos para parámetros perceptivos y acústicos.
+            <strong>Dato:</strong> La ASHA exige que la atención
+            fonoaudiológica a distancia sea segura, efectiva y de calidad
+            equivalente a la presencial.
             <cite className="mt-1 block text-xs text-violet-700 not-italic">
               Fuente:{" "}
               <a
-                href="https://www.asha.org/practice/telepractice/"
+                href="https://www.asha.org/practice-portal/professional-issues/telepractice/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline hover:text-violet-900"
               >
                 ASHA — Telepractice
-              </a>
-              , literatura de telefonoaudiología en trastornos de la voz
-              (revisión de estudios clínicos, 2015–2024).
+              </a>{" "}
+              (en inglés).
             </cite>
           </p>
 
@@ -160,12 +159,11 @@ export default function EvaluacionVocalOnlinePage() {
               ¿Es confiable una evaluación vocal por videollamada?
             </h3>
             <p className="text-violet-800">
-              Sí. La literatura científica internacional respalda la
-              telefonoaudiología para evaluación de voz en adultos. Utilizamos
-              protocolos estandarizados, grabaciones de alta calidad y software
-              de análisis acústico. Si el cuadro clínico lo requiere, te
-              derivaremos a un otorrinolaringólogo para una nasofibrolaringoscopía
-              complementaria.
+              Permite conocer tu historia, escuchar tu voz y ver cómo la usas,
+              con protocolos clínicos y grabaciones en un lugar silencioso. El
+              audio por videollamada tiene límites y no muestra las cuerdas
+              vocales. Por eso, si el cuadro lo requiere, te derivamos a un
+              otorrinolaringólogo para una nasofibrolaringoscopía.
             </p>
           </div>
 
@@ -176,7 +174,8 @@ export default function EvaluacionVocalOnlinePage() {
             <ul>
               <li>
                 Tu voz ha cambiado: suena ronca, áspera o soplada y no mejora
-                tras 2-3 semanas.
+                tras dos semanas. En ese caso, pide también hora con un médico
+                u otorrino.
               </li>
               <li>
                 Sientes{" "}

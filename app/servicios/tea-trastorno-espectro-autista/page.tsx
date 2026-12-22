@@ -16,7 +16,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "Fonoaudióloga TEA en Chillán | Comunicación",
   description:
-    "Comunicación en niños con autismo: la fonoaudióloga en Chillán trabaja lenguaje y pragmática. Es el servicio, no la guía de señales. Agenda la evaluación.",
+    "Terapia fonoaudiológica para niños con autismo en Chillán: comunicación, lenguaje y uso social. Se adapta a cada niño y su familia. Agenda la evaluación.",
   keywords: [
     "TEA Chillán",
     "autismo fonoaudiología Chillán",
@@ -72,7 +72,7 @@ const jsonLd = {
   "@id": `${SITE_URL}${PAGE_PATH}#service`,
   name: "Fonoaudióloga para niños con autismo en Chillán",
   description:
-    "Servicio de comunicación, lenguaje y pragmática para niños con autismo en Chillán. Las señales locales están en otra página.",
+    "Servicio de comunicación, lenguaje y pragmática para niños con autismo en Chillán.",
   provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: {
     "@type": "City",
@@ -128,10 +128,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "¿Esta página es la guía de señales de TEA en Chillán?",
+      name: "¿Qué señales de comunicación conviene consultar?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Aquí está el servicio: comunicación, lenguaje y uso social del lenguaje, y cómo es la primera consulta. Las señales y cuándo consultar están en la guía local de TEA y comunicación en Chillán.",
+        text: "Que tu hijo tenga poco o ningún lenguaje verbal, repita frases sin usarlas para comunicarse, o le cueste seguir turnos de conversación. El diagnóstico de TEA lo hace un equipo médico; la fonoaudióloga evalúa la comunicación y el lenguaje.",
       },
     },
     {
@@ -431,16 +431,16 @@ export default function TEAPage() {
 
               <details className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                 <summary className="flex cursor-pointer items-start justify-between gap-4 font-semibold text-gray-900">
-                  <span>¿Esta página es la guía de señales de TEA en Chillán?</span>
+                  <span>¿Qué señales de comunicación conviene consultar?</span>
                   <span className="flex-shrink-0 text-rose-500 transition-transform group-open:rotate-180">
                     ▼
                   </span>
                 </summary>
                 <p className="mt-4 text-gray-600">
-                  No. Aquí está el servicio: comunicación, lenguaje y uso social
-                  del lenguaje, y cómo es la primera consulta. Las señales y
-                  cuándo consultar están en la guía local de TEA y comunicación
-                  en Chillán.
+                  Que tu hijo tenga poco o ningún lenguaje verbal, repita frases
+                  sin usarlas para comunicarse, o le cueste seguir turnos de
+                  conversación. El diagnóstico de TEA lo hace un equipo médico;
+                  la fonoaudióloga evalúa la comunicación y el lenguaje.
                 </p>
               </details>
 

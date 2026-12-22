@@ -177,7 +177,7 @@ export default function EjerciciosParaLaVozPage() {
               <li>
                 Incluir silencio vocal en el día si usas la voz muchas horas.
               </li>
-              <li>Tomar agua: al menos 2 litros al día, como ya está publicado.</li>
+              <li>Tomar agua a sorbos durante el día.</li>
               <li>No gritar. Hablar a volumen de conversación.</li>
             </ul>
             <p>

@@ -36,7 +36,7 @@ const faqItems = [
   {
     question: "¿Cuánto demora recuperar la voz tras parálisis?",
     answer:
-      "Depende de la causa: parálisis post-viral puede mejorar en semanas o meses; post-quirúrgica requiere seguimiento prolongado y a veces inyección o cirugía.",
+      "Depende de la causa y de cómo evoluciona el nervio, por eso no hay un plazo que se pueda asegurar. El otorrino controla la movilidad de la cuerda y define si hace falta otro tratamiento, como una inyección o una cirugía.",
   },
   {
     question: "¿Qué ejercicios se hacen para parálisis cordal?",
@@ -46,7 +46,7 @@ const faqItems = [
   {
     question: "¿La parálisis de cuerda vocal se cura?",
     answer:
-      "En muchos casos post-quirúrgicos y virales, el nervio puede recuperarse parcial o totalmente en 6-12 meses. La terapia vocal es fundamental durante ese período para optimizar la función disponible.",
+      "Depende de la causa. En algunos casos el nervio se recupera en parte o por completo, y en otros la parálisis queda. El otorrino es quien controla esa evolución. La terapia vocal trabaja la voz con la movilidad que hay, sin prometer que el nervio vuelva a moverse.",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function ParalisisCordalPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-22",
     name: TITLE,
     medicalSpecialty: "https://schema.org/SpeechPathology",
     about: {
@@ -105,8 +105,9 @@ export default function ParalisisCordalPage() {
             (bilateral) cuerdas vocales no se mueven correctamente. Esto
             produce una voz soplada, débil, con escasa proyección y, en
             algunos casos, dificultad para tragar. <strong>La rehabilitación
-            fonoaudiológica online es altamente efectiva</strong> para recuperar función vocal
-            en 6-12 meses en casos post-quirúrgicos y virales.
+            fonoaudiológica</strong> trabaja la voz con la movilidad que hay,
+            después del diagnóstico del otorrino. Si tienes dificultad para
+            respirar o te atoras al tragar, consulta a un médico cuanto antes.
           </p>
           <section>
             <h2 className="text-2xl font-bold mt-8 text-slate-900">
@@ -134,20 +135,21 @@ export default function ParalisisCordalPage() {
             </Link>
           </p>
           <p className="not-prose my-4 rounded-xl border border-slate-200 bg-slate-50/80 p-4 text-sm text-slate-900">
-            <strong>Dato:</strong> La parálisis recurrente unilateral es la
-            causa más frecuente de parálisis cordal; parte de los casos mejora
-            espontáneamente en 6–12 meses con terapia.
+            <strong>Dato:</strong> La ASHA incluye la parálisis de las cuerdas
+            vocales entre las causas neurológicas de los trastornos de la voz e
+            indica que toda persona con un trastorno de la voz debe ser
+            examinada por un médico.
             <cite className="mt-1 block text-xs text-slate-700 not-italic">
               Fuente:{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/Vocal-Cord-Paralysis/"
+                href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline hover:text-slate-900"
               >
-                ASHA — Vocal Cord Paralysis
-              </a>
-              ; literatura de otorrinolaringología y voz (parálisis unilateral).
+                ASHA — Voice Disorders
+              </a>{" "}
+              (en inglés).
             </cite>
           </p>
 
@@ -169,8 +171,8 @@ export default function ParalisisCordalPage() {
                 enfermedades degenerativas.
               </li>
               <li>
-                <strong>Idiopática:</strong> Sin causa identificable (hasta un
-                20-30% de los casos).
+                <strong>Idiopática:</strong> Sin una causa que se logre
+                identificar.
               </li>
               <li>
                 <strong>Intubación prolongada:</strong> Tras cirugías o
@@ -188,8 +190,8 @@ export default function ParalisisCordalPage() {
               glótico a través de ejercicios específicos: empujes laríngeos
               controlados, fonación en tubos de resonancia, ejercicios de
               flujo/esfuerzo vocal (LSVT, VFE) y técnicas de voz confidencial.
-              La modalidad online funciona muy bien porque el trabajo es
-              fundamentalmente vocal y respiratorio. Te guío en tiempo real
+              Se puede hacer por videollamada porque el trabajo es
+              principalmente vocal y respiratorio. Te guío en tiempo real
               y ajusto los ejercicios según tu respuesta.
             </p>
           </div>
@@ -199,14 +201,13 @@ export default function ParalisisCordalPage() {
               ¿La parálisis cordal se recupera?
             </h2>
             <p>
-              Depende de la causa. En muchos casos (especialmente
-              post-quirúrgicos y virales), el nervio puede recuperarse
-              parcial o totalmente en <strong>6-12 meses</strong>. Durante
-              ese período, la terapia vocal es fundamental para optimizar
-              la voz con la movilidad disponible. Si la parálisis es
-              permanente, la fonoaudiología permite desarrollar mecanismos
-              compensatorios eficientes que mejoran significativamente la
-              calidad vocal y la calidad de vida.
+              Depende de la causa. En algunos casos el nervio se recupera en
+              parte o por completo, y en otros la parálisis queda. No hay un
+              plazo que se pueda asegurar: <strong>el otorrino controla esa
+              evolución</strong>. Mientras tanto, la terapia vocal trabaja la
+              voz con la movilidad disponible. Si la parálisis es permanente,
+              el objetivo es aprender a compensar para hablar con menos
+              esfuerzo.
             </p>
           </section>
 

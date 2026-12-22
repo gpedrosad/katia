@@ -22,7 +22,7 @@ export const metadata = buildPageMetadata({
   path: "/voz-online/fonoaudiologa-voz-temuco",
   title: "Fonoaudióloga de voz online en Temuco | Disfonía y nódulos",
   description:
-    "¿Eres de Temuco y sientes molestia prolongada al hablar? Rehabilitación fonoaudiológica experta 100% online sin largos traslados médicos. Reserva tu cupo.",
+    "¿Eres de Temuco y sientes molestia prolongada al hablar? Evaluación y terapia de voz por videollamada, coordinada con tu otorrino.",
 });
 
 export default function FonoaudiologaVozTemucoPage() {
@@ -58,52 +58,52 @@ export default function FonoaudiologaVozTemucoPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              La intensa fatiga térmica de invierno en <strong>Temuco</strong> o los extenuantes días docentes de La Araucanía detonan daños permanentes en la voz. Pon fin a tu afonía sin necesidad de gastar horas de movilización clínica; tu especialista fonoaudiológica está disponible desde tu hogar vía virtual exhaustiva.
+              Si vives en <strong>Temuco</strong> o en otra comuna de La Araucanía y te cansas al hablar o andas con la voz ronca, puedes hacer la evaluación y la terapia de voz por videollamada. Si la ronquera lleva más de dos semanas, el primer paso es que un médico, idealmente otorrinolaringólogo, revise tu laringe.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-green-800">
-              <strong>Dato:</strong> Hasta el 58% de los docentes desarrollará un trastorno de la voz durante su carrera (ASHA).
+              <strong>Dato:</strong> Se estima que los docentes tienen entre 2 y 3 veces más probabilidades que la población general de desarrollar un trastorno de la voz.
               <cite className="mt-1 block text-xs text-green-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice/Teachers-Use-Their-Voices/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-green-900"
                 >
                   American Speech-Language-Hearing Association (ASHA)
                 </a>
-                , trastornos de la voz en docentes.
+                , Voice Disorders (en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-green-50 p-8 rounded-2xl border border-green-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-green-900 mt-0 mb-4">
-                El frío de Temuco puede esconder daños serios como pólipos o nódulos
-              </h3>
+              <h2 className="text-2xl font-bold text-green-900 mt-0 mb-4">
+                ¿Ronquera que no se va después de un resfrío?
+              </h2>
               <p className="text-green-800 mb-6 text-left">
-                Creer un &quot;estoy afónico de frío&quot; persistente tras 2 o 3 semanas no es normal. La disfonía continuada agrava los cuadros. La nueva recomendación mundial de atención indica iniciar <strong>terapia vocal intensiva</strong> desde espacios controlados, como tu hogar seguro.
+                La voz suele cambiar con un resfrío y volver cuando este pasa. Si la ronquera dura más de dos semanas, consulta a un <strong>médico u otorrinolaringólogo</strong>: ese examen permite saber qué ocurre en las cuerdas vocales. Con el diagnóstico claro, la terapia trabaja la técnica, la respiración y los hábitos vocales.
               </p>
               <WhatsAppCTA
                 message="Hola, escribo desde Temuco y necesito evaluación para un problema de voz."
                 className="bg-green-600 hover:bg-green-700 ring-green-300 w-full sm:w-auto"
               >
-                Atención experta para La Araucanía
+                Consultar desde La Araucanía
               </WhatsAppCTA>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-green-900 border-b pb-2">
-              Transformamos la tortura de hablar por confianza
+              Cómo se trabaja la voz por videollamada
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Abordaje Quirúrgico Evitable:</strong> Múltiples diagnósticos referenciados desde clínicas del sur inician vía tele-audiología evitándose cuchillos.
+                <strong>Con diagnóstico médico:</strong> Si ya te diagnosticaron nódulos, disfonía funcional u otro cuadro, la terapia se ajusta a ese diagnóstico. Si corresponde o no una cirugía lo decide tu otorrino.
               </li>
               <li>
-                <strong>Terapia Vocal Remota Integral:</strong> Se te proporcionarán módulos precisos y evaluables sin excusas climáticas ni barreras para <Link href="/voz-online/fatiga-vocal-tratamiento-online" className="text-green-600 font-bold border-b border-green-300">quitar la fatiga vocal</Link>.
+                <strong>Ejercicios guiados:</strong> En la sesión practicas con corrección en el momento y te quedan ejercicios breves para la semana. Así se trabaja también la <Link href="/voz-online/fatiga-vocal-tratamiento-online" className="text-green-600 font-bold border-b border-green-300">fatiga vocal</Link>.
               </li>
             </ul>
           </section>

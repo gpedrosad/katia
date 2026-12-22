@@ -421,26 +421,18 @@ export default function FonoaudiologaNinosChillanPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-10 text-center text-lg leading-relaxed text-gray-600">
-              El Trastorno Específico del Lenguaje (TEL) afecta aproximadamente al{" "}
-              <strong>7% de los niños en edad escolar</strong>, según estimaciones de la{" "}
+              Los estudios que reúne la{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/language-disorders/"
+                href="https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-rose-600 underline hover:text-rose-700"
               >
                 American Speech-Language-Hearing Association (ASHA)
               </a>{" "}
-              y la{" "}
-              <a
-                href="https://www.who.int/news-room/fact-sheets/detail/developmental-disabilities-in-children"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-rose-600 underline hover:text-rose-700"
-              >
-                Organización Mundial de la Salud (OMS)
-              </a>
-              . Una evaluación temprana permite identificar si tu hijo necesita apoyo.
+              sitúan el Trastorno Específico del Lenguaje (TEL o TDL) entre{" "}
+              <strong>6,4% y 8,5% de los niños</strong>, según el país y la
+              edad. Una evaluación temprana permite identificar si tu hijo necesita apoyo.
             </p>
             <div className="mb-10 text-center">
               {/* H2 con variación de keyword */}

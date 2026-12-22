@@ -9,7 +9,7 @@ const faqItems = [
   {
     question: "¿Puedo hacer terapia vocal online si vivo en Antofagasta?",
     answer:
-      "Sí. Atendemos al norte de Chile por videollamada, sin perder tiempo en traslados ni turnos presenciales.",
+      "Sí. Atendemos al norte de Chile por videollamada, con horarios que se coordinan según tus turnos. Si la ronquera lleva más de dos semanas, consulta primero a un médico u otorrinolaringólogo.",
   },
   {
     question: "¿Qué trastornos de la voz se tratan online desde Antofagasta?",
@@ -65,52 +65,52 @@ export default function FonoaudiologaVozAntofagastaPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Si el clima del desierto, los turnos extenuantes corporativos o el polvo de <strong>Antofagasta</strong> agotó por entero tus cuerdas vocales, tenemos la solución. No sacrifiques tu escaso tiempo libre viajando al médico en la ciudad. Restaura tu volumen de resonancia y frena la afonía cómodamente con mi terapia online.
+              Si vives en <strong>Antofagasta</strong> y terminas los turnos con la voz cansada o ronca, puedes hacer la terapia de voz por videollamada. Si la ronquera lleva más de dos semanas, consulta primero a un médico u otorrinolaringólogo: la terapia acompaña esa evaluación, no la reemplaza.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-orange-800">
-              <strong>Dato:</strong> Los profesionales con uso vocal intensivo presentan mayor riesgo de trastornos de la voz que la población general.
+              <strong>Dato:</strong> Se estima que los docentes, que usan la voz de forma intensiva, tienen entre 2 y 3 veces más probabilidades que la población general de desarrollar un trastorno de la voz.
               <cite className="mt-1 block text-xs text-orange-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice-Disorders/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-orange-900"
                 >
                   ASHA — Voice Disorders
                 </a>
-                , occupational voice disorders.
+                {" "}(en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-orange-50 p-8 rounded-2xl border border-orange-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-orange-900 mt-0 mb-4">
-                La urgencia de frenar el desgaste progresivo en la garganta
-              </h3>
+              <h2 className="text-2xl font-bold text-orange-900 mt-0 mb-4">
+                Cuándo consultar por una ronquera que no se va
+              </h2>
               <p className="text-orange-800 mb-6 text-left">
-                Cuando una voz &quot;picada&quot; no sana por largos periodos ni bebiendo litro de fluidos, estás ante una <Link href="/voz-online/tratamiento-disfonia-online" className="text-orange-600 font-bold border-b border-orange-300">disfonía persistente</Link>. Telemedicina interactiva es el paso indicado, donde monitorearemos un riguroso plan de ejercicios de rehabilitación para restaurar la función perdida antes de un desenlace nodular.
+                Si tu voz sigue ronca después de dos semanas, aunque descanses y tomes agua, puede tratarse de una <Link href="/voz-online/tratamiento-disfonia-online" className="text-orange-600 font-bold border-b border-orange-300">disfonía persistente</Link>. El primer paso es que un otorrinolaringólogo examine tu laringe. Con ese diagnóstico armamos un plan de ejercicios y hábitos vocales, y lo revisamos por videollamada.
               </p>
               <WhatsAppCTA
                 message="Hola, busco fonoaudióloga para la voz desde Antofagasta(Online)."
                 className="bg-orange-600 hover:bg-orange-700 ring-orange-300 w-full sm:w-auto"
               >
-                Inicia Fonoaudiología Online Aquí
+                Consultar por terapia de voz
               </WhatsAppCTA>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-orange-900 border-b pb-2">
-              Teleasistencia Vocal Profesional Optimizada
+              Cómo se adapta la terapia a tu trabajo
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Profesionales y Liderazgo:</strong> Presentar, coordinar e imponer sin quedarse afónico exige técnica clínica. Mi servicio diagnosticará tu desgaste.
+                <strong>Si hablas mucho en el trabajo:</strong> Revisamos cómo usas la voz al presentar, coordinar o dar instrucciones, y practicamos técnica para hacerlo con menos esfuerzo. El diagnóstico de la laringe lo hace el otorrino.
               </li>
               <li>
-                <strong>Flexibilidad frente a turnos y guardias:</strong> Coordinaremos horas funcionales desde Antofagasta para asegurar tu resguardo vital sin mover el auto de tu residencia.
+                <strong>Si trabajas por turnos:</strong> Coordinamos las sesiones según tu calendario de turnos y descansos.
               </li>
             </ul>
           </section>

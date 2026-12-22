@@ -46,7 +46,7 @@ export default function LenguajeInfantilPage() {
       ]}
       eyebrow="Lenguaje infantil"
       title="Lenguaje infantil: guías para padres"
-      lead="Cuatro dudas que se repiten cuando el habla de tu hijo no se parece a la de otros niños de su edad. Cada guía observa una situación. La evaluación en Chillán mira a tu hijo, no a la guía."
+      lead="Seis dudas que se repiten cuando el habla de tu hijo no se parece a la de otros niños de su edad. Cada guía observa una situación. La evaluación en Chillán mira a tu hijo, no a la guía."
       related={[
         { href: "/fonoaudiologa-ninos-chillan", label: "Fonoaudióloga infantil en Chillán" },
         { href: "/servicios/terapia-lenguaje-infantil", label: "Terapia de lenguaje infantil" },

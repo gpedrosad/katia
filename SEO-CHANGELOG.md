@@ -2,6 +2,20 @@
 
 Log de optimizaciones SEO on-page, ordenadas por fecha (más reciente primero).
 
+## 2026-12-22 — Hallazgos prioritarios de la auditoría `docs/seo/auditoria-seo-2026-12-21.md`
+
+Sin cambios de URL, canonical ni redirects. Una URL nueva: `/privacidad`.
+
+- **Promesas y frases de riesgo:** reescritas en el hub de voz, las 5 ciudades y las subpáginas de voz. Fuera «daños permanentes», «cuchillos», «el mejor tratamiento», «misma efectividad», «irreversible» y similares. Con ronquera de más de 2 semanas, el texto manda primero al médico u otorrinolaringólogo. Cambian los H1 de Concepción y Santiago.
+- **Fuentes:** las URLs de ASHA `/public/…` y la de telepráctica estaban rotas (responden 200 con «Page Cannot Be Found»). Se reemplazaron por páginas del Practice Portal comprobadas una por una, o se quitaron. Fuera las citas de OMS (`developmental-disabilities-in-children`) y Minsal sin respaldo.
+- **Cifras:** fuera `~7 %`, `58 %`, `6–10 %` y `20–30 %`. TEL: «entre 6,4% y 8,5%, según el país y la edad» (ASHA).
+- **`/privacidad`:** página nueva, enlazada en el footer y en `lib/seo-routes.ts`; entra sola al sitemap.
+- **Copy que explicaba el sitio:** reescrito en `/chillan/[slug]`, tratamientos, servicio TEA y glosario.
+- **Erratas y footer:** «atenderne», «Sin limites», «Cuatro dudas» (son seis), H3 antes del H2 en Temuco, «Más de 42 familias» → «42 familias». Teléfono con enlace `tel:` en el footer.
+- **Ojo al medir:** varias páginas tocadas están dentro de ventanas CTR abiertas (medición entre 2026-12-23 y 2027-01-04), entre ellas `/voz-online/higiene-vocal-cuidado-voz`.
+
+Post-deploy: revisar el sitemap en GSC y pedir indexación de `/privacidad`, el hub de voz, Temuco, Viña del Mar, Antofagasta, Concepción, Santiago y `/chillan/tel`.
+
 ## 2026-12-21 — Quick wins pendientes del informe `REPORTE-SEO-2026-12-09.md` (confianza, datos y limpieza)
 
 Contexto: QW1, QW2, QW4, QW5, QW6, QW8 y QW9 ya estaban en `main` (`eadfb21`, 2026-12-10) y verificados en producción el 2026-12-21. Esta pasada cierra lo que faltaba. No se tocó ningún H1, URL, canonical ni redirect.

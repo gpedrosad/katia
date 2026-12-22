@@ -23,7 +23,7 @@ const faqItems = [
   {
     question: "¿Por qué es importante la intervención temprana?",
     answer:
-      "La OMS destaca que detectar a tiempo retrasos del desarrollo, incluido el lenguaje, mejora resultados educativos y familiares. Fuente: https://www.who.int/news-room/fact-sheets/detail/developmental-disabilities-in-children",
+      "Porque permite apoyar al niño mientras está aprendiendo a comunicarse, antes de que la dificultad se note más en el jardín o el colegio. También le da a la familia pautas concretas para la casa.",
   },
 ];
 

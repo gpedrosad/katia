@@ -27,12 +27,12 @@ const faqItems = [
   {
     question: "¿Cuánto dura el tratamiento de disfonía online?",
     answer:
-      "Depende del tipo y antigüedad del cuadro. Casos funcionales suelen mejorar en 6–12 semanas con adherencia al plan; lesiones orgánicas pueden requerir más tiempo y coordinación con otorrinolaringología.",
+      "Depende del tipo y antigüedad del cuadro. Después de la evaluación se define un plan y se revisa según cómo avanza. Si hay una lesión en las cuerdas, se coordina con el otorrino.",
   },
   {
     question: "¿Cuándo debo consultar por disfonía?",
     answer:
-      "Si la ronquera o cambio de voz persiste más de 2–3 semanas sin resfriado, empeora progresivamente o duele al hablar. La ASHA recomienda evaluación oportuna para evitar cronicidad.",
+      "Si la ronquera o el cambio de voz dura más de dos semanas sin resfriado, empeora o duele al hablar, consulta a un médico u otorrinolaringólogo. Si aparece dificultad para respirar o pierdes la voz de golpe, no esperes. La terapia de voz acompaña ese diagnóstico.",
   },
 ];
 
@@ -82,68 +82,68 @@ export default function TratamientoDisfoniaPage() {
               </p>
             </div>
             <p className="lead font-medium text-gray-700 max-w-3xl mx-auto">
-              Si llevas semanas con la voz áspera o &quot;rasposa&quot;, sintiendo que la voz vibra mal en tu garganta, necesitas detenerte. La disfonía no es una condición normal, es una alarma de tu cuerpo pidiendo ayuda especializada.
+              Si llevas semanas con la voz áspera o &quot;rasposa&quot;, conviene averiguar la causa. La disfonía es un síntoma: puede venir de cómo usas la voz o de una lesión en las cuerdas, y eso se aclara con un examen médico.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-rose-800">
-              <strong>Dato:</strong> La ASHA indica que la ronquera que persiste más de dos semanas sin causa respiratoria justifica evaluación fonoaudiológica u otorrinolaringológica.
+              <strong>Dato:</strong> La ASHA indica que toda persona con un trastorno de la voz debe ser examinada por un médico.
               <cite className="mt-1 block text-xs text-rose-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Hoarseness/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-rose-900"
                 >
                   American Speech-Language-Hearing Association (ASHA)
                 </a>
-                , señales de alarma en trastornos de la voz.
+                , Voice Disorders (en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-rose-50 p-8 rounded-2xl border border-rose-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-rose-900 mt-0 mb-4">
-                El riesgo de &quot;esperar a que se pase solo&quot;
-              </h3>
+              <h2 className="text-2xl font-bold text-rose-900 mt-0 mb-4">
+                Si la ronquera no se pasa sola
+              </h2>
               <p className="text-rose-800 mb-6 text-left">
-                Una disfonía que pasa de funcional (por mal uso prolongado) a orgánica en cuestión de meses puede traer la aparición de patologías severas. No tienes que perder tiempo con desplazamientos en la ciudad. Puedes tratarlo 100% online y recuperar tu calidad vocal desde tu habitación.
+                Primero, el otorrinolaringólogo examina la laringe y descarta una lesión que necesite otro tratamiento. Después, la rehabilitación vocal busca que hables con menos esfuerzo, que la voz se canse menos y que sepas cuidarla en el día a día. El avance depende de la causa y de la práctica, y se revisa en cada sesión.
               </p>
               <WhatsAppCTA
-                message="Hola, tengo disfonía hace semanas y necesito rehabiliatación online."
+                message="Hola, tengo disfonía hace semanas y quiero consultar por rehabilitación online."
                 className="bg-rose-600 hover:bg-rose-700 ring-rose-300 w-full sm:w-auto"
               >
-                Tratar mi Disfonía Ahora
+                Consultar por mi disfonía
               </WhatsAppCTA>
               <p className="text-xs mt-3 text-rose-700 font-bold opacity-80">
-                Respuesta el mismo día. Agenda tu primera sesión esta semana.
+                Coordinamos la primera sesión por WhatsApp.
               </p>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-rose-900 border-b pb-2">
-              Tipos de Disfonía que rehabilitamos online a diario
+              Tipos de disfonía que se trabajan online
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Disfonía funcional de alto impacto:</strong> Has abusado de tu voz hablando demasiado tiempo, con fuerza o sin técnica, y ahora suena opaca y &quot;rota&quot;. ¡La que mejor pronóstico rápido tiene con nuestro entrenamiento!
+                <strong>Disfonía funcional:</strong> Has hablado mucho tiempo, con fuerza o sin técnica, y ahora la voz suena opaca o &quot;rota&quot;. La terapia trabaja justamente esa forma de usar la voz.
               </li>
               <li>
-                <strong>Disfonía orgánica con patologías estructurales:</strong> Tienes <Link href="/voz-online/nodulos-vocales-tratamiento-online" className="text-rose-600 font-bold border-b border-rose-300">nódulos vocales descubiertos</Link>, <Link href="/voz-online/polipos-en-las-cuerdas-vocales" className="text-rose-600 font-bold border-b border-rose-300">pólipos</Link> o parálisis, y ya tienes un informe del otorrino. La terapia acompaña esa indicación: no la reemplaza.
+                <strong>Disfonía orgánica:</strong> Tienes <Link href="/voz-online/nodulos-vocales-tratamiento-online" className="text-rose-600 font-bold border-b border-rose-300">nódulos vocales</Link>, <Link href="/voz-online/polipos-en-las-cuerdas-vocales" className="text-rose-600 font-bold border-b border-rose-300">pólipos</Link> o parálisis, y ya tienes un informe del otorrino. La terapia acompaña esa indicación: no la reemplaza.
               </li>
               <li>
-                <strong>Disfonía por tensión muscular extrema (DTM):</strong> Cargas con un nivel de estrés y sobrecarga al hablar que provoca que tus cuerdas y la musculatura del cuello intenten suplir el trabajo. Produce un claro dolor y sensación de &quot;acogotamiento&quot;.
+                <strong>Disfonía por tensión muscular (DTM):</strong> Los músculos del cuello y la laringe se aprietan al hablar. Puede haber dolor o sensación de garganta apretada.
               </li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-2xl font-bold mt-12 text-rose-900">
-              Transformar tu Disfonía online en tu espacio real
+              Cómo son las sesiones
             </h2>
             <p>
-              El proceso se hace 100% mediante videollamadas. Nos enfocaremos en una rehabilitación paso-a-paso de tus cuerdas vocales con ejercicios de técnica vocal (desde la relajación laríngea hasta la instalación de un patrón de resonancia frontal óptimo). Te guío, te corrigiendo visual y auditivamente en el acto.
+              Las sesiones son por videollamada. Avanzamos paso a paso con ejercicios de técnica vocal, desde la relajación de la laringe hasta el trabajo de resonancia. Te guío y te corrijo en el momento, por lo que veo y escucho.
             </p>
           </section>
 

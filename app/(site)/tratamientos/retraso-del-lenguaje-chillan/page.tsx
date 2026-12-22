@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "¿Qué incluye la evaluación y cómo son las sesiones en Chillán?",
-    a: "La evaluación inicial revisa comprensión y expresión. Las sesiones son presenciales, con juego y rutinas comunicativas, y al terminar te llevas una guía para practicar en casa. Las edades de las primeras palabras están en la guía de hitos, no en esta página de tratamiento.",
+    a: "La evaluación inicial revisa comprensión y expresión. Las sesiones son presenciales, con juego y rutinas comunicativas, y al terminar te llevas una guía para practicar en casa.",
   },
 ];
 
@@ -159,12 +159,12 @@ export default function RetrasoLenguajePage() {
               data-speakable
               className="mb-6 text-xl leading-relaxed text-gray-600"
             >
-              Esta página es el tratamiento del retraso del lenguaje en Chillán,
-              para niños que hablan poco, no arman frases o se frustran al
-              comunicarse. La evaluación revisa comprensión y expresión. Las
-              sesiones son presenciales, con juego y rutinas, y incluyen una guía
-              para practicar en casa. Si buscas las edades de las primeras
-              palabras, esa guía es la de{" "}
+              Tratamiento del retraso del lenguaje en Chillán para niños que
+              hablan poco, no arman frases o se frustran al comunicarse. La
+              evaluación revisa comprensión y expresión. Las sesiones son
+              presenciales, con juego y rutinas, e incluyen una guía para
+              practicar en casa. Si quieres saber qué se espera a cada edad,
+              revisa los{" "}
               <Link href="/recursos/hitos-del-lenguaje-por-edad" className="font-medium text-rose-700 underline">
                 hitos del lenguaje por edad
               </Link>
@@ -217,18 +217,18 @@ export default function RetrasoLenguajePage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">
-              Los trastornos del lenguaje afectan aproximadamente al{" "}
-              <strong>7% de los niños en edad escolar</strong>, según la{" "}
+              Una referencia para consultar: a los <strong>2 años</strong>, decir
+              menos de 50 palabras y no juntar todavía dos. Así describe la{" "}
               <a
-                href="https://www.asha.org/public/speech/disorders/language-disorders/"
+                href="https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-rose-600 underline hover:text-rose-700"
               >
                 ASHA
-              </a>
-              . Detectar un retraso a tiempo permite intervenir antes de que
-              impacte el jardín o la escuela.
+              </a>{" "}
+              el inicio tardío del lenguaje. Detectarlo a tiempo permite apoyar al
+              niño antes de que entre al jardín o a la escuela.
             </p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad

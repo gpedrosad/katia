@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   BUSINESS_NAME,
   BUSINESS_PHONE_DISPLAY,
+  BUSINESS_PHONE_E164,
   GOOGLE_BUSINESS_PROFILE_URL,
   SERVICE_AREA_CITY,
   SERVICE_AREA_REGION,
@@ -198,7 +199,13 @@ export function Footer() {
               📍 {SERVICE_AREA_CITY}, {SERVICE_AREA_REGION}, Chile
             </p>
             <p className="mt-2 text-sm text-gray-400">
-              📞 {BUSINESS_PHONE_DISPLAY}
+              📞{" "}
+              <a
+                href={`tel:${BUSINESS_PHONE_E164}`}
+                className="hover:text-rose-400 hover:underline"
+              >
+                {BUSINESS_PHONE_DISPLAY}
+              </a>
             </p>
             <p className="mt-3">
               <a
@@ -370,6 +377,14 @@ export function Footer() {
           <p className="mt-2 text-xs text-gray-400">
             Especialista en terapia de lenguaje infantil, trastornos del habla y
             comunicación
+          </p>
+          <p className="mt-3 text-sm">
+            <Link
+              href="/privacidad"
+              className="text-gray-400 hover:text-rose-400 hover:underline"
+            >
+              Política de privacidad
+            </Link>
           </p>
         </div>
       </div>

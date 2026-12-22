@@ -35,7 +35,7 @@ const faqItems = [
   {
     question: "¿Cuánto dura un programa para profesionales de la voz?",
     answer:
-      "Varía según la lesión: desde 6 semanas en disfonía funcional hasta varios meses si hay nódulos o cirugía previa.",
+      "Varía según el diagnóstico, la carga vocal de tu trabajo y la práctica entre sesiones. Después de la evaluación se define un plan y se revisa según cómo avanza.",
   },
   {
     question: "¿Qué incluye la rehabilitación de la voz en profesionales?",
@@ -104,38 +104,38 @@ export default function RehabilitacionVocalProfesionalesPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Como cantante, actor, animador u orador recurrente, tu instrumento vocal es el centro de tu sustento. Cuando experimentas quiebres sorpresivos, notas que se escapan o fatiga incontrolable post-show, tu carrera entera entra en pánico.
+              Como cantante, actor, animador u orador recurrente, tu instrumento vocal es el centro de tu sustento. Si aparecen quiebres, notas que se escapan o cansancio después de cada función, conviene revisar qué está pasando. Si dura más de dos semanas, parte por un otorrinolaringólogo.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-indigo-800">
-              <strong>Dato:</strong> Los cantantes profesionales reportan hasta 5 veces más síntomas vocales que hablantes ocasionales.
+              <strong>Dato:</strong> Una revisión de estudios que cita la ASHA estima que, en promedio, un 46% de los cantantes presenta un trastorno de la voz.
               <cite className="mt-1 block text-xs text-indigo-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice/Performers-Use-Their-Voices/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-indigo-900"
                 >
-                  ASHA — Performers and Voice
+                  ASHA — Voice Disorders
                 </a>
-                ; estudios de medicina de la voz en artistas.
+                {" "}(en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-indigo-50 p-8 rounded-2xl border border-indigo-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-indigo-900 mt-0 mb-4">
-                Devuélvele a tu instrumento su potencia y sanidad original
-              </h3>
+              <h2 className="text-2xl font-bold text-indigo-900 mt-0 mb-4">
+                Terapia ajustada a cómo usas la voz
+              </h2>
               <p className="text-indigo-800 mb-6 text-left">
-                El dolor y la inestabilidad en la voz humana profesional no ocurre por azar. Ocurre por uso indebido y sobrecarga bajo tensión. A través de nuestra terapia de rehabilitación 100% online y personalizada te devolveremos el rango, la proyección clara y la resistencia de atleta vocal que necesitas arriba del escenario.
+                El dolor o la inestabilidad de la voz pueden venir de la sobrecarga, de la técnica o de una lesión, por eso importa el diagnóstico. En la terapia trabajamos respiración, resonancia, proyección y recuperación después del uso intenso. Los objetivos se definen contigo según tu trabajo y se revisan durante el proceso.
               </p>
               <WhatsAppCTA
-                message="Hola, soy profesional vocal y necesito ayuda experta vía online."
+                message="Hola, uso la voz para trabajar y quiero consultar por terapia vocal online."
                 className="bg-indigo-600 hover:bg-indigo-700 ring-indigo-300 w-full sm:w-auto"
               >
-                Recuperar Mi Voz Profesional
+                Consultar por mi voz profesional
               </WhatsAppCTA>
               <p className="text-xs mt-3 text-indigo-700 font-bold opacity-80">
                 Atención confidencial, como en toda consulta de salud.
@@ -145,17 +145,17 @@ export default function RehabilitacionVocalProfesionalesPage() {
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-indigo-900 border-b pb-2">
-              Pesadillas que soluciono a menudo con Profesionales
+              Motivos de consulta frecuentes en profesionales
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Pérdida de Registro Superior:</strong> Antes llegabas a ese agudo cantando con holgura. Hoy la voz se &quot;pica&quot; o se quiebra a puro aire y dolor.
+                <strong>Pérdida de agudos:</strong> Antes llegabas a esa nota con holgura y hoy la voz se quiebra, sale con aire o duele.
               </li>
               <li>
-                <strong>Fatiga de Streaming Continuo:</strong> Creadores de contenido y podcasters cuyas sesiones de 4 horas los dejan totalmente destruidos.
+                <strong>Cansancio en grabaciones largas:</strong> Creadores de contenido y podcasters que terminan sin voz después de varias horas seguidas.
               </li>
               <li>
-                <strong>Cansancio Falso por Monotonía:</strong> Locutores que están forzando sus cuerdas por &quot;impostar&quot; tonos bajos artificiales dañinos.
+                <strong>Voz impostada:</strong> Locutores que fuerzan un tono grave que no es el suyo y terminan con la voz cansada.
               </li>
             </ul>
           </section>

@@ -1,6 +1,6 @@
 # INDEX — hechos densos (leer primero)
 
-Actualizado: **2026-12-05**
+Actualizado: **2026-12-22**
 
 ## Identidad / NAP
 
@@ -105,3 +105,5 @@ Actualizado: **2026-12-05**
 - No publicar calle en schema/footer sin decisión explícita
 - No regenerar informe GSC sin token válido (`invalid_grant` → `npm run gsc:auth`)
 - No usar `g.page` ni fade opacity en LCP de landings Ads
+- No citar ASHA solo por el 200: las páginas inexistentes también lo devuelven. Usar `/practice-portal/…` y leer el contenido (2026-12-22)
+- No agregar tags, analítica ni formularios sin actualizar `/privacidad` (2026-12-22)

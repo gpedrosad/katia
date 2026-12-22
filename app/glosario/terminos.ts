@@ -23,7 +23,7 @@ export type GlosarioTermino = {
   chillanSlug?: string;
   servicioHref?: string;
   whatsappText: string;
-  /** URL de referencia clínica (ASHA, OMS, etc.) para citabilidad */
+  /** URL de referencia clínica verificada (ASHA responde 200 aunque la página no exista: revisar el contenido) */
   sourceUrl?: string;
   sourceLabel?: string;
 };
@@ -93,8 +93,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por dislalia",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/articulation-and-phonology/",
-    sourceLabel: "ASHA — Articulation and Phonology",
+      "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/",
+    sourceLabel: "ASHA — Articulation and Phonology (en inglés)",
   },
   {
     slug: "tel",
@@ -116,7 +116,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
       "Trastorno Específico del Lenguaje (TDL): guía sobre síntomas, diagnóstico y tratamiento.",
     definitionParagraphs: [
       "El TEL o TDL (Trastorno del Desarrollo del Lenguaje) es un trastorno del neurodesarrollo que afecta la adquisición y el desarrollo del lenguaje sin una causa evidente como pérdida auditiva, discapacidad intelectual o daño neurológico.",
-      "Afecta aproximadamente al 7% de los niños. Con intervención fonoaudiológica temprana e intensiva, muchos mejoran de forma importante en vocabulario, gramática y comprensión.",
+      "Los estudios que reúne la ASHA lo sitúan entre 6,4% y 8,5% de los niños, según el país y la edad. Con intervención fonoaudiológica, muchos avanzan en vocabulario, gramática y comprensión.",
     ],
     commonSigns: [
       "Vocabulario muy limitado para la edad",
@@ -151,8 +151,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/tel-trastorno-especifico-lenguaje",
     whatsappText: "Hola, quiero consultar por TEL",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/",
-    sourceLabel: "ASHA — Developmental Language Disorder",
+      "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+    sourceLabel: "ASHA — Spoken Language Disorders (en inglés)",
   },
   {
     slug: "tea",
@@ -208,8 +208,9 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     chillanSlug: "tea-comunicacion",
     servicioHref: "/servicios/tea-trastorno-espectro-autista",
     whatsappText: "Hola, quiero consultar por TEA y comunicación",
-    sourceUrl: "https://www.asha.org/public/speech/disorders/Autism/",
-    sourceLabel: "ASHA — Autism",
+    sourceUrl:
+      "https://www.asha.org/practice-portal/clinical-topics/autism/",
+    sourceLabel: "ASHA — Autism (en inglés)",
   },
   {
     slug: "trastorno-fonologico",
@@ -281,8 +282,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por trastorno fonológico",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/phonological-disorders/",
-    sourceLabel: "ASHA — Phonological Disorders",
+      "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/",
+    sourceLabel: "ASHA — Articulation and Phonology (en inglés)",
   },
   {
     slug: "retraso-del-lenguaje",
@@ -355,8 +356,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/terapia-lenguaje-infantil",
     whatsappText: "Hola, quiero consultar por retraso del lenguaje",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/",
-    sourceLabel: "ASHA — Developmental Language Disorder",
+      "https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/",
+    sourceLabel: "ASHA — Late Language Emergence (en inglés)",
   },
   {
     slug: "conciencia-fonologica",
@@ -429,8 +430,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/dificultades-lectoescritura",
     whatsappText: "Hola, quiero consultar por conciencia fonológica",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/Literacy-and-Communication-Disorders/",
-    sourceLabel: "ASHA — Literacy and Communication Disorders",
+      "https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/",
+    sourceLabel: "ASHA — Written Language Disorders (en inglés)",
   },
   {
     slug: "disfasia",
@@ -499,8 +500,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/tel-trastorno-especifico-lenguaje",
     whatsappText: "Hola, quiero consultar por disfasia o TEL",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/Developmental-Language-Disorders/",
-    sourceLabel: "ASHA — Developmental Language Disorder",
+      "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+    sourceLabel: "ASHA — Spoken Language Disorders (en inglés)",
   },
   {
     slug: "disartria",
@@ -567,8 +568,9 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     ],
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por disartria",
-    sourceUrl: "https://www.asha.org/public/speech/disorders/dysarthria/",
-    sourceLabel: "ASHA — Dysarthria",
+    sourceUrl:
+      "https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults/",
+    sourceLabel: "ASHA — Dysarthria in Adults (en inglés)",
   },
   {
     slug: "apraxia-del-habla",
@@ -637,8 +639,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por apraxia del habla",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/apraxia-of-speech/",
-    sourceLabel: "ASHA — Childhood Apraxia of Speech",
+      "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/",
+    sourceLabel: "ASHA — Childhood Apraxia of Speech (en inglés)",
   },
   {
     slug: "disfemia",
@@ -706,8 +708,9 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     chillanSlug: "disfemia",
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por tartamudez",
-    sourceUrl: "https://www.asha.org/public/speech/disorders/stutter/",
-    sourceLabel: "ASHA — Stuttering",
+    sourceUrl:
+      "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/",
+    sourceLabel: "ASHA — Fluency Disorders (en inglés)",
   },
   {
     slug: "dislexia",
@@ -717,7 +720,7 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     category: "Lectoescritura",
     metaTitle: "¿Qué es la dislexia? | Definición breve",
     metaDescription:
-      "Definición breve de dislexia: dificultad específica para aprender a leer, con base en el lenguaje oral. En Chillán, la evaluación está en otra página.",
+      "Definición breve de dislexia: dificultad específica para aprender a leer, con base en el lenguaje oral.",
     keywords: [
       "qué es dislexia",
       "dislexia definición",
@@ -765,8 +768,8 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     servicioHref: "/servicios/dificultades-lectoescritura",
     whatsappText: "Hola, quiero consultar por dislexia",
     sourceUrl:
-      "https://www.asha.org/public/speech/disorders/Literacy-and-Communication-Disorders/",
-    sourceLabel: "ASHA — Literacy and Communication Disorders",
+      "https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/",
+    sourceLabel: "ASHA — Written Language Disorders (en inglés)",
   },
   {
     slug: "praxias-orofaciales",
@@ -833,9 +836,6 @@ export const GLOSARIO_TERMINOS: GlosarioTermino[] = [
     ],
     servicioHref: "/servicios/trastornos-del-habla",
     whatsappText: "Hola, quiero consultar por terapia del habla",
-    sourceUrl:
-      "https://www.asha.org/public/speech/disorders/articulation-and-phonology/",
-    sourceLabel: "ASHA — Articulation and Phonology",
   },
   {
     slug: "tdl",

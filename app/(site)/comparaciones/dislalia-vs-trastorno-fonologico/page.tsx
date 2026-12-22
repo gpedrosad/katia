@@ -116,11 +116,8 @@ const comparisonRows = [
     fonologico:
       "Los trastornos fonológicos forman parte de los trastornos del habla en niños, con prevalencia variable según criterios diagnósticos.",
     ashaSource:
-      "https://www.asha.org/public/speech/disorders/articulation-and-phonology/",
-    ashaSourceLabel: "ASHA — Articulation and Phonology",
-    ashaPhonoSource:
-      "https://www.asha.org/public/speech/disorders/phonological-disorders/",
-    ashaPhonoLabel: "ASHA — Phonological Disorders",
+      "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/",
+    ashaSourceLabel: "ASHA — Articulation and Phonology (en inglés)",
   },
 ];
 
@@ -200,6 +197,9 @@ export default function DislaliaVsTrastornoFonologicoPage() {
                         </td>
                         <td className="px-4 py-3 text-gray-700">
                           {row.dislalia}
+                        </td>
+                        <td className="px-4 py-3 text-gray-700">
+                          {row.fonologico}
                           {row.aspect === "Prevalencia" && row.ashaSource && (
                             <cite className="mt-2 block text-xs text-gray-500 not-italic">
                               <a
@@ -213,21 +213,6 @@ export default function DislaliaVsTrastornoFonologicoPage() {
                             </cite>
                           )}
                         </td>
-                        <td className="px-4 py-3 text-gray-700">
-                          {row.fonologico}
-                          {row.aspect === "Prevalencia" && row.ashaPhonoSource && (
-                            <cite className="mt-2 block text-xs text-gray-500 not-italic">
-                              <a
-                                href={row.ashaPhonoSource}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-rose-700 underline hover:text-rose-800"
-                              >
-                                {row.ashaPhonoLabel}
-                              </a>
-                            </cite>
-                          )}
-                        </td>
                       </tr>
                     ))}
                   </tbody>
@@ -235,26 +220,17 @@ export default function DislaliaVsTrastornoFonologicoPage() {
               </div>
 
               <p className="text-sm text-gray-600">
-                <strong>Dato:</strong> La ASHA señala que los trastornos del
-                habla —incluidas dificultades articulatorias y fonológicas— son
-                una de las consultas más frecuentes en fonoaudiología infantil.
-                Consulta las guías de{" "}
+                <strong>Dato:</strong> La ASHA advierte que muchas veces cuesta
+                separar con claridad los errores de articulación de los
+                fonológicos, y que un mismo niño puede tener ambos. Está en su
+                guía de{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/articulation-and-phonology/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold text-rose-600 underline hover:text-rose-800"
                 >
-                  articulación y fonología (ASHA)
-                </a>{" "}
-                y de{" "}
-                <a
-                  href="https://www.asha.org/public/speech/disorders/phonological-disorders/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-semibold text-rose-600 underline hover:text-rose-800"
-                >
-                  trastornos fonológicos (ASHA)
+                  articulación y fonología (en inglés)
                 </a>
                 .
               </p>

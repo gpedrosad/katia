@@ -28,7 +28,7 @@ const faqItems = [
       "Sí, para adultos. La sesión es terapia de voz en español, por videollamada desde Chile. En Alemania la profesión se busca como Logopädie. Katia es fonoaudióloga en Chile. El horario se coordina según tu zona horaria.",
   },
   {
-    question: "¿Puedo atenderne desde Berlín, Múnich u otra ciudad?",
+    question: "¿Puedo atenderme desde Berlín, Múnich u otra ciudad?",
     answer:
       "Sí. Berlín, Múnich y el resto de Alemania usan esta videollamada desde Chile, en español, para adultos. El horario se coordina según tu zona horaria.",
   },

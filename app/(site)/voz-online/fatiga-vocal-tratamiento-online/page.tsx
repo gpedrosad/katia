@@ -27,12 +27,12 @@ const faqItems = [
   {
     question: "¿La fatiga vocal se puede tratar online?",
     answer:
-      "Sí. Por videollamada se trabaja respiración, resonancia e higiene vocal con la misma evidencia que en modalidad presencial para adultos.",
+      "Sí. Por videollamada se trabaja respiración, resonancia e higiene vocal con adultos. En la evaluación se revisa si tu caso se puede llevar a distancia o si primero conviene un examen con el otorrino.",
   },
   {
     question: "¿La fatiga vocal siempre termina en nódulos?",
     answer:
-      "No siempre, pero el mal uso crónico aumenta el riesgo de edema, disfonía y nódulos. Consultar a tiempo permite trabajar la voz antes de que aparezca una lesión.",
+      "No. El uso de la voz con esfuerzo sostenido puede contribuir a que aparezcan nódulos, pero no todas las personas con fatiga vocal los desarrollan. Si además hay ronquera por más de dos semanas, corresponde que un médico examine la laringe.",
   },
   {
     question: "¿Por qué se me cansa la voz al final del día?",
@@ -50,7 +50,7 @@ export default function FatigaVocalPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-22",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -91,48 +91,45 @@ export default function FatigaVocalPage() {
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Llegas al final del día sintiendo que un cinturón te aprieta el cuello. Tienes que empujar el aire para que te escuchen. Te duele tragar. Esto es la fatiga vocal y es <strong>la puerta de entrada a lesiones crónicas de la voz</strong>. No lo normalices.
+              Llegas al final del día con el cuello apretado y tienes que empujar el aire para que te escuchen. La fatiga vocal es <strong>una señal de que la voz se está usando con mucho esfuerzo</strong>. Si se repite, vale la pena consultar. Si hay dolor, dificultad para tragar o ronquera por más de dos semanas, parte por un médico u otorrino.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-orange-800">
-              <strong>Dato:</strong> Los profesionales con uso vocal intensivo (docentes, cantantes, call center) presentan mayor prevalencia de trastornos de la voz que la población general.
+              <strong>Dato:</strong> Los docentes tienen entre 2 y 3 veces más probabilidades que la población general de desarrollar un trastorno de la voz, según las estimaciones que reúne la ASHA.
               <cite className="mt-1 block text-xs text-orange-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice-Disorders/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-orange-900"
                 >
                   ASHA — Voice Disorders
                 </a>
-                , occupational voice disorders.
+                {" "}(en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-orange-50 p-8 rounded-2xl border border-orange-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-orange-900 mt-0 mb-4">
-                El peligro de acostumbrarse al dolor al hablar
-              </h3>
+              <h2 className="text-2xl font-bold text-orange-900 mt-0 mb-4">
+                Hablar no debería doler
+              </h2>
               <p className="text-orange-800 mb-6 text-left">
-                Es como correr una maratón todos los días con los zapatos equivocados. Puedes hacerlo un tiempo, pero te lesionarás los músculos. La tensión descontrolada produce edema, disfonía y finalmente nódulos. La sesión online te entrega los &quot;zapatos&quot; correctos: técnica respiratoria y proyección.
+                Es como caminar todo el día con zapatos que no te quedan: se puede, pero cansa más de la cuenta. En las sesiones trabajamos respiración, resonancia y proyección para que hables con menos esfuerzo. Si el dolor persiste, primero corresponde que un médico examine tu garganta.
               </p>
               <WhatsAppCTA
                 message="Hola, se me cansa mucho la voz diariamente y necesito ayuda via online."
                 className="bg-orange-600 hover:bg-orange-700 ring-orange-300 w-full sm:w-auto"
               >
-                Superar mi Fatiga Vocal
+                Consultar por mi voz cansada
               </WhatsAppCTA>
-              <p className="text-xs mt-3 text-orange-700 font-bold opacity-80">
-                Evita la pausa médica prolongada actuando a tiempo.
-              </p>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-orange-900 border-b pb-2">
-              El diagnóstico escondido en tu rutina diaria
+              Cómo se nota en tu rutina diaria
             </h2>
             <ul className="space-y-3 mt-4 text-gray-800">
               <li>
@@ -152,13 +149,13 @@ export default function FatigaVocalPage() {
 
           <section>
             <h2 className="text-2xl font-bold mt-12 text-orange-900">
-              Por qué tratarte 100% online
+              Cómo se trabaja por videollamada
             </h2>
             <p>
-              El online no solo es más cómodo, sino que <strong>nos permite trabajar in situ</strong>. Yo estaré frente a ti en la postura real en que trabajas diariamente. Veré cómo respiras al estar sentado en tu escritorio, qué tensiones haces en cámara y adaptaremos la técnica a tu verdadero campo de batalla.
+              La videollamada <strong>permite trabajar en el lugar donde usas la voz</strong>. Puedo ver cómo te sientas y respiras en tu escritorio, qué tensiones aparecen al hablar, y adaptar la técnica a esa situación.
             </p>
             <p className="mt-4">
-              Aprenderemos técnica respiratoria costo-diafragmática orientada al habla sostenible, para que proyectes desde el abdomen y no destruyéndote la laringe.
+              Practicamos respiración costo-diafragmática para que proyectes la voz con apoyo de aire y no apretando la garganta.
             </p>
             <p className="mt-4">
               Los hábitos de base están en{" "}

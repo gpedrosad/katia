@@ -13,7 +13,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "Dislalia infantil en Chillán: tratamiento de pronunciación",
   description:
-    "Tratamiento de la dislalia infantil en Chillán: la r, la s y otros sonidos, con praxias y juego. Es la terapia, no la página de señales ni las guías.",
+    "Tratamiento de la dislalia infantil en Chillán: la r, la s y otros sonidos, con ejercicios y juego. Evaluación presencial y práctica guiada en casa.",
   keywords: ["dislalia infantil Chillán", "tratamiento dislalia Chillán", "terapia pronunciación niños Chillán", "rotacismo niños", "problemas articulación"],
 });
 
@@ -33,7 +33,7 @@ const benefits = [
 ];
 
 const faqs = [
-  { q: "¿Esta es la página de tratamiento de la dislalia infantil?", a: "Sí. Aquí está el tratamiento en Chillán: evaluación de los sonidos, praxias, enseñanza con espejo y juego, y práctica hasta el habla espontánea. La definición breve está en el glosario y las señales locales en la página de dislalia en Chillán." },
+  { q: "¿Cómo es el tratamiento de la dislalia infantil?", a: "Parte con una evaluación presencial en Chillán para ver qué sonidos fallan. Después se enseña cada sonido con espejo, praxias y juego, y se practica en palabras, frases y conversación hasta que aparece en el habla espontánea." },
   { q: "¿Qué es la dislalia?", a: "Es la dificultad para articular uno o más fonemas: el niño omite, sustituye o distorsiona sonidos. Puede persistir más allá de la edad esperada sin intervención." },
   { q: "¿A qué edad debería decir bien la «r»?", a: "La «r» fuerte suele consolidarse entre 4 y 6 años. Si a los 5-6 años sigue muy alterada y afecta la inteligibilidad, conviene evaluar." },
   { q: "¿La dislalia se corrige con terapia?", a: "En la mayoría de los casos sí, con un plan fonoaudiológico ordenado y práctica en casa. El tiempo depende de cuántos sonidos están involucrados." },
@@ -48,7 +48,7 @@ const serviceJsonLd = {
   description: "Terapia fonoaudiológica para corrección de errores de articulación en niños en Chillán.",
   provider: { "@id": MEDICAL_BUSINESS_ID },
   areaServed: { "@type": "City", name: "Chillán" },
-  dateModified: "2026-10-30",
+  dateModified: "2026-12-22",
 };
 
 const faqJsonLd = {
@@ -70,7 +70,7 @@ export default function DislaliaInfantilPage() {
             <h1 className="mb-4 text-4xl font-bold text-gray-900 sm:text-5xl">Tratamiento de dislalia infantil en Chillán</h1>
             <div data-speakable className="mb-6 rounded-2xl border border-teal-200 bg-white p-5 text-lg text-gray-700">
               <p>
-                <strong>Respuesta rápida:</strong> El tratamiento de la dislalia infantil en Chillán enseña el sonido que falta (por ejemplo la «r» o la «s»): posición de lengua y labios, praxias, juego y práctica hasta el habla espontánea. Esta es la página de tratamiento.
+                <strong>Respuesta rápida:</strong> El tratamiento de la dislalia infantil en Chillán enseña el sonido que falta (por ejemplo la «r» o la «s»): posición de lengua y labios, praxias, juego y práctica hasta el habla espontánea. Es presencial y parte con una evaluación.
               </p>
             </div>
             <WhatsAppCTA href={WHATSAPP_LINK} className="bg-teal-600 hover:bg-teal-700 ring-teal-300">Agendar evaluación</WhatsAppCTA>
@@ -80,9 +80,9 @@ export default function DislaliaInfantilPage() {
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-8 text-center text-lg text-gray-600">
-              Según la guía de desarrollo del habla de la{" "}
-              <a href="https://www.minsal.cl/" target="_blank" rel="noopener noreferrer" className="font-medium text-teal-600 underline">MINSAL</a>
-              , la vigilancia del lenguaje y la comunicación forma parte de la atención integral en la infancia; la pronunciación es uno de los hitos a observar.
+              La{" "}
+              <a href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/" target="_blank" rel="noopener noreferrer" className="font-medium text-teal-600 underline">ASHA</a>{" "}
+              describe tres errores al producir un sonido: omitirlo, cambiarlo por otro o distorsionarlo. En la evaluación se revisa cuál aparece, en qué sonidos y qué tanto se le entiende al niño.
             </p>
             <h2 className="mb-10 text-center text-3xl font-bold">Señales por edad</h2>
             <div className="space-y-4">
@@ -99,7 +99,7 @@ export default function DislaliaInfantilPage() {
         <section className="bg-teal-50 px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center text-gray-600">
             <p className="text-lg">
-              <strong>Esta es la página principal de tratamiento de dislalia en Chillán.</strong> Para definición corta: <Link href="/glosario/dislalia" className="font-semibold text-teal-600 underline">glosario de dislalia</Link>. Para señales locales: <Link href="/chillan/dislalia" className="font-semibold text-teal-600 underline">dislalia en Chillán</Link>. Si buscas la atención general, mira la <Link href="/fonoaudiologa-ninos-chillan" className="font-semibold text-teal-600 underline">fonoaudiología infantil en Chillán</Link>. También: <Link href="/servicios/trastornos-del-habla" className="font-semibold text-teal-600 underline">trastornos del habla</Link> y{" "}
+              Si quieres saber qué es, revisa <Link href="/glosario/dislalia" className="font-semibold text-teal-600 underline">qué es la dislalia</Link>. Si dudas de si consultar, mira las señales de <Link href="/chillan/dislalia" className="font-semibold text-teal-600 underline">dislalia en Chillán</Link>. Si buscas la atención general, mira la <Link href="/fonoaudiologa-ninos-chillan" className="font-semibold text-teal-600 underline">fonoaudiología infantil en Chillán</Link>. También: <Link href="/servicios/trastornos-del-habla" className="font-semibold text-teal-600 underline">trastornos del habla</Link> y{" "}
               <Link href="/servicios/evaluacion-fonoaudiologica" className="font-semibold text-teal-600 underline">evaluación fonoaudiológica</Link>. Para dudas de padres (la ese, sonidos que cambian, solo se entiende en casa): <Link href="/dislalia" className="font-semibold text-teal-600 underline">guías de dislalia</Link>. Si lo que se desordena es el patrón de los sonidos, y no un fonema aislado, el tratamiento está en <Link href="/tratamientos/trastorno-fonologico-chillan" className="font-semibold text-teal-600 underline">trastorno fonológico en Chillán</Link>. La diferencia con la lectura está en <Link href="/comparaciones/dislexia-vs-dislalia" className="font-semibold text-teal-600 underline">dislexia y dislalia</Link>.
             </p>
           </div>

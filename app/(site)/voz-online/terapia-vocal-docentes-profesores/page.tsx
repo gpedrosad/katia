@@ -29,12 +29,12 @@ const faqItems = [
   {
     question: "¿Por qué los profesores pierden la voz?",
     answer:
-      "Los docentes usan la voz entre 6 y 8 horas diarias, muchas veces en ambientes ruidosos, con mala acústica, sin amplificación y con técnica vocal deficiente. Esto genera un sobresfuerzo crónico que puede derivar en disfonía o nódulos vocales.",
+      "Los docentes usan la voz gran parte de la jornada, muchas veces en salas ruidosas, con mala acústica y sin amplificación. Ese sobreesfuerzo sostenido puede derivar en disfonía o nódulos vocales.",
   },
   {
     question: "¿Se puede prevenir la disfonía docente?",
     answer:
-      "Sí. Con técnica vocal adecuada, higiene vocal, hidratación y uso estratégico de la voz se puede prevenir. La terapia fonoaudiológica online enseña estas herramientas de manera práctica.",
+      "Se puede reducir el riesgo con técnica vocal, higiene vocal, hidratación y descansos de voz durante la jornada. La terapia fonoaudiológica online enseña estas herramientas de manera práctica.",
   },
   {
     question: "¿La terapia vocal online sirve para docentes de colegio?",
@@ -57,7 +57,7 @@ export default function TerapiaVocalDocentesPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    dateModified: "2026-10-30",
+    dateModified: "2026-12-22",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -127,18 +127,18 @@ export default function TerapiaVocalDocentesPage() {
               </p>
             </div>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-emerald-800">
-              <strong>Dato:</strong> La ASHA estima que hasta el 58% de los docentes desarrollará un trastorno de la voz durante su carrera profesional.
+              <strong>Dato:</strong> Se estima que los docentes tienen entre 2 y 3 veces más probabilidades que la población general de desarrollar un trastorno de la voz.
               <cite className="mt-1 block text-xs text-emerald-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/public/speech/disorders/Voice/Teachers-Use-Their-Voices/"
+                  href="https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-emerald-900"
                 >
                   American Speech-Language-Hearing Association (ASHA)
                 </a>
-                , voice disorders in teachers.
+                , Voice Disorders (en inglés).
               </cite>
             </p>
           </header>
@@ -169,13 +169,13 @@ export default function TerapiaVocalDocentesPage() {
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Silencio de fin de semana:</strong> El sábado y domingo te quedas mudo/a para poder apenas tener un hilo de voz el lunes por la mañana.
+                <strong>Silencio de fin de semana:</strong> Hablas lo menos posible el sábado y el domingo para llegar con voz al lunes.
               </li>
               <li>
-                <strong>Falta de proyección:</strong> Gritas para ordenar el curso, la vena y el cuello se te marcan pero el volumen final en sala es bajo y lleno de &quot;aire&quot;.
+                <strong>Falta de proyección:</strong> Gritas para ordenar el curso y aun así la voz sale baja y con &quot;aire&quot;.
               </li>
               <li>
-                <strong>Dolor como agujas:</strong> Las últimas horas de la jornada las das apretando los dientes del dolor en la garganta al pronunciar vocales.
+                <strong>Molestia al hablar:</strong> En las últimas horas de la jornada te duele o te arde la garganta. Si se repite, consulta a un médico u otorrino.
               </li>
             </ul>
           </section>

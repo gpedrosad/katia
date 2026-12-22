@@ -95,8 +95,7 @@ export default function NinoPronunciaMalPage() {
               <p>
                 <strong>Respuesta rápida:</strong> Si a los 3 o 4 años habla
                 como bebé, dice «tasa» por casa o solo la familia le entiende,
-                conviene mirar la pronunciación por edad. El tratamiento de la
-                dislalia infantil está en su página.
+                conviene evaluar su pronunciación según la edad.
               </p>
             </div>
             <ul className="mb-8 space-y-3 text-gray-700">
@@ -121,7 +120,7 @@ export default function NinoPronunciaMalPage() {
 
         <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
-            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">La vigilancia del desarrollo del lenguaje es parte de la atención infantil según lineamientos del <strong>MINSAL</strong> en Chile. (<a href="https://www.minsal.cl/" target="_blank" rel="noopener noreferrer" className="font-medium text-emerald-600 underline">MINSAL</a>).</p>
+            <p className="mb-8 text-center text-lg leading-relaxed text-gray-600">Pronunciar mal puede ser parte del desarrollo o una dificultad que conviene tratar: omitir, cambiar o distorsionar sonidos. Muchas veces cuesta separar un problema de articulación de uno fonológico, y un mismo niño puede tener ambos, como explica la <a href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/" target="_blank" rel="noopener noreferrer" className="font-medium text-emerald-600 underline">ASHA</a>. Por eso se evalúa.</p>
             <h2 className="mb-4 text-center text-3xl font-bold text-gray-900">
               Señales por edad
             </h2>

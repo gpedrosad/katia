@@ -22,7 +22,7 @@ export const metadata = buildPageMetadata({
   path: "/voz-online/fonoaudiologa-voz-concepcion",
   title: "Fonoaudióloga de voz online en Concepción",
   description:
-    "Atención online para residentes del Biobío. Fonoaudióloga experta en voz, nódulos y fatiga vocal. Recupérate sin salir de Concepción.",
+    "Terapia de voz por videollamada para Concepción y el Biobío: disfonía, fatiga vocal y nódulos con diagnóstico médico. Agenda por WhatsApp.",
 });
 
 export default function FonoaudiologaVozConcepcionPage() {
@@ -52,58 +52,58 @@ export default function FonoaudiologaVozConcepcionPage() {
         <article className="prose prose-blue lg:prose-lg max-w-none">
           <header className="mb-10 text-center">
             <h1 className="text-4xl font-extrabold text-blue-950 mb-6">
-              Fonoaudióloga de Voz para Concepción: Recupérate sin moverte de casa
+              Fonoaudióloga de Voz para Concepción: terapia online desde tu casa
             </h1>
             <p
               className="lead font-medium text-gray-700 max-w-3xl mx-auto"
               data-speakable
             >
-              Si el clima o los grandes puentes de <strong>Concepción y el Gran Concepción</strong> te quitan las ganas de ir a terapias médicas semanales para tu disfonía, el tratamiento fonoaudiológico de la voz 100% online es el alivio profundo que estabas esperando para rehabilitar tus cuerdas vocales.
+              Si vives en <strong>Concepción o el Gran Concepción</strong> y los traslados te dificultan sostener una terapia de voz, puedes hacerla por videollamada. Si la ronquera lleva más de dos semanas, primero corresponde una evaluación médica, idealmente con otorrinolaringólogo.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-blue-800">
-              <strong>Dato:</strong> La tele-rehabilitación vocal en adultos muestra resultados comparables a la presencial en estudios clínicos revisados.
+              <strong>Dato:</strong> La ASHA exige que la atención fonoaudiológica a distancia sea segura, efectiva y de calidad equivalente a la presencial.
               <cite className="mt-1 block text-xs text-blue-700 not-italic">
                 Fuente:{" "}
                 <a
-                  href="https://www.asha.org/practice/telepractice/"
+                  href="https://www.asha.org/practice-portal/professional-issues/telepractice/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-blue-900"
                 >
-                  ASHA — Telepractice guidelines
+                  ASHA — Telepractice
                 </a>
-                , literatura de telefonoaudiología.
+                {" "}(en inglés).
               </cite>
             </p>
           </header>
 
           <section className="my-10">
             <div className="bg-blue-50 p-8 rounded-2xl border border-blue-200 shadow-sm text-center">
-              <h3 className="text-2xl font-bold text-blue-900 mt-0 mb-4">
-                La misma efectividad de la terapia clínica, desde el sillón de tu hogar
-              </h3>
+              <h2 className="text-2xl font-bold text-blue-900 mt-0 mb-4">
+                Terapia de voz por videollamada, desde tu casa
+              </h2>
               <p className="text-blue-800 mb-6 text-left">
-                La humedad y los drásticos cambios de temperatura en el Biobío son devastadores para voces de docentes y profesionales. Nuestra rehabilitación consiste en establecer técnica vocal de resistencia, trabajando en directo pantalla a pantalla, ahorrándote los peligrosos resfriados que conllevan los largos traslados luego de someter la garganta a consulta presencial.
+                En las sesiones trabajamos en directo respiración, resonancia y proyección, con ejercicios que puedes repetir en casa. Si hace falta examinar la laringe, ese control es presencial con el otorrino, y la terapia se ajusta a lo que indique.
               </p>
               <WhatsAppCTA
                 message="Hola, vivo en Concepción y necesito terapia vocal online."
                 className="bg-blue-600 hover:bg-blue-700 ring-blue-300 w-full sm:w-auto"
               >
-                Atenderme en Concepción (vía Zoom)
+                Consultar desde Concepción
               </WhatsAppCTA>
             </div>
           </section>
 
           <section className="my-12">
             <h2 className="text-2xl font-bold mt-8 text-blue-900 border-b pb-2">
-              ¿Por qué la terapia Online es ideal para ti?
+              ¿Cuándo te puede servir la terapia online?
             </h2>
             <ul className="space-y-4 mt-4 text-gray-800">
               <li>
-                <strong>Cuidado directo desde el aula:</strong> Para <Link href="/voz-online/terapia-vocal-docentes-profesores" className="text-blue-600 font-bold border-b border-blue-300">educadores</Link> de Talcahuano o Pedro de Valdivia que salen agotados por las tardes. Abres la notebook y ya estás en terapia.
+                <strong>Si haces clases:</strong> Para <Link href="/voz-online/terapia-vocal-docentes-profesores" className="text-blue-600 font-bold border-b border-blue-300">educadores</Link> de Talcahuano o Pedro de Valdivia que terminan la jornada con la voz cansada y prefieren conectarse desde su casa.
               </li>
               <li>
-                <strong>Sin interrupción climática:</strong> Llueve a cántaros o hace viento intenso; tu rehabilitación vocal para los dolorosos nódulos no se detiene nunca.
+                <strong>Si el clima complica los traslados:</strong> En días de lluvia o viento puedes tener tu sesión sin salir de casa.
               </li>
               <li>
                 <strong>Observación por video:</strong> frente a la cámara te enseño paso a paso la resonancia adecuada y corrijo en el momento.

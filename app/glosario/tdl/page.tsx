@@ -12,23 +12,19 @@ const WHATSAPP_LINK = whatsappUrl(
   "Hola, quiero consultar por TDL (trastorno del desarrollo del lenguaje) en mi hijo"
 );
 const ASHA_URL =
-  "https://www.asha.org/public/speech/disorders/language-disorders/";
-const ASHA_LABEL = "ASHA — Language Disorders";
+  "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/";
+const ASHA_LABEL = "ASHA — Spoken Language Disorders (en inglés)";
 
 const faqs = [
   {
     question: "¿Qué significa TDL?",
     answer:
       "TDL es el trastorno del desarrollo del lenguaje. Es el término actual para lo que antes se llamaba TEL. Describe dificultades persistentes en comprender y usar el lenguaje oral que no se explican por otras condiciones.",
-    acceptedAnswer:
-      "TDL es el trastorno del desarrollo del lenguaje. Es el término actual para lo que antes se llamaba TEL. Describe dificultades persistentes en comprender y usar el lenguaje oral que no se explican por otras condiciones. Según ASHA, los trastornos del lenguaje afectan la comprensión o el uso del lenguaje oral (https://www.asha.org/public/speech/disorders/language-disorders/).",
     cite: true,
   },
   {
     question: "¿Es lo mismo que retraso del lenguaje?",
     answer:
-      "No. El retraso del lenguaje implica un desarrollo más lento pero con progreso constante. El TDL es un trastorno del neurodesarrollo que requiere intervención específica y no se resuelve solo.",
-    acceptedAnswer:
       "No. El retraso del lenguaje implica un desarrollo más lento pero con progreso constante. El TDL es un trastorno del neurodesarrollo que requiere intervención específica y no se resuelve solo.",
     cite: false,
   },
@@ -36,24 +32,18 @@ const faqs = [
     question: "¿Se puede mejorar con terapia?",
     answer:
       "Sí. Con intervención fonoaudiológica temprana y continua, la mayoría de los niños con TDL progresan significativamente en comprensión y expresión del lenguaje.",
-    acceptedAnswer:
-      "Sí. Con intervención fonoaudiológica temprana y continua, la mayoría de los niños con TDL progresan significativamente en comprensión y expresión del lenguaje. Según ASHA, la intervención del lenguaje puede mejorar la comprensión y el uso del lenguaje oral (https://www.asha.org/public/speech/disorders/language-disorders/).",
-    cite: true,
+    cite: false,
   },
   {
     question: "¿Cuándo llevar al fonoaudiólogo?",
     answer:
       "Si a los 3 años no arma frases, si el vocabulario es muy limitado, si no comprende instrucciones simples o si el colegio reporta dificultades.",
-    acceptedAnswer:
-      "Si a los 3 años no arma frases, si el vocabulario es muy limitado, si no comprende instrucciones simples o si el colegio reporta dificultades. Una evaluación fonoaudiológica define si se trata de TDL u otro perfil.",
     cite: false,
   },
   {
     question: "¿El TDL afecta el aprendizaje escolar?",
     answer:
       "Sí, el lenguaje es la base del aprendizaje. Sin apoyo, el TDL puede afectar la lectura, la escritura y la participación en clase. Por eso es importante la intervención temprana.",
-    acceptedAnswer:
-      "Sí, el lenguaje es la base del aprendizaje. Sin apoyo, el TDL puede afectar la lectura, la escritura y la participación en clase. Por eso es importante la intervención temprana. Según ASHA, las dificultades de lenguaje pueden impactar el rendimiento académico y la participación social (https://www.asha.org/public/speech/disorders/language-disorders/).",
     cite: true,
   },
 ];

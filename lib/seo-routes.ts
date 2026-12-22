@@ -150,6 +150,7 @@ export const SEO_ROUTE_SECTIONS: SeoRouteSection[] = [
         "Sobre Katia Domínguez"
       ),
       route("/contacto-fonoaudiologa-chillan", "Contacto fonoaudióloga Chillán"),
+      route("/privacidad", "Política de privacidad"),
     ],
   },
   {
