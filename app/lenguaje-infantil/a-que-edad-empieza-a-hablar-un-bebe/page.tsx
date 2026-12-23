@@ -7,7 +7,7 @@ const PATH = "/lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe";
 const TITLE = "¿A qué edad hablan los bebés? Del balbuceo a «mamá»";
 const H1 = "¿A qué edad empieza a hablar un bebé?";
 const DESCRIPTION =
-  "Los bebés dicen sus primeras palabras, como «mamá» o «agua», entre los 11 y 14 meses. Qué cuenta como palabra, qué hace antes y cuándo consultar si no llegan.";
+  "Los bebés dicen sus primeras palabras, como «mamá» o «agua», entre los 11 y 14 meses. Qué cuenta como palabra, qué hace antes y cuándo consultar.";
 
 const faqs = [
   {

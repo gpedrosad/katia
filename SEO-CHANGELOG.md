@@ -16,6 +16,8 @@
 
 Modelo: claude-opus-5-5.
 
+**Corrección tras build de preview (Grok Bot):** Vercel falló porque `guiaMetadata` rechaza descripciones > 155 caracteres. Meta de /lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe acortada (158 → 145: se quitó «si no llegan»). Meta de /glosario/logopeda acortada (162 → 154) manteniendo «logopedia y fonoaudiología».
+
 ## 2026-12-22 — SEO contenido nuevo (refuerzo /voz-online/proyeccion-de-voz)
 - **Página nueva**: ninguna (sin huecos reales sin canibalización).
 - **Refuerzo**: `/voz-online/proyeccion-de-voz` (28d: 28 impr, 1 clic, pos 8,5, x4,77). Se agregaron 3 secciones (proyección vocal vs. proyección de voz, pilares sin forzar y errores frecuentes, recorrido en terapia online con enlaces a `/voz-online/evaluacion-vocal-online`, `/voz-online/como-es-la-sesion-de-voz-online` y `/voz-online/cuanto-dura-la-terapia-de-voz`) y 3 FAQs nuevas con `FAQPage` JSON-LD automático. `dateModified` actualizado a `2026-12-22`. Sin cambios en title/meta/H1.

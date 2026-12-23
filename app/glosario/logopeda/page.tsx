@@ -59,7 +59,7 @@ export const metadata = buildPageMetadata({
   path: PAGE_PATH,
   title: "¿Logopeda y fonoaudiólogo es lo mismo? Qué cambia en Chile",
   description:
-    "Sí: logopeda y fonoaudiólogo, logopedia y fonoaudiología, son la misma profesión. Cómo se llama en España, en Chile y en inglés, y qué atiende en niños y adultos.",
+    "Sí: logopeda y fonoaudiólogo, y logopedia y fonoaudiología, son lo mismo. Cómo se llama en España, en Chile y en inglés, y qué atiende en niños y adultos.",
   keywords: [
     "logopeda",
     "logopedia",
