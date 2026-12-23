@@ -4,9 +4,10 @@ import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PATH = "/lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe";
-const TITLE = "¿A qué edad empieza a hablar un bebé?";
+const TITLE = "¿A qué edad hablan los bebés? Del balbuceo a «mamá»";
+const H1 = "¿A qué edad empieza a hablar un bebé?";
 const DESCRIPTION =
-  "Las primeras palabras, como «mamá» o «agua», salen entre los 11 y 14 meses. Antes: balbuceo y gestos. Si a los 18 meses no hay ninguna, evalúa en Chillán.";
+  "Los bebés dicen sus primeras palabras, como «mamá» o «agua», entre los 11 y 14 meses. Qué cuenta como palabra, qué hace antes y cuándo consultar.";
 
 const faqs = [
   {
@@ -68,7 +69,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   image: `${SITE_URL}/opengraph-image`,
-  headline: TITLE,
+  headline: H1,
   description: DESCRIPTION,
   inLanguage: "es-CL",
   datePublished: "2026-10-25",
@@ -91,7 +92,7 @@ export default function AQueEdadEmpiezaAHablarUnBebePage() {
         { label: "Primeras palabras", href: PATH },
       ]}
       eyebrow="Lenguaje infantil"
-      title={TITLE}
+      title={H1}
       lead="Un bebé empieza a hablar con palabras con significado, como «mamá» o «agua», entre los 11 y los 14 meses. Antes balbucea con entonación y usa gestos. Algunos dicen la primera a los 10 meses y otros a los 15. Si a los 18 meses no hay ninguna, conviene consultar."
       related={[
         { href: "/lenguaje-infantil", label: "Guías de lenguaje infantil" },

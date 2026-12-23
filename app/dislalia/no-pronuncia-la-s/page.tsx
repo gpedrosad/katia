@@ -4,9 +4,9 @@ import { SITE_URL, whatsappUrl } from "@/lib/site";
 import { PERSON_REF, BUSINESS_REF } from "@/lib/local-business-schema";
 
 const PATH = "/dislalia/no-pronuncia-la-s";
-const TITLE = "Mi hijo no pronuncia la S: ¿es normal y cuándo consultar?";
+const TITLE = "¿Tu hijo no pronuncia la S? Qué mirar y cuándo consultar";
 const DESCRIPTION =
-  "Si tu hijo no pronuncia la S, mira si es el único sonido y si se le entiende. No hay una edad única para la ese. Cuándo pedir evaluación en Chillán.";
+  "¿Tu hijo dice «tapo» por sapo? No hay una edad única para la ese: mira si es el único sonido y si se le entiende fuera de casa. Cuándo evaluar en Chillán.";
 const H1 = "Mi hijo no pronuncia la S";
 
 const faqs = [

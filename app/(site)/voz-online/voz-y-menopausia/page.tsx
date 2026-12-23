@@ -56,6 +56,21 @@ const faqItems = [
     answer:
       "Sí, se puede trabajar cómo usas la voz: la respiración al hablar, la tensión del cuello, el carraspeo y la higiene vocal. Los ejercicios se eligen después de escucharte en la evaluación vocal online. No prometen devolver la voz de antes y el avance depende de cada persona.",
   },
+  {
+    question: "¿Qué anoto antes de la primera sesión?",
+    answer:
+      "Desde cuándo notas el cambio, en qué momento del día está peor, cuántas horas hablas en tu jornada y si ya te vio un otorrino. No hace falta llegar con un diagnóstico: con eso se ordena la evaluación vocal online.",
+  },
+  {
+    question: "¿Cuántas sesiones voy a necesitar?",
+    answer:
+      "No hay un número fijo ni un plazo prometido. Se conversa después de la evaluación vocal online, según lo que se escucha en tu forma de hablar y lo que necesitas de tu voz en el día a día.",
+  },
+  {
+    question: "¿Sirve la terapia si además tengo reflujo o la garganta seca?",
+    answer:
+      "La terapia de voz no trata el reflujo ni la sequedad como tema médico; eso lo ve tu médico. Sí puede trabajar hábitos como el carraspeo, la tensión al hablar y la higiene vocal. Si la ronquera se queda, primero el otorrino.",
+  },
 ];
 
 export default function VozYMenopausiaPage() {
@@ -71,6 +86,7 @@ export default function VozYMenopausiaPage() {
       areaServed={{ "@type": "Country", name: "Chile" }}
       whatsappMessage="Hola, noté cambios en la voz en la menopausia y quiero consultar la terapia de voz online."
       faq={faqItems}
+      dateModified="2026-12-23"
     >
       <section>
         <h2 className="text-2xl font-bold text-sky-950">Para quién es</h2>
@@ -188,6 +204,56 @@ export default function VozYMenopausiaPage() {
           rutina. El panorama completo del servicio está en{" "}
           <Link href="/voz-online/fonoaudiologa-de-voz-online">
             fonoaudióloga de voz online
+          </Link>
+          .
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">
+          Si además notas sequedad, carraspeo o cansancio
+        </h2>
+        <p>
+          Algunas adultas no describen solo un cambio de tono: cuentan la garganta seca, ganas de
+          carraspear o una voz que llega cansada al final del día. En la evaluación se ordena qué
+          aparece y en qué momento, sin ponerle una causa por videollamada.
+        </p>
+        <p>
+          Si el carraspeo viene junto con ardor o acidez, la relación entre el estómago y la voz
+          está en <Link href="/voz-online/reflujo-y-voz">reflujo y voz</Link>; el reflujo lo ve el
+          médico. Si lo que más pesa es que la voz se agota con el uso, revisa{" "}
+          <Link href="/voz-online/fatiga-vocal-tratamiento-online">fatiga vocal</Link>. Puede haber
+          más de una pista a la vez, y la terapia trabaja los hábitos que sí dependen de cómo usas
+          la voz.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-sky-950">
+          Qué anotar antes de la primera sesión
+        </h2>
+        <p>
+          No necesitas llegar con un diagnóstico. Sirve más lo que observes durante una semana:
+        </p>
+        <ul>
+          <li>Desde cuándo notas la voz distinta y si el cambio fue de a poco o de golpe.</li>
+          <li>
+            En qué momento del día está peor: al despertar, después de hablar mucho o en la noche.
+          </li>
+          <li>
+            Cuántas horas hablas en tu jornada y en qué condiciones: ruido, teléfono o sala de
+            clases.
+          </li>
+          <li>Si ya te vio un otorrino y qué te dijo, o si tienes un informe.</li>
+        </ul>
+        <p>
+          Cómo se ordena la hora por videollamada está en{" "}
+          <Link href="/voz-online/como-es-la-sesion-de-voz-online">
+            cómo es la sesión de voz online
+          </Link>
+          , y cómo se decide la cantidad de sesiones, en{" "}
+          <Link href="/voz-online/cuanto-dura-la-terapia-de-voz">
+            cuánto dura la terapia de voz
           </Link>
           .
         </p>
