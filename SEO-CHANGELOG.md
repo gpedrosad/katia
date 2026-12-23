@@ -1,5 +1,21 @@
 # SEO CHANGELOG — katialafono.cl
 
+## 2026-12-23 — Corrida SEO combinada (CTR + boost voz y menopausia)
+
+**Contexto GSC:** últimos 7 d (16–22/12): 20 clics, 4900 impr, CTR 0,41 %, pos 11,9. Los 7 d previos: 29 clics, 4667 impr, CTR 0,62 %, pos 10,6. Freeze activo hasta el 29/12 por la consolidación 308 de Gonzalo (22/12). Solo se editaron URLs no congeladas y ningún archivo compartido.
+
+### Bloque A — CTR (title/meta/H1)
+- **/dislalia/no-pronuncia-la-s** (28 d: 543 impr, 0 clics, p6,8): title nuevo «¿Tu hijo no pronuncia la S? Qué mirar y cuándo consultar». La meta abre con el ejemplo «tapo» por sapo y nombra los dos criterios de la página. H1 sin cambios.
+- **/glosario/logopeda** (28 d: 457 impr, 0 clics, p7,5): title nuevo «¿Logopeda y fonoaudiólogo es lo mismo? Qué cambia en Chile». La meta suma «logopedia y fonoaudiología» y adelanta lo que se explica por país e idioma. H1 y headline del Article pasan a «¿Qué es un logopeda? ¿Es lo mismo que un fonoaudiólogo?». dateModified 2026-12-23.
+- **/lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe** (28 d: 550 impr, 0 clics, p10,2): title nuevo «¿A qué edad hablan los bebés? Del balbuceo a «mamá»». La meta deja de responder todo. El H1 se mantiene con la constante `H1` nueva. Se evita «niños» para no canibalizar /recursos/hitos-del-lenguaje-por-edad (congelada).
+
+### Bloque B
+- **Página nueva:** no se crea. Los gaps del brief ya tienen URL dueña (conciencia fonológica, Antofagasta, estimulación del lenguaje, disartria) y no se crean ciudades chilenas.
+- **Boost /voz-online/voz-y-menopausia:** 2 secciones nuevas («Si además notas sequedad, carraspeo o cansancio» y «Qué anotar antes de la primera sesión») y 3 FAQs nuevas (qué anotar, cuántas sesiones, reflujo o garganta seca). Nuevos enlaces a reflujo-y-voz, fatiga-vocal-tratamiento-online, como-es-la-sesion-de-voz-online y cuanto-dura-la-terapia-de-voz. Prop `dateModified="2026-12-23"`. Title, meta y H1 sin cambios. Sin datos clínicos, plazos ni resultados.
+- **Ajuste de enlaces:** no hace falta; logopedia-online-adultos y presbifonia ya enlazan a la página. Sitemap sin cambios.
+
+Modelo: claude-opus-5-5.
+
 ## 2026-12-22 — SEO contenido nuevo (refuerzo /voz-online/proyeccion-de-voz)
 - **Página nueva**: ninguna (sin huecos reales sin canibalización).
 - **Refuerzo**: `/voz-online/proyeccion-de-voz` (28d: 28 impr, 1 clic, pos 8,5, x4,77). Se agregaron 3 secciones (proyección vocal vs. proyección de voz, pilares sin forzar y errores frecuentes, recorrido en terapia online con enlaces a `/voz-online/evaluacion-vocal-online`, `/voz-online/como-es-la-sesion-de-voz-online` y `/voz-online/cuanto-dura-la-terapia-de-voz`) y 3 FAQs nuevas con `FAQPage` JSON-LD automático. `dateModified` actualizado a `2026-12-22`. Sin cambios en title/meta/H1.

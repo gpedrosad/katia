@@ -57,9 +57,9 @@ const faqs = [
 
 export const metadata = buildPageMetadata({
   path: PAGE_PATH,
-  title: "¿Logopeda y fonoaudiólogo son lo mismo? En Chile",
+  title: "¿Logopeda y fonoaudiólogo es lo mismo? Qué cambia en Chile",
   description:
-    "Sí. Logopeda y fonoaudiólogo son lo mismo. En España y otros países se dice logopeda; en Chile, fonoaudiólogo o fonoaudióloga.",
+    "Sí: logopeda y fonoaudiólogo, logopedia y fonoaudiología, son la misma profesión. Cómo se llama en España, en Chile y en inglés, y qué atiende en niños y adultos.",
   keywords: [
     "logopeda",
     "logopedia",
@@ -74,11 +74,11 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   image: `${SITE_URL}/opengraph-image`,
-  headline: "¿Qué es un logopeda?",
+  headline: "¿Qué es un logopeda? ¿Es lo mismo que un fonoaudiólogo?",
   description:
     "Sí. Logopeda y fonoaudiólogo son lo mismo. En España y otros países se dice logopeda; en Chile, fonoaudiólogo o fonoaudióloga.",
   datePublished: "2026-10-09",
-  dateModified: "2026-11-03",
+  dateModified: "2026-12-23",
   inLanguage: "es-CL",
   author: PERSON_REF,
   publisher: BUSINESS_REF,
@@ -172,7 +172,7 @@ export default function LogopedaPage() {
                 Terminología
               </span>
               <h1 className="mb-4 text-4xl font-bold text-gray-900 sm:text-5xl">
-                ¿Qué es un logopeda?
+                ¿Qué es un logopeda? ¿Es lo mismo que un fonoaudiólogo?
               </h1>
               <p className="text-xl text-gray-600">
                 Logopeda es la persona y logopedia, la disciplina. En España y
