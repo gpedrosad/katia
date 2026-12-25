@@ -1,0 +1,200 @@
+
+> katia@0.1.0 build
+> next build
+
+▲ Next.js 16.1.1 (Turbopack)
+
+  Creating an optimized production build ...
+(node:40278) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✓ Compiled successfully in 6.3s
+  Running TypeScript ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/184) ...
+  Generating static pages using 9 workers (46/184) 
+  Generating static pages using 9 workers (92/184) 
+  Generating static pages using 9 workers (138/184) 
+✓ Generating static pages using 9 workers (184/184) in 737.3ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /ads/docentes-voz
+├ ○ /ads/fatiga-vocal-online
+├ ○ /ads/fono-adultos-online
+├ ○ /ads/fono-presencial-chillan
+├ ○ /ads/terapia-vocal-docentes-online
+├ ○ /ads/voz-disfonia-online
+├ ○ /agendar-hora-fonoaudiologo-infantil-chillan
+├ ○ /chillan
+├ ● /chillan/[slug]
+│ ├ /chillan/dislalia
+│ ├ /chillan/retraso-del-lenguaje
+│ ├ /chillan/retraso-del-habla
+│ └ [+7 more paths]
+├ ○ /comparaciones
+├ ○ /comparaciones/dislalia-vs-disartria
+├ ○ /comparaciones/dislalia-vs-trastorno-fonologico
+├ ○ /comparaciones/dislexia-vs-dislalia
+├ ○ /comparaciones/retraso-del-habla-vs-retraso-del-lenguaje
+├ ○ /comparaciones/tel-vs-retraso-del-lenguaje
+├ ○ /contacto-fonoaudiologa-chillan
+├ ○ /dislalia
+├ ○ /dislalia/cambia-sonidos-al-hablar
+├ ○ /dislalia/lo-entienden-en-casa-no-afuera
+├ ○ /dislalia/no-pronuncia-la-s
+├ ○ /evaluacion-fonoaudiologica-infantil-chillan
+├ ○ /fonoaudiologa-ninos-chillan
+├ ○ /glosario
+├ ● /glosario/[slug]
+│ ├ /glosario/tea
+│ ├ /glosario/trastorno-fonologico
+│ ├ /glosario/retraso-del-lenguaje
+│ └ [+7 more paths]
+├ ○ /glosario/dislalia
+├ ○ /glosario/logopeda
+├ ○ /glosario/retraso-del-habla
+├ ○ /glosario/tdl
+├ ○ /glosario/tel
+├ ○ /guias-padres
+├ ○ /guias-padres/bilinguismo-y-lenguaje-infantil
+├ ○ /guias-padres/chupete-mamadera-y-habla
+├ ○ /guias-padres/cuando-el-hermano-habla-por-el
+├ ○ /guias-padres/de-los-gestos-a-las-palabras
+├ ○ /guias-padres/lectura-compartida-de-cuentos
+├ ○ /guias-padres/los-abuelos-dicen-que-ya-va-a-hablar
+├ ○ /guias-padres/otitis-audicion-y-lenguaje
+├ ○ /guias-padres/pantallas-y-lenguaje-infantil
+├ ○ /guias-padres/que-contarle-a-la-educadora
+├ ○ /icon
+├ ƒ /interno
+├ ƒ /interno/gsc
+├ ○ /lectoescritura
+├ ○ /lectoescritura/confunde-letras-al-leer
+├ ○ /lectoescritura/el-colegio-dice-dislexia
+├ ○ /lectoescritura/escribe-letras-al-reves
+├ ○ /lectoescritura/le-cuesta-leer-en-primero
+├ ○ /lenguaje-infantil
+├ ○ /lenguaje-infantil/a-los-3-anos-habla-poco
+├ ○ /lenguaje-infantil/a-que-edad-empieza-a-hablar-un-bebe
+├ ○ /lenguaje-infantil/dice-palabras-y-no-frases
+├ ○ /lenguaje-infantil/entiende-pero-no-habla
+├ ○ /lenguaje-infantil/habla-como-bebe
+├ ○ /lenguaje-infantil/nino-de-18-meses-no-habla
+├ ○ /meta/primeros-30-dias-tea
+├ ○ /meta/primeros-30-dias-tea/guia
+├ ○ /opengraph-image
+├ ○ /preguntas
+├ ○ /preguntas/a-que-edad-se-le-entiende
+├ ○ /preguntas/como-se-diagnostica-el-tel
+├ ○ /preguntas/conviene-corregir-cuando-habla-mal
+├ ○ /preguntas/cuando-llevar-a-mi-hijo-al-fonoaudiologo
+├ ○ /preguntas/cuanto-dura-una-terapia-de-lenguaje
+├ ○ /preguntas/el-colegio-pidio-un-informe
+├ ○ /preguntas/el-jardin-me-derivo-a-fonoaudiologia
+├ ○ /preguntas/el-pie-reemplaza-la-terapia
+├ ○ /preguntas/el-tel-se-cura
+├ ○ /preguntas/es-normal-no-pronunciar-la-r-a-los-4
+├ ○ /preguntas/es-tarde-consultar-en-basica
+├ ○ /preguntas/escuela-de-lenguaje-o-fonoaudiologa
+├ ○ /preguntas/fonoaudiologo-o-psicologo
+├ ○ /preguntas/habla-en-casa-y-calla-en-el-jardin
+├ ○ /preguntas/hay-que-esperar-a-los-4-anos
+├ ○ /preguntas/necesito-orden-medica-para-fonoaudiologo
+├ ○ /preguntas/puedo-pedir-solo-una-evaluacion
+├ ○ /preguntas/que-hace-un-fonoaudiologo-infantil
+├ ○ /preguntas/que-preguntar-en-la-primera-visita
+├ ○ /recursos
+├ ○ /recursos/estimular-lenguaje-en-casa
+├ ○ /recursos/hitos-del-lenguaje-por-edad
+├ ○ /recursos/primera-evaluacion-fonoaudiologica-infantil
+├ ○ /recursos/senales-de-alerta-del-lenguaje-y-habla
+├ ○ /robots.txt
+├ ○ /seo-links
+├ ○ /servicios
+├ ○ /servicios/conciencia-fonologica-chillan
+├ ○ /servicios/dificultades-lectoescritura
+├ ○ /servicios/estimulacion-temprana-del-lenguaje-chillan
+├ ○ /servicios/evaluacion-del-habla-infantil-chillan
+├ ○ /servicios/evaluacion-del-lenguaje-infantil-chillan
+├ ○ /servicios/evaluacion-fonoaudiologica
+├ ○ /servicios/informe-fonoaudiologico-pie-chillan
+├ ○ /servicios/tea-trastorno-espectro-autista
+├ ○ /servicios/tel-trastorno-especifico-lenguaje
+├ ○ /servicios/terapia-del-habla-infantil-chillan
+├ ○ /servicios/terapia-lenguaje-infantil
+├ ○ /servicios/test-de-lenguaje-infantil-chillan
+├ ○ /servicios/trastornos-del-habla
+├ ○ /sintomas
+├ ○ /sintomas/hijo-habla-poco-edad-chillan
+├ ○ /sintomas/hijo-no-arma-frases-chillan
+├ ○ /sintomas/mi-hijo-no-comprende-chillan
+├ ○ /sintomas/mi-hijo-no-habla-bien-chillan
+├ ○ /sintomas/nino-no-entiende-instrucciones-chillan
+├ ○ /sintomas/nino-pronuncia-mal-chillan
+├ ○ /sintomas/nino-tartamudea-chillan
+├ ○ /sitemap.xml
+├ ○ /sobre-katia-dominguez-fonoaudiologa-chillan
+├ ○ /tartamudez
+├ ○ /tartamudez/empezo-a-tartamudear-de-repente
+├ ○ /tartamudez/hay-tartamudez-en-la-familia
+├ ○ /tartamudez/no-quiere-hablar-en-el-jardin
+├ ○ /tartamudez/que-hacer-cuando-se-traba
+├ ○ /tartamudez/repite-palabras-a-los-3
+├ ○ /tartamudez/se-traba-al-leer-en-el-colegio
+├ ○ /tratamientos/apraxia-del-habla-infantil-chillan
+├ ○ /tratamientos/dislalia-infantil-chillan
+├ ○ /tratamientos/retraso-del-habla-chillan
+├ ○ /tratamientos/retraso-del-lenguaje-chillan
+├ ○ /tratamientos/tel-trastorno-especifico-lenguaje-chillan
+├ ○ /tratamientos/trastorno-fonologico-chillan
+├ ○ /twitter-image
+├ ○ /voz-online/afonia-perdi-la-voz
+├ ○ /voz-online/alemania
+├ ○ /voz-online/argentina
+├ ○ /voz-online/australia
+├ ○ /voz-online/canada
+├ ○ /voz-online/colombia
+├ ○ /voz-online/como-es-la-sesion-de-voz-online
+├ ○ /voz-online/cuanto-dura-la-terapia-de-voz
+├ ○ /voz-online/disfonia-espasmodica
+├ ○ /voz-online/disfonia-por-estres
+├ ○ /voz-online/ejercicios-para-la-voz
+├ ○ /voz-online/espana
+├ ○ /voz-online/estados-unidos
+├ ○ /voz-online/evaluacion-vocal-online
+├ ○ /voz-online/fatiga-vocal-tratamiento-online
+├ ○ /voz-online/fonoaudiologa-de-voz-online
+├ ○ /voz-online/fonoaudiologa-voz-antofagasta
+├ ○ /voz-online/fonoaudiologa-voz-concepcion
+├ ○ /voz-online/fonoaudiologa-voz-santiago
+├ ○ /voz-online/fonoaudiologa-voz-temuco
+├ ○ /voz-online/fonoaudiologa-voz-vina-del-mar
+├ ○ /voz-online/higiene-vocal-cuidado-voz
+├ ○ /voz-online/logopedia-online-adultos
+├ ○ /voz-online/mexico
+├ ○ /voz-online/miami
+├ ○ /voz-online/nodulos-vocales-tratamiento-online
+├ ○ /voz-online/paralisis-cordal-rehabilitacion-online
+├ ○ /voz-online/peru
+├ ○ /voz-online/polipos-en-las-cuerdas-vocales
+├ ○ /voz-online/presbifonia
+├ ○ /voz-online/proyeccion-de-voz
+├ ○ /voz-online/reflujo-y-voz
+├ ○ /voz-online/rehabilitacion-vocal-profesionales-voz
+├ ○ /voz-online/reino-unido
+├ ○ /voz-online/suiza
+├ ○ /voz-online/terapia-de-voz-desde-otro-pais
+├ ○ /voz-online/terapia-vocal-docentes-profesores
+├ ○ /voz-online/tratamiento-disfonia-online
+├ ○ /voz-online/voz-despues-de-un-resfrio
+├ ○ /voz-online/voz-en-call-center
+├ ○ /voz-online/voz-ronca-causas-tratamiento
+└ ○ /voz-online/voz-y-menopausia
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

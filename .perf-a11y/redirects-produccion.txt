@@ -1,0 +1,194 @@
+https://www.katialafono.cl/
+HTTP/2 200 
+server: Vercel
+n=0 t=0.000000s url=https://www.katialafono.cl/
+
+https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+HTTP/2 200 
+server: Vercel
+n=0 t=0.000000s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+https://www.katialafono.cl/fonoaudiologa-ninos-chillan/
+HTTP/2 308 
+location: /fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.115935s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+https://www.katialafono.cl/ads/voz-disfonia-online
+HTTP/2 200 
+server: Vercel
+n=0 t=0.000000s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+https://www.katialafono.cl/ads/voz-disfonia-online/
+HTTP/2 308 
+location: /ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.107018s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+https://katialafono.cl/
+HTTP/2 308 
+location: https://www.katialafono.cl/
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.128102s url=https://www.katialafono.cl/
+
+https://katialafono.cl/fonoaudiologa-ninos-chillan
+HTTP/2 308 
+location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.148516s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+https://katialafono.cl/fonoaudiologa-ninos-chillan/
+HTTP/2 308 
+location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan/
+server: Vercel
+HTTP/2 308 
+location: /fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.253686s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+https://katialafono.cl/ads/voz-disfonia-online
+HTTP/2 308 
+location: https://www.katialafono.cl/ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.103093s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+https://katialafono.cl/ads/voz-disfonia-online/
+HTTP/2 308 
+location: https://www.katialafono.cl/ads/voz-disfonia-online/
+server: Vercel
+HTTP/2 308 
+location: /ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.207847s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+http://www.katialafono.cl/
+HTTP/1.0 308 Permanent Redirect
+Location: https://www.katialafono.cl/
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.062164s url=https://www.katialafono.cl/
+
+http://www.katialafono.cl/fonoaudiologa-ninos-chillan
+HTTP/1.0 308 Permanent Redirect
+Location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.065547s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+http://www.katialafono.cl/fonoaudiologa-ninos-chillan/
+HTTP/1.0 308 Permanent Redirect
+Location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan/
+server: Vercel
+HTTP/2 308 
+location: /fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.168880s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+http://www.katialafono.cl/ads/voz-disfonia-online
+HTTP/1.0 308 Permanent Redirect
+Location: https://www.katialafono.cl/ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=1 t=0.062532s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+http://www.katialafono.cl/ads/voz-disfonia-online/
+HTTP/1.0 308 Permanent Redirect
+Location: https://www.katialafono.cl/ads/voz-disfonia-online/
+server: Vercel
+HTTP/2 308 
+location: /ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.165769s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+http://katialafono.cl/
+HTTP/1.0 308 Permanent Redirect
+Location: https://katialafono.cl/
+server: Vercel
+HTTP/2 308 
+location: https://www.katialafono.cl/
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.171040s url=https://www.katialafono.cl/
+
+http://katialafono.cl/fonoaudiologa-ninos-chillan
+HTTP/1.0 308 Permanent Redirect
+Location: https://katialafono.cl/fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 308 
+location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.169834s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+http://katialafono.cl/fonoaudiologa-ninos-chillan/
+HTTP/1.0 308 Permanent Redirect
+Location: https://katialafono.cl/fonoaudiologa-ninos-chillan/
+server: Vercel
+HTTP/2 308 
+location: https://www.katialafono.cl/fonoaudiologa-ninos-chillan/
+server: Vercel
+HTTP/2 308 
+location: /fonoaudiologa-ninos-chillan
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=3 t=0.261533s url=https://www.katialafono.cl/fonoaudiologa-ninos-chillan
+
+http://katialafono.cl/ads/voz-disfonia-online
+HTTP/1.0 308 Permanent Redirect
+Location: https://katialafono.cl/ads/voz-disfonia-online
+server: Vercel
+HTTP/2 308 
+location: https://www.katialafono.cl/ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.204793s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+http://katialafono.cl/ads/voz-disfonia-online/
+HTTP/1.0 308 Permanent Redirect
+Location: https://katialafono.cl/ads/voz-disfonia-online/
+server: Vercel
+HTTP/2 308 
+location: https://www.katialafono.cl/ads/voz-disfonia-online/
+server: Vercel
+HTTP/2 308 
+location: /ads/voz-disfonia-online
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=3 t=0.274266s url=https://www.katialafono.cl/ads/voz-disfonia-online
+
+https://katialafono.cl/ads/voz-disfonia-online/?utm_source=perf-a11y
+HTTP/2 308 
+location: https://www.katialafono.cl/ads/voz-disfonia-online/?utm_source=perf-a11y
+server: Vercel
+HTTP/2 308 
+location: /ads/voz-disfonia-online?utm_source=perf-a11y
+server: Vercel
+HTTP/2 200 
+server: Vercel
+n=2 t=0.197114s url=https://www.katialafono.cl/ads/voz-disfonia-online?utm_source=perf-a11y
