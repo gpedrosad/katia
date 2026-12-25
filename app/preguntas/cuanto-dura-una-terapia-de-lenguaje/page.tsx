@@ -4,9 +4,9 @@ import { buildPageMetadata } from "@/lib/seo";
 
 const PATH = "/preguntas/cuanto-dura-una-terapia-de-lenguaje";
 const H1 = "¿Cuánto dura una terapia de lenguaje infantil?";
-const TITLE = "Terapia de lenguaje infantil: cuánto dura y de qué depende";
+const TITLE = "¿Cuánto dura una terapia de lenguaje? 5 factores clave";
 const DESCRIPTION =
-  "No hay un plazo igual para todos los niños. Conoce qué factores influyen y por qué el estimado se conversa después de la evaluación.";
+  "Depende de las áreas a trabajar, el objetivo, cómo participa tu hijo, la práctica en casa y el colegio. Así se estima el plazo tras la evaluación.";
 
 export const metadata = buildPageMetadata({
   path: PATH,

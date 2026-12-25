@@ -1,5 +1,24 @@
 # CTR tracking — Katia (katialafono.cl)
 
+
+## 2026-12-25 — Corrida SEO combinada: CTR preguntas (medir 2027-01-08)
+
+Search Console (28 d: 2026-11-26..2026-12-23). Modelo: claude-opus-5-5 (effort high, API Anthropic directa). Revisado y aplicado por Grok Bot. Medir 2027-01-08 (14 d).
+
+### `/preguntas/necesito-orden-medica-para-fonoaudiologo`
+- **Antes (28 d):** 1 clic / 103 impr / CTR 0,97 % / pos 4,6 (consultas individuales anonimizadas en GSC).
+- **Title:** `¿Necesito orden médica para el fonoaudiólogo? No` → `¿Necesito orden médica para el fonoaudiólogo? Qué llevar`
+- **Meta:** `No. En consulta particular en Chillán agendas sin orden médica ni derivación del colegio. Si piden informe, se elabora después de la evaluación.` → `Agenda en Chillán sin derivación previa. Qué llevar, qué hacer si el pediatra te dio una orden y cómo se pide el informe para el colegio o PIE.`
+- **H1:** `No necesitas orden médica para el fonoaudiólogo` (sin cambio)
+- **Hipótesis:** eliminar el «No» zero-click y adelantar qué llevar, qué hacer con una orden del pediatra y cómo funciona el informe colegio/PIE.
+
+### `/preguntas/cuanto-dura-una-terapia-de-lenguaje`
+- **Antes (28 d):** 2 clics / 155 impr / CTR 1,29 % / pos 7,2 (consultas individuales anonimizadas en GSC).
+- **Title:** `Terapia de lenguaje infantil: cuánto dura y de qué depende` → `¿Cuánto dura una terapia de lenguaje? 5 factores clave`
+- **Meta:** `No hay un plazo igual para todos los niños. Conoce qué factores influyen y por qué el estimado se conversa después de la evaluación.` → `Depende de las áreas a trabajar, el objetivo, cómo participa tu hijo, la práctica en casa y el colegio. Así se estima el plazo tras la evaluación.`
+- **H1:** `¿Cuánto dura una terapia de lenguaje infantil?` (sin cambio)
+- **Hipótesis:** abrir con la pregunta literal de búsqueda y concretar los 5 factores ya listados en la página sin inventar plazos ni número de sesiones.
+
 ## 2026-12-13 — Lote CTR 2026-12-13: voz online (perder la voz por estrés y afonía)
 
 Search Console (último día 2026-12-12, dataState all). Modelo: claude-opus-5-5 (effort high, API Anthropic directa). Revisado y aplicado por Grok Bot. Medir 2026-12-27 (14 d: 2026-11-29..2026-12-12 vs 2026-12-13..2026-12-26).
