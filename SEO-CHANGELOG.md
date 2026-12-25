@@ -1,5 +1,19 @@
 # SEO CHANGELOG — katialafono.cl
 
+
+## 2026-12-25 — Corrida SEO combinada (CTR preguntas + boost conciencia fonológica)
+
+**Contexto GSC:** últimos 7 d (17–23/12): 16 clics (-51,5 %), 4.796 impr (+3,6 %), CTR 0,33 %, pos 12,7. Freeze activo hasta el 29/12 para los 61 archivos tocados en el commit `fe0c629` (consolidación 308 del 22/12) y los commits del 22–23/12. Todas las URLs editadas hoy fueron verificadas contra git como no congeladas.
+
+### Bloque A — CTR (title y meta description; medir 2027-01-08)
+- **/preguntas/necesito-orden-medica-para-fonoaudiologo** (28 d: 103 impr, 1 clic, 0,97 %, p4,6): se elimina el «No» zero-click del título y del inicio de la meta. Title nuevo: «¿Necesito orden médica para el fonoaudiólogo? Qué llevar». Meta nueva: «Agenda en Chillán sin derivación previa. Qué llevar, qué hacer si el pediatra te dio una orden y cómo se pide el informe para el colegio o PIE.». H1 sin cambios.
+- **/preguntas/cuanto-dura-una-terapia-de-lenguaje** (28 d: 155 impr, 2 clics, 1,29 %, p7,2): el title abre con la pregunta literal y nombra los 5 factores ya presentes en la página. Title nuevo: «¿Cuánto dura una terapia de lenguaje? 5 factores clave». Meta nueva: «Depende de las áreas a trabajar, el objetivo, cómo participa tu hijo, la práctica en casa y el colegio. Así se estima el plazo tras la evaluación.». H1 sin cambios.
+
+### Bloque B — Expansión de contenido
+- **Página nueva (CREATE):** omitida. No hay brecha limpia sin canibalización fuera de ciudades chilenas vetadas; las páginas internacionales `/voz-online/*` se evaluarán tras vencer el freeze del 29/12.
+- **BOOST /lectoescritura/habilidades-de-conciencia-fonologica** (28 d: 156 impr, 0 clics, p7,4; 14 d: 33 → 123, +272,7 %): se profundiza la diferencia entre conciencia fonológica y conciencia fonémica (bloque comparativo), ejemplos en tareas cotidianas y de lectura/escritura inicial, sección «Errores comunes al practicar en casa» y +2 FAQs (total 6). Title, meta y H1 sin cambios.
+- **ADJUST:** actualización de `SEO-CHANGELOG.md` y `docs/seo/ctr-tracking.md`.
+
 ## 2026-12-23 — Corrida SEO combinada (CTR + boost voz y menopausia)
 
 **Contexto GSC:** últimos 7 d (16–22/12): 20 clics, 4900 impr, CTR 0,41 %, pos 11,9. Los 7 d previos: 29 clics, 4667 impr, CTR 0,62 %, pos 10,6. Freeze activo hasta el 29/12 por la consolidación 308 de Gonzalo (22/12). Solo se editaron URLs no congeladas y ningún archivo compartido.

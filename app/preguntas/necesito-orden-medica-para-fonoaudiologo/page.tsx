@@ -3,10 +3,10 @@ import { PreguntaArticle } from "@/app/preguntas/_components/PreguntaArticle";
 import { buildPageMetadata } from "@/lib/seo";
 
 const PATH = "/preguntas/necesito-orden-medica-para-fonoaudiologo";
-const TITLE = "¿Necesito orden médica para el fonoaudiólogo? No";
+const TITLE = "¿Necesito orden médica para el fonoaudiólogo? Qué llevar";
 const H1 = "No necesitas orden médica para el fonoaudiólogo";
 const DESCRIPTION =
-  "No. En consulta particular en Chillán agendas sin orden médica ni derivación del colegio. Si piden informe, se elabora después de la evaluación.";
+  "Agenda en Chillán sin derivación previa. Qué llevar, qué hacer si el pediatra te dio una orden y cómo se pide el informe para el colegio o PIE.";
 
 export const metadata = buildPageMetadata({
   path: PATH,
