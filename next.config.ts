@@ -10,6 +10,37 @@ function apexToCanonical(source: string, destination: string) {
   };
 }
 
+/**
+ * URLs que daban 404 y tienen página equivalente (alerta GSC 2026-12-27).
+ * Van con 301 (`permanent: true` daría 308) y directo al destino final.
+ * No agregar variantes que solo cambien mayúsculas: Next compara `source`
+ * sin distinguirlas y se puede formar un bucle.
+ */
+const LEGACY_404_REDIRECTS: ReadonlyArray<readonly [string, string]> = [
+  // Estuvieron enlazadas o publicadas en el sitio.
+  ["/KatiaDominguezFonoaudiologa.png", "/KatiaDominguezFonoaudiologa.jpg"],
+  [
+    "/servicios/conciencia-fonologica",
+    "/servicios/conciencia-fonologica-chillan",
+  ],
+  [
+    "/glosario/comprension-verbal",
+    "/sintomas/nino-no-entiende-instrucciones-chillan",
+  ],
+  // Pedidas en producción, con página del mismo tema.
+  ["/chillan/tartamudez", "/chillan/disfemia"],
+  ["/glosario/disfonia", "/voz-online/tratamiento-disfonia-online"],
+  [
+    "/glosario/nodulos-vocales",
+    "/voz-online/nodulos-vocales-tratamiento-online",
+  ],
+  // Rutas genéricas de contacto con visitas repetidas.
+  ["/contacto", "/contacto-fonoaudiologa-chillan"],
+  ["/contact", "/contacto-fonoaudiologa-chillan"],
+  ["/contactanos", "/contacto-fonoaudiologa-chillan"],
+  ["/contactenos", "/contacto-fonoaudiologa-chillan"],
+];
+
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
@@ -97,6 +128,13 @@ const nextConfig: NextConfig = {
         "/tartamudez/no-quiere-hablar-en-el-jardin",
         "/preguntas/habla-en-casa-y-calla-en-el-jardin",
       ),
+      // Variantes apex de los 301: antes del comodín, para no encadenar 308 + 301.
+      ...LEGACY_404_REDIRECTS.map(([source, destination]) => ({
+        source,
+        has: [{ type: "host" as const, value: "katialafono.cl" }],
+        destination: `https://www.katialafono.cl${destination}`,
+        statusCode: 301,
+      })),
       {
         source: "/:path*",
         has: [{ type: "host", value: "katialafono.cl" }],
@@ -224,6 +262,11 @@ const nextConfig: NextConfig = {
         destination: "/preguntas/habla-en-casa-y-calla-en-el-jardin",
         permanent: true,
       },
+      ...LEGACY_404_REDIRECTS.map(([source, destination]) => ({
+        source,
+        destination,
+        statusCode: 301,
+      })),
     ];
   },
 };

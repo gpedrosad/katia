@@ -4,6 +4,10 @@ Formato: `YYYY-MM-DD | tema | hecho | acción/implicación`
 
 ---
 
+## 2026-12-27
+
+- GSC 404 | Alerta «No se ha encontrado (404)». El informe exacto no está en la API; la lista se reconstruyó con git y registros de Vercel. No hay enlaces internos rotos en el código actual. | 10 URLs con 301 en `LEGACY_404_REDIRECTS` (`next.config.ts`, con variante apex). `/null`, archivos de descubrimiento y escaneos quedan en 404. `pendiente:` comparar con el informe de GSC y validar post-deploy
+
 ## 2026-12-22
 
 - Fuentes ASHA | `asha.org` responde 200 aunque la página no exista («Sorry! That Page Cannot Be Found»). Las rutas `/public/speech/disorders/…` citadas estaban rotas; sirven las de `/practice-portal/clinical-topics/…`. | Antes de citar, leer el HTML y comprobar que respalda la cifra. Sin respaldo, no va la cifra.
