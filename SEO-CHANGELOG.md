@@ -1,6 +1,15 @@
 # SEO CHANGELOG — katialafono.cl
 
 
+## 2026-12-28 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
+
+### Bloque A — CTR (propuestas diferidas por congelamiento de 7 d hasta 2026-12-29)
+- `/lectoescritura/escribe-letras-al-reves` y `/preguntas/es-normal-no-pronunciar-la-r-a-los-4` fueron tocadas el 2026-12-22 (`fe0c629`, consolidación 308). Propuestas de Opus 5.6 registradas para aplicar el 2026-12-30.
+
+### Bloque B — Contenido
+- **CREATE:** omitido (todas las queries candidatas ya tienen URL propia).
+- **BOOST `/voz-online/disfonia-por-estres`** (`app/(site)/voz-online/disfonia-por-estres/page.tsx`): 28d 0/209 (0 %, p9,4; 7d 64 vs p7 35, +83 %). Queries: «se puede perder la voz por estres», «perdida de voz por estres». Se agregaron 2 secciones («¿Se puede perder la voz por estrés?» y «Qué anotar si tu voz falla en períodos de estrés») con enlaces a `/voz-online/reflujo-y-voz`, `/voz-online/voz-despues-de-un-resfrio` y `/voz-online/fonoaudiologa-de-voz-online`, más 2 FAQs nuevas. Sin cambios en title/meta/H1. `dateModified: 2026-12-28`. Congelada hasta 2027-01-04; medir 2027-01-11.
+
 ## 2026-12-25 — Corrida SEO combinada (CTR preguntas + boost conciencia fonológica)
 
 **Contexto GSC:** últimos 7 d (17–23/12): 16 clics (-51,5 %), 4.796 impr (+3,6 %), CTR 0,33 %, pos 12,7. Freeze activo hasta el 29/12 para los 61 archivos tocados en el commit `fe0c629` (consolidación 308 del 22/12) y los commits del 22–23/12. Todas las URLs editadas hoy fueron verificadas contra git como no congeladas.

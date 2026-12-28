@@ -614,3 +614,13 @@ Aplicada el 2026-11-06 con title que abre en «Dislalia y disartria». Ver la en
 - Aplicable desde: 2026-11-07 (editada 2026-10-31)
 - Medir: 14 días después de aplicarla
 - Resultado: (pendiente)
+
+## 2026-12-28 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
+
+### Bloque A — CTR (propuestas diferidas por congelamiento de 7 d hasta 2026-12-29)
+- `/lectoescritura/escribe-letras-al-reves` y `/preguntas/es-normal-no-pronunciar-la-r-a-los-4` fueron tocadas el 2026-12-22 (`fe0c629`, consolidación 308). Propuestas de Opus 5.6 registradas para aplicar el 2026-12-30.
+
+### Bloque B — Contenido
+- **CREATE:** omitido (todas las queries candidatas ya tienen URL propia).
+- **BOOST `/voz-online/disfonia-por-estres`** (`app/(site)/voz-online/disfonia-por-estres/page.tsx`): 28d 0/209 (0 %, p9,4; 7d 64 vs p7 35, +83 %). Queries: «se puede perder la voz por estres», «perdida de voz por estres». Se agregaron 2 secciones («¿Se puede perder la voz por estrés?» y «Qué anotar si tu voz falla en períodos de estrés») con enlaces a `/voz-online/reflujo-y-voz`, `/voz-online/voz-despues-de-un-resfrio` y `/voz-online/fonoaudiologa-de-voz-online`, más 2 FAQs nuevas. Sin cambios en title/meta/H1. `dateModified: 2026-12-28`. Congelada hasta 2027-01-04; medir 2027-01-11.
+

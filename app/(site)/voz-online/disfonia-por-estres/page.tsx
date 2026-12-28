@@ -52,6 +52,16 @@ const faqItems = [
     answer:
       "Sí, si eres adulto. Es por videollamada, en español, y la hora se coordina por WhatsApp según tu zona horaria. La fonoaudiología infantil sigue siendo presencial en Chillán.",
   },
+  {
+    question: "¿Disfonía por estrés y pérdida de voz son lo mismo?",
+    answer:
+      "No exactamente. Disfonía es un cambio en la voz: sale ronca, apretada o se cansa. Cuando la voz no sale, se habla de afonía. Las dos pueden aparecer en períodos de tensión, y la evaluación ayuda a entender qué está pasando en tu caso.",
+  },
+  {
+    question: "¿Qué hago si tengo pérdida de voz por estrés?",
+    answer:
+      "Baja la exigencia: haz pausas, evita gritar y no fuerces el susurro. Anota cuándo falla y cuándo vuelve. Si se repite o no mejora, pide una evaluación. Si fue de golpe o viene con dolor, consulta primero con un médico.",
+  },
 ];
 
 export default function DisfoniaPorEstresPage() {
@@ -80,7 +90,7 @@ export default function DisfoniaPorEstresPage() {
     url: `${SITE_URL}${PATH}`,
     inLanguage: "es-CL",
     datePublished: "2026-10-22",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-28",
   };
 
   return (
@@ -231,6 +241,56 @@ export default function DisfoniaPorEstresPage() {
               </Link>{" "}
               se escucha la voz y se describe cómo la usas, incluida la
               tensión. El examen de la laringe lo hace el otorrinolaringólogo.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
+              ¿Se puede perder la voz por estrés?
+            </h2>
+            <p>
+              Sí, puede pasar. Con tensión es común apretar el cuello, la
+              mandíbula y la garganta, y hablar con más esfuerzo. La voz puede
+              salir ronca, apretada o cortada, y a veces casi no sale.
+            </p>
+            <p>
+              El estrés no es la única explicación. También puede cambiar{" "}
+              <Link href="/voz-online/voz-despues-de-un-resfrio">
+                después de un resfrío
+              </Link>
+              , <Link href="/voz-online/reflujo-y-voz">por reflujo</Link> o tras
+              muchas horas hablando. Por eso conviene evaluarla antes de asumir
+              que son los nervios.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
+              Qué anotar si tu voz falla en períodos de estrés
+            </h2>
+            <ul>
+              <li>Cuándo empezó y qué estaba pasando en esos días.</li>
+              <li>Si la voz vuelve a ratos o falla todo el día.</li>
+              <li>
+                En qué momentos cuesta más: reuniones, llamadas, clases o
+                discusiones.
+              </li>
+              <li>
+                Si hubo resfrío, reflujo o más horas de voz que lo habitual.
+              </li>
+            </ul>
+            <p>
+              Con esas notas, la{" "}
+              <Link href="/voz-online/fonoaudiologa-de-voz-online">
+                evaluación de voz online
+              </Link>{" "}
+              parte de lo que te pasa en el día a día. Es por videollamada, para
+              adultos en todo Chile.
+            </p>
+            <p>
+              Si perdiste la voz de golpe, no mejora, o tienes dolor o
+              dificultad para tragar, consulta primero con un médico. Si te
+              cuesta respirar, ve a urgencias.
             </p>
           </section>
 
