@@ -3,9 +3,9 @@ import { articleJsonLd, faqJsonLd, GuiaPage, guiaMetadata } from "@/app/guias-pa
 import { whatsappUrl } from "@/lib/site";
 
 const PATH = "/lectoescritura/escribe-letras-al-reves";
-const TITLE = "Escribe letras al revés o invierte letras";
+const TITLE = "¿Tu hijo escribe letras al revés? Cuándo consultar";
 const DESCRIPTION =
-  "Si escribe letras al revés o invierte letras, a veces es el inicio de la escritura. Mira también qué pasa cuando lee. Evaluación en Chillán.";
+  "Una letra en espejo al empezar a escribir es frecuente. Mira si también confunde, adivina o evita al leer, y cuándo pedir una evaluación en Chillán.";
 
 const faqs = [
   {

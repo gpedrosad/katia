@@ -63,6 +63,16 @@ const faqItems = [
     answer:
       "Sí, si eres adulto. Las sesiones son en español, por videollamada desde Chile. La hora se coordina por WhatsApp según tu zona horaria.",
   },
+  {
+    question: "¿Por qué no me sale la voz si no estoy resfriado?",
+    answer:
+      "Puede relacionarse con haber gritado, con muchas horas hablando, con tensión o con algo en las cuerdas que solo se ve en un examen. Por eso, si no hubo resfrío y la voz se apagó de golpe o se te va seguido, el otorrino va primero.",
+  },
+  {
+    question: "¿La voz vuelve sola después de una afonía?",
+    answer:
+      "Depende de la causa, así que no se puede asegurar. Mientras tanto, descansa la voz, no la fuerces y no carraspees. Si vuelve pero se te va otra vez, conviene revisar las cuerdas con el otorrino y después mirar cómo usas la voz.",
+  },
 ];
 
 export default function AfoniaPerdiLaVozPage() {
@@ -91,7 +101,7 @@ export default function AfoniaPerdiLaVozPage() {
     url: `${SITE_URL}${PATH}`,
     inLanguage: "es-CL",
     datePublished: "2026-10-21",
-    dateModified: "2026-12-04",
+    dateModified: "2027-01-01",
   };
 
   return (
@@ -280,6 +290,64 @@ export default function AfoniaPerdiLaVozPage() {
                 terapia de voz desde otro país
               </Link>
               : la hora se ajusta a tu zona horaria.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
+              ¿Cuántos días dura una afonía?
+            </h2>
+            <p>
+              No hay un número de días que sirva para todas las personas,
+              porque depende de por qué te quedaste sin voz. No es lo mismo
+              haber gritado en un evento que estar con un resfrío o tener algo
+              en las cuerdas que todavía nadie ha mirado.
+            </p>
+            <p>
+              Más que contar días, fíjate en cómo cambia. Si la voz vuelve de a
+              poco, sigue cuidándola y no la pruebes a cada rato. Si vuelve
+              ronca y esa ronquera pasa de dos semanas sin que estés
+              resfriado, pide hora con el otorrino. Si todo partió con una
+              gripe, sigue en{" "}
+              <Link href="/voz-online/voz-despues-de-un-resfrio">
+                por qué se va la voz con un resfrío
+              </Link>
+              .
+            </p>
+            <p>
+              Cuánto dura la afonía y cuánto dura la terapia son preguntas
+              distintas. La segunda está en{" "}
+              <Link href="/voz-online/cuanto-dura-la-terapia-de-voz">
+                cuánto dura la terapia de voz online
+              </Link>
+              .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-rose-950">
+              No me sale la voz: qué anotar antes de consultar
+            </h2>
+            <p>
+              Si te cuesta hablar, llevar esto escrito te ahorra explicarlo:
+            </p>
+            <ul>
+              <li>Si no sale nada de voz o sale un hilo, un soplo o un susurro.</li>
+              <li>Si se fue de golpe o se fue apagando durante el día.</li>
+              <li>
+                Qué pasó antes: un resfrío, gritos, ruido o muchas horas
+                hablando.
+              </li>
+              <li>Si ya te había pasado y cómo volvió la voz esa vez.</li>
+              <li>Si te duele hablar o tragar.</li>
+            </ul>
+            <p>
+              Esas notas sirven para el otorrino y también para la{" "}
+              <Link href="/voz-online/evaluacion-vocal-online">
+                evaluación vocal por videollamada
+              </Link>
+              . Puedes mandarlas por WhatsApp al coordinar la hora, sin
+              necesidad de hablar. Si te cuesta respirar, ve a urgencias.
             </p>
           </section>
 

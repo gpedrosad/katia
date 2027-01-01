@@ -1,6 +1,15 @@
 # CTR tracking — Katia (katialafono.cl)
 
 
+## 2027-01-01 — CTR escribe letras al revés y R a los 4 (medir 2027-01-15)
+
+Modelo: claude-opus-5-6 vía Orca. Baseline GSC 28d 2026-12-03..30.
+
+| URL | Query | Impr | Clics | CTR | Pos | Cambio |
+|---|---|---|---|---|---|---|
+| /lectoescritura/escribe-letras-al-reves | escribe letras al revés (intención) | 231 | 0 | 0 % | 11,5 | title + meta |
+| /preguntas/es-normal-no-pronunciar-la-r-a-los-4 | a que edad se pronuncia la r (0/4 p13,2) | 103 | 0 | 0 % | 8,3 | title + meta |
+
 ## 2026-12-25 — Corrida SEO combinada: CTR preguntas (medir 2027-01-08)
 
 Search Console (28 d: 2026-11-26..2026-12-23). Modelo: claude-opus-5-5 (effort high, API Anthropic directa). Revisado y aplicado por Grok Bot. Medir 2027-01-08 (14 d).
