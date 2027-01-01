@@ -1,6 +1,24 @@
 # SEO CHANGELOG — katialafono.cl
 
 
+## 2027-01-01 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
+
+GSC al 2026-12-30 (28d 2026-12-03..30). Modelo: claude-opus-5-6 (effort high, suscripción contacto, vía Orca). Aplicado y verificado por Grok Bot (build OK, render local OK).
+
+### Bloque A — CTR (title + meta, H1 igual; medir 2027-01-15) — propuestas diferidas del 28/12
+- `/lectoescritura/escribe-letras-al-reves` (28d 0/231, p11,5; 7d 41 → 121 impr): title «Escribe letras al revés o invierte letras» → «¿Tu hijo escribe letras al revés? Cuándo consultar»; meta nueva.
+- `/preguntas/es-normal-no-pronunciar-la-r-a-los-4` (0/103, p8,3; «a que edad se pronuncia la r» 0/4 p13,2): title → «¿A qué edad se pronuncia la R? Qué esperar a los 4 años»; meta sin la respuesta zero-click.
+
+### Bloque B — Contenido
+- CREATE: omitido (todas las queries candidatas ya tienen URL propia).
+- BOOST `/voz-online/afonia-perdi-la-voz` (28d 0/238, p10,7; 7d 61 → 70 impr; «quede sin voz», «no me sale la voz», «cuantos dias dura una afonia»): 2 secciones («¿Cuántos días dura una afonía?» y «No me sale la voz: qué anotar antes de consultar») + 2 FAQs, sin cifras nuevas; enlaces a voz-despues-de-un-resfrio, cuanto-dura-la-terapia-de-voz y evaluacion-vocal-online. Medir 2027-01-15.
+
+### Mediciones
+- `/preguntas/que-hace-un-fonoaudiologo-infantil` (boost 16/12, 14 d): 1/66 p14,5 → 0/48 p18,5 — peor, muestra chica; medir 28 d el 2027-01-13.
+- `/preguntas/que-es-la-anamnesis-del-pie` (nueva 16/12): 1/147 p4,5 en sus primeros 14 d.
+- `/voz-online/polipos-en-las-cuerdas-vocales` (boost 02/12, 28 d): 0/51 p19,2 → 0/72 p26,7 — sin cambio claro.
+- CTR 13/12 (14 d): `/voz-online/disfonia-por-estres` 0/110 p9,5 → 0/110 p9,6 y `/voz-online/afonia-perdi-la-voz` 0/95 p9,8 → 0/131 p11,8 — sin cambio claro.
+
 ## 2026-12-28 — Corrida combinada (Claude Opus 5.6 vía Orca, effort high)
 
 ### Bloque A — CTR (propuestas diferidas por congelamiento de 7 d hasta 2026-12-29)

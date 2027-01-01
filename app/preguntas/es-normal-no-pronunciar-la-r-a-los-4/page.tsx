@@ -3,10 +3,10 @@ import { PreguntaArticle } from "@/app/preguntas/_components/PreguntaArticle";
 import { buildPageMetadata } from "@/lib/seo";
 
 const PATH = "/preguntas/es-normal-no-pronunciar-la-r-a-los-4";
-const TITLE = "¿Es normal no pronunciar la R a los 4? Puede ser";
+const TITLE = "¿A qué edad se pronuncia la R? Qué esperar a los 4 años";
 const H1 = "No pronunciar la R a los 4 puede ser normal";
 const DESCRIPTION =
-  "Puede ser normal si a los 4 la erre es el único sonido que falta. Puede consolidarse hacia los 5 o 6. Si fallan varios, evalúa en Chillán.";
+  "La erre fuerte puede llegar después que otros sonidos. Qué mirar si tu hijo de 4 años no la dice, y cuándo conviene pedir una evaluación en Chillán.";
 
 export const metadata = buildPageMetadata({
   path: PATH,
